@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explorá las referencias cruzadas de la Biblia y leé cada pasaje en castellano.">
+  <title>Entre Versículos · Atlas bíblico</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="./" class="brand">
+      <svg viewBox="0 0 42 34" aria-hidden="true"><path d="M2 29Q21-18 40 29M8 29Q21-4 34 29M15 29Q21 12 27 29" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      ENTRE VERSÍCULOS
+    </a>
+    <a href="#fuentes">Fuentes</a>
+  </header>
+
+  <section class="intro">
+    <p class="over">ATLAS BÍBLICO INTERACTIVO</p>
+    <h1>La Biblia, <em>conectada.</em></h1>
+    <p>Seguí los arcos y leé juntos los pasajes que se iluminan entre sí.</p>
+  </section>
+
+  <section aria-label="Explorador bíblico">
+    <form id="search">
+      <label for="q">Buscá una referencia</label>
+      <div class="search">
+        <input id="q" type="search" placeholder="Ej. Juan 3:16" required autocomplete="off" enterkeyhint="search">
+        <button class="primary" type="submit">Explorar</button>
+      </div>
+      <div class="examples">
+        <span>Probá</span>
+        <button type="button" data-ref="Juan 3:16">Juan 3:16</button>
+        <button type="button" data-ref="Salmo 23:1">Salmo 23:1</button>
+        <button type="button" data-ref="Romanos 8:28">Romanos 8:28</button>
+      </div>
+      <p id="error" role="alert" hidden></p>
+    </form>
+
+    <div class="map">
+      <div class="maphead">
+        <div>
+          <p class="over" id="mode">VISTA GENERAL</p>
+          <h2 id="maptitle">Referencias a lo largo de la Biblia</h2>
+        </div>
+        <button id="reset" type="button" hidden>Ver toda la Biblia</button>
+      </div>
+      <canvas id="arcs" aria-label="Mapa visual de las referencias" role="img"></canvas>
+      <div id="axis"><span>Génesis</span><span>Malaquías / Mateo</span><span>Apocalipsis</span></div>
+      <div class="mapfoot">
+        <span id="legend"><i></i> Cercanas <b>·</b> lejanas</span>
+        <span id="count" role="status">Cargando mapa…</span>
+      </div>
+    </div>
+
+    <section id="reader" hidden aria-label="Pasajes conectados">
+      <div class="toolbar">
+        <h2>Leé los pasajes juntos</h2>
+        <div class="controls">
+          <label>Versión <select id="version"></select></label>
+          <label>Mostrar
+            <select id="filter">
+              <option value="all">Todos los pasajes</option>
+              <option value="at">Antiguo Testamento</option>
+              <option value="nt">Nuevo Testamento</option>
+              <option value="across">Cruces entre Testamentos</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="compare">
+        <article>
+          <p class="over">PASAJE DE ORIGEN</p>
+          <h3 id="origin"></h3>
+          <p id="otext" class="verse"></p>
+          <div class="nav">
+            <button id="prev" type="button">Anterior</button>
+            <button id="next" type="button">Siguiente</button>
+          </div>
+        </article>
+        <article>
+          <p class="over">REFERENCIA CRUZADA</p>
+          <h3 id="target"></h3>
+          <p id="ttext" class="verse"></p>
+          <button id="follow" type="button">Explorar este pasaje</button>
+        </article>
+      </div>
+      <h3 class="listTitle">Pasajes relacionados <span id="nrefs"></span></h3>
+      <div id="refs"></div>
+      <button id="more" type="button" hidden>Ver más referencias</button>
+    </section>
+  </section>
+
+  <footer id="fuentes">
+    <strong>Entre Versículos</strong>
+    <p>Una visualización inspirada en Chris Harrison y Christoph Römhild. La vista general muestra una selección de arcos; la búsqueda consulta todas las referencias. Las conexiones no son necesariamente citas directas.</p>
+    <p>Referencias adaptadas de <a href="https://www.openbible.info/labs/cross-references/">OpenBible.info</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Textos de <a href="https://ebible.org/">eBible.org</a>, convertidos a formato web sin notas editoriales:</p>
+    <ul id="credits"></ul>
+  </footer>
+</main>
+</body>
+</html>
