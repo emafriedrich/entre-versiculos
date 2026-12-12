@@ -1,4 +1,4 @@
-// kde-version: 0.10.0
+// kde-version: 0.10.1
 // Retrieval bundles for Knowledge-Driven Engineering (DR-008, DR-009).
 //
 //   knowledge:context -- <file-or-domain>   print the context receipt (Gate 5)

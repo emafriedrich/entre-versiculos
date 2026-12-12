@@ -1,4 +1,4 @@
-// kde-version: 0.10.0
+// kde-version: 0.10.1
 // Harness hook: runs the knowledge validator when a session touches knowledge
 // artifacts, so agents get integrity errors in-session instead of at PR time.
 // Silent and cheap on success; exit code 2 feeds errors back to the agent.
@@ -11,6 +11,16 @@ type HookInput = {
   stop_hook_active?: boolean;
   tool_input?: { file_path?: string };
 };
+
+// Claude Code runs hooks from the session's current directory, which can be a
+// subdirectory; every path below is relative to the repository root.
+if (process.env.CLAUDE_PROJECT_DIR) {
+  try {
+    process.chdir(process.env.CLAUDE_PROJECT_DIR);
+  } catch {
+    process.exit(0); // Not a directory we can enter: stay silent, CI is the guarantee.
+  }
+}
 
 // Mirrors kdeConfig() in knowledge-check.mts without importing it, so the hook
 // stays cheap on the ordinary code edits that never reach the validator.

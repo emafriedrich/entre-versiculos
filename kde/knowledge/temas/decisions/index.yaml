@@ -1,0 +1,3 @@
+# Maps decision topics to the active Decision Record.
+# Keep rationale in the referenced record, not in this file.
+current: {}

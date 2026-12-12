@@ -1,4 +1,4 @@
-// kde-version: 0.10.0
+// kde-version: 0.10.1
 // Lifecycle commands (DR-013): every transition of KDE-FLOW-001 as one command
 // instead of coordinated hand edits across a document, an index, a catalog and
 // a manifest. The human ceremony of DR-007 is unchanged: these commands edit

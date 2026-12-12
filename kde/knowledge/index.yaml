@@ -1,12 +1,7 @@
 # Domain catalog for retrieval. Keep rationale inside canonical documents.
 domains:
-  explorer:
-    path: kde/knowledge/explorer
-    description: "The web page: arc map, reference search, passage reader and version picker"
-    decision_index: kde/knowledge/explorer/decisions/index.yaml
-    code_paths: [app/index.html, app/app.js, app/style.css]
-  sources:
-    path: kde/knowledge/sources
-    description: "Bible versions, cross-reference and topic data: where they come from, licenses, and how scripts/build_data.py turns them into app/data/"
-    decision_index: kde/knowledge/sources/decisions/index.yaml
-    code_paths: [scripts/, app/data/]
+  temas:
+    path: kde/knowledge/temas
+    description: "Temas del alma (emociones, conciencia, fe, situaciones, estados buenos): catálogo, etiquetado de pasajes y cómo se muestran"
+    decision_index: kde/knowledge/temas/decisions/index.yaml
+    code_paths: [research/]

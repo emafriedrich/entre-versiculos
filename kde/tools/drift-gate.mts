@@ -1,4 +1,4 @@
-// kde-version: 0.10.0
+// kde-version: 0.10.1
 // PR drift gate (DR-008): code changes mapped to a domain with a current spec
 // must touch that domain's knowledge or declare no-behavior-change in the PR body.
 // Draft declaration (DR-015): when the domain's only specs are drafts, the PR

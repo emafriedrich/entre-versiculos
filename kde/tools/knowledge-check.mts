@@ -1,4 +1,4 @@
-// kde-version: 0.10.0
+// kde-version: 0.10.1
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { basename, dirname, join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';

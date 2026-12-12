@@ -1,4 +1,4 @@
-<!-- kde-version: 0.10.0 -->
+<!-- kde-version: 0.10.1 -->
 # Backfill Protocol
 
 Follow this when a human asks you to backfill a domain, or when a domain's behavior exists in code but not in `knowledge/`. Backfill recovers what the system *does* into catalog artifacts the human approves rule by rule. You audit and propose; the human decides; promotion is always the human's.

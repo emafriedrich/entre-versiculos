@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node --experimental-strip-types kde/tools/knowledge-hook.mts"
+            "command": "node --experimental-strip-types \"${CLAUDE_PROJECT_DIR:-.}/kde/tools/knowledge-hook.mts\""
           }
         ]
       }
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node --experimental-strip-types kde/tools/knowledge-hook.mts"
+            "command": "node --experimental-strip-types \"${CLAUDE_PROJECT_DIR:-.}/kde/tools/knowledge-hook.mts\""
           }
         ]
       }
