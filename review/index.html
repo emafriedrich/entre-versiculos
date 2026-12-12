@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Entre Versículos · Revisión de pasajes por tema</title>
+<style>
+  :root { color-scheme:dark; --bg:#111320; --panel:#1a1e2e; --field:#151827; --raised:#22273a; --hover:#2c2f4a; --edge:#343a52;
+          --fg:#f4f1f9; --muted:#b9bed3; --gold:#ffd89c; --violet:#c1afff; --si:#5fd0a0; --no:#ef8a93; --rev:#f0c070; }
+  * { box-sizing:border-box; }
+  ::selection { background:#5b4a8f; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:24px 18px 96px; }
+  h1 { font:500 clamp(1.7rem,4vw,2.3rem)/1.15 Georgia,serif; margin:0 0 8px; letter-spacing:-.02em; }
+  h2 { font:500 1.35rem Georgia,serif; margin:28px 0 12px; }
+  p { margin:0 0 10px; }
+  .muted { color:var(--muted); }
+  button, input, textarea { font:inherit; color:inherit; }
+  button { min-height:44px; padding:8px 14px; border:1px solid var(--edge); border-radius:10px; background:var(--raised); cursor:pointer;
+           transition:background-color .15s, border-color .15s; }
+  button:hover:not(:disabled) { background:var(--hover); border-color:#6d64a8; }
+  .primary { background:var(--gold); color:#241e18; border-color:var(--gold); font-weight:700; }
+  .primary:hover:not(:disabled) { background:#ffe9c7; border-color:#ffe9c7; }
+  input, textarea { width:100%; border:1px solid var(--edge); border-radius:10px; background:var(--field); padding:10px 12px; }
+  *:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+  [hidden] { display:none !important; }
+
+  .intro { background:var(--panel); border:1px solid var(--edge); border-radius:14px; padding:18px 20px; margin:16px 0 0; }
+  .intro ul { margin:8px 0 0; padding-left:1.2rem; }
+  .intro li { margin:4px 0; }
+  .who { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:14px; }
+  .who input { flex:1 1 220px; }
+
+  .top { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid var(--edge); }
+  .row { display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+  .meter { height:6px; background:var(--edge); border-radius:3px; overflow:hidden; margin-top:8px; }
+  .meter i { display:block; height:100%; background:var(--si); width:0; transition:width .3s; }
+  .people { font-size:.9rem; margin-top:6px; }
+
+  .temas { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:8px; }
+  .tema { display:grid; gap:2px; text-align:left; padding:12px 14px; border-radius:12px; background:var(--panel); }
+  .tema strong { font-weight:600; }
+  .tema span { font-size:.85rem; color:var(--muted); }
+  .tema.done { opacity:.55; }
+  .tema.taken span.state { color:var(--rev); }
+  .tema.mine { border-color:var(--violet); }
+  .group { color:var(--muted); font-size:.85rem; margin:18px 0 6px; }
+
+  .banner { border:1px solid #6a5a2e; background:#2a2416; border-radius:12px; padding:12px 14px; margin:14px 0; }
+  .banner .row { justify-content:flex-start; margin-top:8px; }
+
+  .card { background:var(--panel); border:1px solid var(--edge); border-radius:12px; padding:16px 18px; margin:14px 0; }
+  .card.current { outline:2px solid #7c74c9; }
+  .card[data-d=si] { border-color:#3c7a60; }
+  .card[data-d=no] { border-color:#7a3c44; }
+  .card[data-d=revisar] { border-color:#7a6230; }
+  .head { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .ref { font-weight:600; font-size:1.05rem; color:var(--gold); }
+  .tags { color:var(--muted); font-size:.85rem; }
+  .ob { color:#8fcff2; }
+  .motivo { margin:8px 0 0; }
+  .nota { margin:6px 0 0; color:var(--rev); }
+  .text { font:1.05rem/1.6 Georgia,serif; margin:12px 0; color:#d9d6e8; }
+  .text sup { color:var(--muted); font-size:.7em; margin-right:2px; }
+  .text mark { background:#4a3f7a; color:var(--fg); border-radius:3px; padding:0 2px; }
+  .text.short .far { display:none; }
+  .more { min-height:0; padding:0; border:0; background:none; color:var(--violet); font-size:.9rem; }
+  .more:hover:not(:disabled) { background:none; text-decoration:underline; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .actions button[aria-pressed=true][data-v=si] { background:var(--si); color:#10231a; border-color:var(--si); }
+  .actions button[aria-pressed=true][data-v=no] { background:var(--no); color:#2a1013; border-color:var(--no); }
+  .actions button[aria-pressed=true][data-v=revisar] { background:var(--rev); color:#2a2010; border-color:var(--rev); }
+  textarea { margin-top:8px; min-height:44px; resize:vertical; }
+  .saved { color:var(--muted); font-size:.8rem; min-height:1.2em; margin-top:4px; }
+  .by { color:var(--muted); font-size:.8rem; margin-top:6px; }
+  kbd { border:1px solid var(--edge); border-radius:4px; padding:0 5px; font-size:.8rem; }
+  .empty { color:var(--muted); padding:28px 0; text-align:center; }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Revisión de pasajes por tema</h1>
+  <p class="muted">Entre Versículos busca pasajes que acompañen a alguien que está triste, ansioso, con culpa o con dudas. Una inteligencia artificial propuso pasajes para cada tema; necesitamos ojos de hermanos que confirmen si de verdad sirven.</p>
+
+  <section class="intro" id="intro">
+    <p><strong>Cómo ayudar</strong></p>
+    <ul>
+      <li>Elegí un tema libre. Mientras lo revisás, queda reservado a tu nombre para que nadie más lo haga.</li>
+      <li>En cada pasaje marcá <strong>Sí</strong> (le sirve a alguien que vive eso), <strong>No</strong> (no le sirve o le puede hacer daño) o <strong>Revisar</strong> y escribí por qué.</li>
+      <li>Se guarda solo. Podés dejar a la mitad y seguir otro día.</li>
+    </ul>
+    <form class="who" id="who">
+      <label for="name" class="muted">Tu nombre</label>
+      <input id="name" autocomplete="name" maxlength="40" placeholder="Ej. Ana P." required>
+      <button class="primary" type="submit">Empezar</button>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <div class="top">
+      <div class="row">
+        <span id="prog"></span>
+        <span class="muted">Revisando como <strong id="me"></strong> · <button type="button" id="rename" class="more">cambiar</button></span>
+      </div>
+      <div class="meter"><i id="meter"></i></div>
+      <div class="people muted" id="people"></div>
+    </div>
+
+    <section id="picker">
+      <h2>Elegí un tema</h2>
+      <div id="temas"></div>
+    </section>
+
+    <section id="review" hidden>
+      <div class="row" style="margin-top:20px">
+        <h2 id="temaTitle" style="margin:0"></h2>
+        <button type="button" id="back">← Elegir otro tema</button>
+      </div>
+      <div class="banner" id="taken" hidden>
+        <span id="takenMsg"></span>
+        <div class="row"><button type="button" id="force">Revisarlo igual</button><button type="button" id="cancel">Elegir otro</button></div>
+      </div>
+      <p class="muted" style="margin-top:12px">Atajos de teclado: <kbd>s</kbd> Sí · <kbd>n</kbd> No · <kbd>r</kbd> Revisar · <kbd>j</kbd>/<kbd>k</kbd> siguiente/anterior</p>
+      <div id="list"></div>
+    </section>
+  </div>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const NAME_KEY = 'entre-versiculos:revisor';
+const LABEL = { si: 'Sí', no: 'No', revisar: 'Revisar' };
+const GROUPS = { 1: 'Emociones', 2: 'Conciencia', 3: 'Fe y relación con Dios', 4: 'Situaciones que duelen', 5: 'Hacia otros', 6: 'Estados buenos' };
+const nf = new Intl.NumberFormat('es-AR');
+const S = { temas: [], items: [], dec: {}, taken: {}, me: localStorage.getItem(NAME_KEY) || '', tema: null, current: 0 };
+
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ revisor: S.me, ...body }) } : {});
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+async function refresh() {
+  const st = await api('/api/estado');
+  S.dec = st.decisiones; S.taken = st.tomados;
+  progress();
+  if (!$('picker').hidden) drawTemas();
+}
+
+function progress() {
+  const done = S.items.filter(x => S.dec[x.id]?.decision).length;
+  $('prog').textContent = nf.format(done) + ' de ' + nf.format(S.items.length) + ' pasajes revisados';
+  $('meter').style.width = (100 * done / S.items.length) + '%';
+  const by = {};
+  for (const d of Object.values(S.dec)) if (d.decision) by[d.revisor] = (by[d.revisor] || 0) + 1;
+  const list = Object.entries(by).sort((a, b) => b[1] - a[1]).map(([n, c]) => n + ' ' + nf.format(c));
+  $('people').textContent = list.length ? 'Gracias a: ' + list.join(' · ') : 'Todavía nadie revisó. ¡Podés ser el primero!';
+}
+
+function temaStats(id) {
+  const all = S.items.filter(x => x.tema === id);
+  return { total: all.length, pending: all.filter(x => !S.dec[x.id]?.decision).length };
+}
+
+function drawTemas() {
+  const box = $('temas'); box.replaceChildren();
+  let group = null, grid = null;
+  for (const t of S.temas) {
+    if (t.grupo !== group) {
+      group = t.grupo;
+      box.append(Object.assign(document.createElement('p'), { className: 'group', textContent: GROUPS[group] || '' }));
+      grid = Object.assign(document.createElement('div'), { className: 'temas' });
+      box.append(grid);
+    }
+    const { total, pending } = temaStats(t.id);
+    const who = S.taken[t.id];
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tema' + (pending === 0 ? ' done' : '') + (who && who !== S.me ? ' taken' : '') + (who === S.me ? ' mine' : '');
+    const name = Object.assign(document.createElement('strong'), { textContent: t.nombre });
+    const count = Object.assign(document.createElement('span'), { textContent: pending === 0 ? 'Completo · ' + total + ' pasajes' : pending + ' de ' + total + ' por revisar' });
+    const state = Object.assign(document.createElement('span'), { className: 'state',
+      textContent: who === S.me ? 'Lo estás revisando vos' : who ? 'Lo está revisando ' + who : pending === 0 ? '' : 'Libre' });
+    b.append(name, count, state);
+    b.addEventListener('click', () => openTema(t.id));
+    grid.append(b);
+  }
+}
+
+async function openTema(id, force = false) {
+  S.tema = id;
+  const t = S.temas.find(x => x.id === id);
+  $('temaTitle').textContent = t.nombre;
+  $('picker').hidden = true; $('review').hidden = false;
+  const r = await api('/api/tomar', { tema: id, forzar: force }).catch(() => ({ ok: true }));
+  $('taken').hidden = r.ok;
+  if (!r.ok) $('takenMsg').textContent = r.revisor + ' está revisando este tema ahora. Para no repetir trabajo, elegí otro tema libre.';
+  renderList(!r.ok);
+  window.scrollTo({ top: 0 });
+}
+
+function backToTemas() {
+  if (S.tema && S.taken[S.tema] === S.me) api('/api/soltar', { tema: S.tema }).catch(() => {});
+  S.tema = null;
+  $('review').hidden = true; $('picker').hidden = false;
+  refresh();
+}
+
+function renderList(readOnly = false) {
+  const items = S.items.filter(x => x.tema === S.tema)
+    .sort((a, b) => !!S.dec[a.id]?.decision - !!S.dec[b.id]?.decision);
+  $('list').replaceChildren(...(items.length ? items.map(x => card(x, readOnly)) : [Object.assign(document.createElement('p'), { className: 'empty', textContent: 'No hay pasajes en este tema.' })]));
+  S.current = 0; setCurrent(0, false);
+}
+
+function card(x, readOnly) {
+  const el = document.createElement('article');
+  el.className = 'card'; el.dataset.id = x.id; el.dataset.d = S.dec[x.id]?.decision || '';
+  const head = document.createElement('div'); head.className = 'head';
+  head.append(Object.assign(document.createElement('div'), { className: 'ref', textContent: x.ref }),
+    Object.assign(document.createElement('div'), { className: 'tags', textContent: x.fuente === 'propia' ? x.titulo : '' }));
+  el.append(head);
+  if (x.fuente === 'openbible') el.append(Object.assign(document.createElement('div'), { className: 'tags ob', textContent: 'Propuesto por la comunidad de OpenBible.info (sin revisar)' }));
+  if (x.motivo) el.append(Object.assign(document.createElement('p'), { className: 'motivo', textContent: 'Por qué: ' + x.motivo }));
+  if (x.nota) el.append(Object.assign(document.createElement('p'), { className: 'nota', textContent: 'Advertencia: ' + x.nota }));
+
+  const keys = new Set(x.clave), isKey = x.versos.map(([r]) => keys.has(r));
+  const near = i => isKey.some((k, j) => k && Math.abs(i - j) <= 1);
+  const long = x.versos.length > 8 && keys.size > 0;
+  const text = document.createElement('div'); text.className = 'text' + (long ? ' short' : '');
+  x.versos.forEach(([r, t], i) => {
+    const span = document.createElement('span');
+    if (long && !near(i)) span.className = 'far';
+    span.append(Object.assign(document.createElement('sup'), { textContent: r }),
+      Object.assign(document.createElement(keys.has(r) ? 'mark' : 'span'), { textContent: t }), ' ');
+    text.append(span);
+  });
+  el.append(text);
+  if (long) {
+    const more = Object.assign(document.createElement('button'), { type: 'button', className: 'more' });
+    const label = () => text.classList.contains('short') ? `Leer el pasaje completo (${x.versos.length} versículos)` : 'Mostrar solo lo resaltado';
+    more.textContent = label();
+    more.onclick = () => { text.classList.toggle('short'); more.textContent = label(); };
+    el.append(more);
+  }
+  const actions = document.createElement('div'); actions.className = 'actions';
+  const note = document.createElement('textarea');
+  note.placeholder = 'Comentario (si marcás "Revisar", contá por qué)';
+  note.value = S.dec[x.id]?.comentario || '';
+  for (const v of ['si', 'no', 'revisar']) {
+    const b = Object.assign(document.createElement('button'), { type: 'button', textContent: LABEL[v] });
+    b.dataset.v = v;
+    b.setAttribute('aria-pressed', String(el.dataset.d === v));
+    b.disabled = readOnly;
+    b.onclick = () => decide(el, x, el.dataset.d === v ? '' : v);
+    actions.append(b);
+  }
+  note.disabled = readOnly;
+  let timer;
+  note.oninput = () => { clearTimeout(timer); timer = setTimeout(() => save(x.id, el.dataset.d, note.value, el), 800); };
+  const saved = Object.assign(document.createElement('div'), { className: 'saved' });
+  el.append(actions, note, saved);
+  const by = S.dec[x.id]?.revisor;
+  if (by && by !== S.me) el.append(Object.assign(document.createElement('div'), { className: 'by', textContent: 'Revisado por ' + by }));
+  el.addEventListener('click', () => setCurrent([...$('list').children].indexOf(el), false));
+  return el;
+}
+
+async function save(id, decision, comentario, el) {
+  const out = el.querySelector('.saved');
+  out.textContent = 'Guardando…';
+  try {
+    await api('/api/decision', { id, decision, comentario });
+    if (decision || comentario.trim()) S.dec[id] = { decision, comentario, revisor: S.me }; else delete S.dec[id];
+    out.textContent = 'Guardado';
+    progress();
+  } catch { out.textContent = 'No se pudo guardar. Revisá tu conexión y volvé a tocar el botón.'; }
+}
+
+function decide(el, x, v) {
+  el.dataset.d = v;
+  for (const b of el.querySelectorAll('.actions button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+  save(x.id, v, el.querySelector('textarea').value, el);
+  if (v === 'revisar') el.querySelector('textarea').focus();
+}
+
+function setCurrent(i, scroll = true) {
+  const cards = [...$('list').querySelectorAll('.card')];
+  if (!cards.length) return;
+  S.current = Math.max(0, Math.min(cards.length - 1, i));
+  cards.forEach((c, j) => c.classList.toggle('current', j === S.current));
+  if (scroll) cards[S.current].scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+}
+
+document.addEventListener('keydown', e => {
+  if ($('review').hidden || e.target.matches?.('textarea, input') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const el = $('list').querySelectorAll('.card')[S.current];
+  if (e.key === 'j') setCurrent(S.current + 1);
+  else if (e.key === 'k') setCurrent(S.current - 1);
+  else if (el && 'snr'.includes(e.key) && !el.querySelector('.actions button').disabled) {
+    e.preventDefault();
+    const v = { s: 'si', n: 'no', r: 'revisar' }[e.key];
+    decide(el, S.items.find(i => i.id === el.dataset.id), v);
+    if (v !== 'revisar') setCurrent(S.current + 1);
+  }
+});
+
+function start() {
+  $('me').textContent = S.me;
+  $('intro').querySelector('.who').hidden = true;
+  $('app').hidden = false;
+  drawTemas();
+}
+
+$('who').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('name').value.trim();
+  if (name.length < 2) return;
+  S.me = name; localStorage.setItem(NAME_KEY, name);
+  start();
+});
+$('rename').addEventListener('click', () => { $('intro').querySelector('.who').hidden = false; $('name').value = S.me; $('name').focus(); });
+$('back').addEventListener('click', backToTemas);
+$('cancel').addEventListener('click', backToTemas);
+$('force').addEventListener('click', () => openTema(S.tema, true));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh().catch(() => {}); });
+setInterval(() => refresh().catch(() => {}), 30000);
+
+Promise.all([fetch('items.json').then(r => r.json()), api('/api/estado')]).then(([data, st]) => {
+  Object.assign(S, data, { dec: st.decisiones, taken: st.tomados });
+  progress();
+  if (S.me) start();
+}).catch(() => { $('intro').append(Object.assign(document.createElement('p'), { textContent: 'No se pudieron cargar los pasajes. Recargá la página.' })); });
+</script>
+</body>
+</html>
