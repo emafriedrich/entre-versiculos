@@ -27,7 +27,11 @@
     <form id="search">
       <label for="q">Buscá una referencia</label>
       <div class="search">
-        <input id="q" type="search" placeholder="Ej. Juan 3:16" required autocomplete="off" enterkeyhint="search">
+        <div class="combo">
+          <input id="q" type="search" placeholder="Ej. Juan 3:16" required autocomplete="off" spellcheck="false" enterkeyhint="search"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
+          <ul id="suggest" role="listbox" aria-label="Sugerencias" hidden></ul>
+        </div>
         <button class="primary" type="submit">Explorar</button>
       </div>
       <div class="examples">

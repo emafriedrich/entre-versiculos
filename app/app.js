@@ -117,10 +117,10 @@ function findBook(name) {
 // "Juan 3:16", "1jn 4.8", "sal 23" (capítulo solo → versículo 1)
 function parse(input) {
   const s = norm(input).replace(/^([123])\s*(?=\D)/, '$1 ');
-  const m = s.match(/^(.+?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d+))?$/);
+  const m = s.match(/^(.+?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d*))?$/);
   if (!m) return -1;
   const book = findBook(m[1]);
-  return state.lookup.get(book + ':' + Number(m[2]) + ':' + Number(m[3] ?? 1)) ?? -1;
+  return state.lookup.get(book + ':' + Number(m[2]) + ':' + Number(m[3] || 1)) ?? -1;
 }
 
 function label(n) {
@@ -167,6 +167,114 @@ const bookOf = n => state.refs[n][0];
 // Referencias que pasan todos los filtros (testamento y libro)
 function visibleRefs(all = getRefs()) {
   return state.book < 0 ? all : all.filter(r => bookOf(r.b) === state.book);
+}
+
+// ─── Autocompletado ────────────────────────────────────────────────────────
+// Desde la primera letra: libros → capítulos → versículos (con el texto, si ya
+// se bajó la versión elegida).
+
+const MAX_SUGGEST = 8;
+const ac = { items: [], active: -1, preview: null };
+
+function suggest(input) {
+  const s = norm(input).replace(/^([123])\s*(?=\D)/, '$1 ');
+  if (!s || !state.map) return [];
+  const { names, chapters } = state.map;
+  const m = s.match(/^(.+?)\.?\s+(\d+)(?:\s*[:.,]\s*(\d*))?$/);
+  const book = m ? findBook(m[1]) : -1;
+  if (book >= 0) {
+    const ch = m[2], counts = chapters[book];
+    if (m[3] === undefined) {
+      const out = [];
+      for (let c = 1; c <= counts.length && out.length < MAX_SUGGEST; c++) {
+        if (String(c).startsWith(ch)) out.push({ kind: 'chapter', label: names[book] + ' ' + c, meta: counts[c - 1] + ' versículos', book, c });
+      }
+      return out;
+    }
+    const c = Number(ch), verses = counts[c - 1];
+    if (!verses) return [];
+    const out = [];
+    for (let v = 1; v <= verses && out.length < MAX_SUGGEST; v++) {
+      if (String(v).startsWith(m[3])) {
+        const n = state.lookup.get(book + ':' + c + ':' + v);
+        out.push({ kind: 'verse', label: names[book] + ' ' + c + ':' + v, meta: ac.preview?.[n] || '', n });
+      }
+    }
+    return out;
+  }
+  // Libros: el nombre empieza así, alguna palabra empieza así ("juan" → 1 Juan) o una abreviatura
+  const scored = [];
+  names.forEach((name, i) => {
+    const n = norm(name);
+    const alias = Object.keys(ALIASES).some(k => ALIASES[k] === i && k.startsWith(s));
+    const rank = n.startsWith(s) ? 0 : n.split(' ').some(w => w.startsWith(s)) ? 1 : alias ? 2 : -1;
+    if (rank >= 0) scored.push({ rank, i });
+  });
+  return scored.sort((a, b) => a.rank - b.rank || a.i - b.i).slice(0, MAX_SUGGEST)
+    .map(({ i }) => ({ kind: 'book', label: names[i], meta: chapters[i].length + (chapters[i].length === 1 ? ' capítulo' : ' capítulos') }));
+}
+
+function openSuggest() {
+  ac.items = suggest($('q').value);
+  ac.active = -1;
+  const list = $('suggest');
+  list.replaceChildren(...ac.items.map((item, i) => {
+    const li = document.createElement('li');
+    li.id = 'sug-' + i;
+    li.setAttribute('role', 'option');
+    li.setAttribute('aria-selected', 'false');
+    li.className = 's-' + item.kind;
+    const label = document.createElement('strong');
+    label.textContent = item.label;
+    const meta = document.createElement('span');
+    meta.textContent = item.meta;
+    li.append(label, meta);
+    li.addEventListener('mousedown', e => e.preventDefault());   // no perder el foco del input
+    li.addEventListener('click', () => pick(i));
+    return li;
+  }));
+  const open = ac.items.length > 0 && document.activeElement === $('q');
+  list.hidden = !open;
+  $('q').setAttribute('aria-expanded', String(open));
+  $('q').removeAttribute('aria-activedescendant');
+}
+
+function closeSuggest() {
+  $('suggest').hidden = true;
+  $('q').setAttribute('aria-expanded', 'false');
+  $('q').removeAttribute('aria-activedescendant');
+  ac.active = -1;
+}
+
+function highlight(i) {
+  const options = $('suggest').children;
+  ac.active = (i + options.length) % options.length;
+  [...options].forEach((li, j) => li.setAttribute('aria-selected', String(j === ac.active)));
+  $('q').setAttribute('aria-activedescendant', 'sug-' + ac.active);
+  options[ac.active].scrollIntoView({ block: 'nearest' });
+}
+
+// Libro y capítulo completan el campo y siguen sugiriendo; un versículo abre el pasaje.
+function pick(i) {
+  const item = ac.items[i];
+  if (!item) return;
+  if (item.kind === 'verse') {
+    closeSuggest();
+    $('q').value = item.label;
+    search(item.label);
+    return;
+  }
+  $('q').value = item.kind === 'book' ? item.label + ' ' : item.label + ':';
+  $('q').focus();
+  openSuggest();
+}
+
+function prefetchPreview() {
+  if (!state.version || ac.preview) return;
+  loadText(state.version).then(text => {
+    ac.preview = text;
+    if (!$('suggest').hidden) openSuggest();
+  }, () => {});
 }
 
 // ─── Dibujo ────────────────────────────────────────────────────────────────
@@ -428,6 +536,7 @@ function setupVersions() {
 
 async function changeVersion(id) {
   state.version = id;
+  ac.preview = null;
   localStorage.setItem(VERSION_KEY, id);
   if (state.active < 0) { state.text = null; return; }
   const ticket = ++state.generation;
@@ -443,7 +552,28 @@ async function changeVersion(id) {
 
 // ─── Eventos ───────────────────────────────────────────────────────────────
 
-$('search').addEventListener('submit', e => { e.preventDefault(); search($('q').value); });
+$('search').addEventListener('submit', e => { e.preventDefault(); closeSuggest(); search($('q').value); });
+$('q').addEventListener('input', () => { showError(''); openSuggest(); });
+$('q').addEventListener('focus', () => { prefetchPreview(); openSuggest(); });
+$('q').addEventListener('blur', closeSuggest);
+$('q').addEventListener('keydown', e => {
+  const open = !$('suggest').hidden;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    if (!open) openSuggest();
+    if (!ac.items.length) return;
+    e.preventDefault();
+    highlight(ac.active + (e.key === 'ArrowDown' ? 1 : -1));
+  } else if (e.key === 'Enter' && open && ac.active >= 0) {
+    e.preventDefault();
+    pick(ac.active);
+  } else if (e.key === 'Tab' && open && ac.items.length && !e.shiftKey && ac.items[Math.max(ac.active, 0)].kind !== 'verse') {
+    e.preventDefault();
+    pick(Math.max(ac.active, 0));
+  } else if (e.key === 'Escape' && open) {
+    e.preventDefault();
+    closeSuggest();
+  }
+});
 for (const b of document.querySelectorAll('[data-ref]')) b.addEventListener('click', () => search(b.dataset.ref));
 $('reset').addEventListener('click', reset);
 $('version').addEventListener('change', e => changeVersion(e.target.value));

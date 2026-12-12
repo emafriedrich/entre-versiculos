@@ -102,6 +102,68 @@ form label {
   font-weight:650;
 }
 
+.combo {
+  position:relative;
+  flex:1;
+  min-width:0;
+}
+
+#suggest {
+  position:absolute;
+  z-index:20;
+  top:calc(100% + 6px);
+  left:0;
+  right:0;
+  margin:0;
+  padding:5px;
+  list-style:none;
+  max-height:min(60vh,420px);
+  overflow-y:auto;
+  background:var(--panel);
+  border:1px solid #4a4f6e;
+  border-radius:12px;
+  box-shadow:0 18px 40px -16px #000;
+  text-align:left;
+}
+
+#suggest li {
+  display:flex;
+  align-items:baseline;
+  gap:12px;
+  min-height:44px;
+  padding:10px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#suggest li:hover,#suggest li[aria-selected=true] {
+  background:var(--hover);
+}
+
+#suggest strong {
+  flex:none;
+  font-weight:600;
+}
+
+#suggest span {
+  flex:1;
+  min-width:0;
+  color:var(--muted);
+  font-size:.875rem;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+#suggest .s-book span,#suggest .s-chapter span {
+  text-align:right;
+}
+
+#suggest .s-verse span {
+  font-family:Georgia,serif;
+  font-size:.95rem;
+}
+
 .search {
   display:flex;
   gap:8px;
