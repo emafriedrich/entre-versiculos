@@ -1,0 +1,19 @@
+{
+  "name": "entre-versiculos",
+  "version": "1.0.0",
+  "description": "Mapa interactivo de referencias cruzadas de la Biblia en castellano, con varias versiones para leer. Es un sitio estático: no necesita npm, cuenta, API ni internet para usarse en local.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "knowledge:check": "node --experimental-strip-types kde/tools/knowledge-check.mts",
+    "knowledge:context": "node --experimental-strip-types kde/tools/knowledge-context.mts",
+    "knowledge": "node --experimental-strip-types kde/tools/knowledge.mts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

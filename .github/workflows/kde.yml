@@ -1,0 +1,35 @@
+# kde-version: 0.10.0
+name: Knowledge
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  knowledge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: |
+          if [ -f pnpm-lock.yaml ] || [ -f pnpm-workspace.yaml ]; then pnpm install
+          elif [ -f yarn.lock ]; then yarn install
+          else npm ci || npm install
+          fi
+      - run: npm run knowledge:check
+      - run: node --experimental-strip-types kde/tools/knowledge-context.mts --check
+      - name: Drift gate
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          DRIFT_BASE_REF: origin/${{ github.base_ref }}
+        run: node --experimental-strip-types kde/tools/drift-gate.mts
+      - name: Acceptance checks for specs promoted to implemented (DR-015)
+        if: github.event_name == 'pull_request'
+        run: node --experimental-strip-types kde/tools/knowledge.mts accept --promoted origin/${{ github.base_ref }}
