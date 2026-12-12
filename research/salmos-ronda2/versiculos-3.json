@@ -1,0 +1,1465 @@
+[
+ {
+  "ref": "31:1",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:2",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:3",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:4",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:5",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:6",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "31:7",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:8",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:9",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:10",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:11",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:12",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:13",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:14",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "exhorta",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:15",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:16",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:17",
+  "tags": [],
+  "nota": "Pide que los malvados queden en silencio en la muerte; tono de castigo."
+ },
+ {
+  "ref": "31:18",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "31:19",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:20",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:21",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:22",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "31:23",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Menciona el castigo a los orgullosos; quien carga culpa puede leerse ahí."
+ },
+ {
+  "ref": "31:24",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "exhorta",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:1",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:2",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:3",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:4",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:5",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:6",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:7",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:8",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:9",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:10",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:11",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:12",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:13",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:14",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:15",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:16",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:17",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:18",
+  "tags": [],
+  "nota": "Describe la ruina de los malvados; quien se siente culpable puede tomarlo como condena propia."
+ },
+ {
+  "ref": "73:19",
+  "tags": [],
+  "nota": "Habla del terror que acaba con los malvados; puede asustar a quien ya vive con miedo o culpa."
+ },
+ {
+  "ref": "73:20",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "73:21",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:22",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:23",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "culpa",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:24",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:25",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:26",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "73:27",
+  "tags": [],
+  "nota": "Anuncia destrucción para quienes se alejan de Dios; puede herir a quien hoy se siente lejos de él."
+ },
+ {
+  "ref": "73:28",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:1",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:2",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:3",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:4",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:5",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:6",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:7",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:8",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:9",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:10",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Atribuye el sufrimiento al enojo de Dios; puede reforzar la idea de que el dolor propio es castigo."
+ },
+ {
+  "ref": "102:11",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:12",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:13",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:14",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:15",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:16",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:17",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:18",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:19",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:20",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:21",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:22",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:23",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Atribuye a Dios el acortar la vida; delicado para quien está en duelo o enfermo."
+ },
+ {
+  "ref": "102:24",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:25",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:26",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "102:27",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "102:28",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:1",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:2",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:3",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:4",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:5",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:6",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:7",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:8",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:9",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "55:10",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "55:11",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "55:12",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:13",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:14",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:15",
+  "tags": [],
+  "nota": "Desea la muerte a los enemigos; no es un modelo para quien está herido por otros."
+ },
+ {
+  "ref": "55:16",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:17",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:18",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:19",
+  "tags": [],
+  "nota": "Anuncia dolor para los enemigos; tono de castigo."
+ },
+ {
+  "ref": "55:20",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:21",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:22",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "55:23",
+  "tags": [],
+  "nota": "Anuncia muerte temprana para los crueles; puede doler a quien perdió a alguien joven."
+ },
+ {
+  "ref": "77:1",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:2",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:3",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:4",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:5",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:6",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:7",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:8",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:9",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:10",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:11",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:12",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:13",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:14",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:15",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:16",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:17",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:18",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "77:19",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "77:20",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:1",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:2",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:3",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:4",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:5",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:6",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:7",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Promesa de protección total; puede doler a quien sí sufrió enfermedad, violencia o pérdida y se pregunte si le faltó fe."
+ },
+ {
+  "ref": "91:8",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "91:9",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:10",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Promesa de protección total; puede doler a quien sí sufrió enfermedad, violencia o pérdida y se pregunte si le faltó fe."
+ },
+ {
+  "ref": "91:11",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:12",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:13",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:14",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:15",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "91:16",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Promete larga vida; puede herir a quien está en duelo por alguien que murió joven."
+ }
+]

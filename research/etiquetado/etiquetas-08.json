@@ -1,0 +1,188 @@
+[
+{"inicio": 23598, "etiquetas": []},
+{"inicio": 23610, "etiquetas": []},
+{"inicio": 23619, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["14:24", "14:27"], "motivo": "En medio de la tormenta y la noche Jesús se acerca y pide no temer", "nota": ""}
+]},
+{"inicio": 23625, "etiquetas": [
+  {"tema": "3.4", "rol": "consuela", "fuerza": 3, "clave": ["14:30", "14:31"], "motivo": "Pedro duda y se hunde, pero Jesús lo sostiene al instante", "nota": ""},
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["14:30", "14:31"], "motivo": "El miedo lo hunde y su grito de auxilio es respondido de inmediato", "nota": ""}
+]},
+{"inicio": 23631, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["14:35", "14:36"], "motivo": "Los enfermos se acercan a Jesús y él los sana", "nota": "Que todos sanen puede doler a quien sigue enfermo."}
+]},
+{"inicio": 23634, "etiquetas": []},
+{"inicio": 23643, "etiquetas": []},
+{"inicio": 23648, "etiquetas": []},
+{"inicio": 23654, "etiquetas": [
+  {"tema": "3.5", "rol": "acompaña", "fuerza": 2, "clave": ["15:23", "15:25", "15:28"], "motivo": "Ante el silencio inicial de Jesús, la madre insiste y finalmente es escuchada", "nota": ""}
+]},
+{"inicio": 23662, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["15:30"], "motivo": "Jesús recibe a toda clase de enfermos y los sana", "nota": "Que todos sanen puede doler a quien sigue enfermo."}
+]},
+{"inicio": 23665, "etiquetas": []},
+{"inicio": 23673, "etiquetas": []},
+{"inicio": 23677, "etiquetas": []},
+{"inicio": 23685, "etiquetas": []},
+{"inicio": 23693, "etiquetas": []},
+{"inicio": 23700, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["17:6", "17:7"], "motivo": "Jesús toca a los aterrados discípulos y les dice que no teman", "nota": ""}
+]},
+{"inicio": 23714, "etiquetas": [
+  {"tema": "3.4", "rol": "exhorta", "fuerza": 2, "clave": ["17:20"], "motivo": "Una fe mínima, como semilla de mostaza, basta ante lo imposible", "nota": "Atribuir el fracaso a la poca fe puede herir a quien oró y no vio sanidad."}
+]},
+{"inicio": 23722, "etiquetas": []},
+{"inicio": 23724, "etiquetas": []},
+{"inicio": 23728, "etiquetas": []},
+{"inicio": 23734, "etiquetas": [
+  {"tema": "2.7", "rol": "exhorta", "fuerza": 2, "clave": ["18:8", "18:9"], "motivo": "Llama a cortar de raíz lo que lleva a caer una y otra vez", "nota": "Lenguaje figurado; leído literalmente puede alentar autolesión."}
+]},
+{"inicio": 23739, "etiquetas": [
+  {"tema": "2.10", "rol": "consuela", "fuerza": 3, "clave": ["18:12", "18:13", "18:14"], "motivo": "Dios sale a buscar al que se extravió y se alegra al encontrarlo", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["18:13", "18:14"], "motivo": "El Padre no quiere perder a ninguno, cada uno le importa", "nota": ""}
+]},
+{"inicio": 23742, "etiquetas": []},
+{"inicio": 23746, "etiquetas": []},
+{"inicio": 23748, "etiquetas": [
+  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["18:21", "18:22", "18:33"], "motivo": "Perdonar sin límite porque uno mismo recibió un perdón enorme", "nota": "El final (18:34-35) amenaza al que no perdona; puede angustiar a quien aún no logra perdonar."},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["18:27", "18:32"], "motivo": "El señor perdona por compasión una deuda imposible de pagar", "nota": ""}
+]},
+{"inicio": 23763, "etiquetas": []},
+{"inicio": 23775, "etiquetas": []},
+{"inicio": 23778, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["19:16", "19:25", "19:26"], "motivo": "La salvación es imposible para el hombre pero posible para Dios", "nota": ""}
+]},
+{"inicio": 23793, "etiquetas": [
+  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["20:12", "20:15"], "motivo": "Confronta la comparación y el resentimiento ante la generosidad con otros", "nota": ""}
+]},
+{"inicio": 23809, "etiquetas": []},
+{"inicio": 23812, "etiquetas": []},
+{"inicio": 23817, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["20:28"], "motivo": "Jesús vino a entregar su vida como rescate por muchos", "nota": ""}
+]},
+{"inicio": 23821, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["20:30", "20:32", "20:34"], "motivo": "Jesús se detiene ante el clamor de los ciegos y los sana con compasión", "nota": ""}
+]},
+{"inicio": 23827, "etiquetas": []},
+{"inicio": 23835, "etiquetas": []},
+{"inicio": 23838, "etiquetas": []},
+{"inicio": 23844, "etiquetas": []},
+{"inicio": 23849, "etiquetas": []},
+{"inicio": 23854, "etiquetas": [
+  {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["21:29", "21:31"], "motivo": "Cambiar de rumbo después de haber dicho que no sigue abierto y vale", "nota": ""}
+]},
+{"inicio": 23859, "etiquetas": []},
+{"inicio": 23873, "etiquetas": []},
+{"inicio": 23887, "etiquetas": []},
+{"inicio": 23895, "etiquetas": [
+  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["22:30", "22:32"], "motivo": "Jesús afirma la resurrección: Dios es Dios de vivos", "nota": ""}
+]},
+{"inicio": 23906, "etiquetas": []},
+{"inicio": 23913, "etiquetas": []},
+{"inicio": 23919, "etiquetas": []},
+{"inicio": 23931, "etiquetas": []},
+{"inicio": 23955, "etiquetas": []},
+{"inicio": 23958, "etiquetas": []},
+{"inicio": 23960, "etiquetas": [
+  {"tema": "4.9", "rol": "exhorta", "fuerza": 2, "clave": ["24:9", "24:13"], "motivo": "Anticipa odio por causa de Jesús y llama a perseverar hasta el fin", "nota": "Pasaje apocalíptico con imágenes de juicio y tribulación."},
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["24:6"], "motivo": "Ante guerras y rumores, pide no alarmarse porque nada escapa al plan", "nota": ""}
+]},
+{"inicio": 23986, "etiquetas": []},
+{"inicio": 24009, "etiquetas": []},
+{"inicio": 24022, "etiquetas": []},
+{"inicio": 24039, "etiquetas": []},
+{"inicio": 24055, "etiquetas": []},
+{"inicio": 24060, "etiquetas": []},
+{"inicio": 24068, "etiquetas": []},
+{"inicio": 24071, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["26:26", "26:28"], "motivo": "Jesús entrega su cuerpo y su sangre para el perdón de pecados", "nota": ""}
+]},
+{"inicio": 24085, "etiquetas": []},
+{"inicio": 24088, "etiquetas": []},
+{"inicio": 24090, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["26:37", "26:38", "26:39"], "motivo": "Jesús mismo siente una tristeza mortal y la lleva a su Padre", "nota": ""},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["26:38", "26:40"], "motivo": "Pide compañía en su angustia y encuentra a sus amigos dormidos", "nota": ""}
+]},
+{"inicio": 24101, "etiquetas": [
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["26:49", "26:50", "26:56"], "motivo": "Traicionado con un beso por un amigo y abandonado por todos", "nota": ""}
+]},
+{"inicio": 24111, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["26:59", "26:67"], "motivo": "Jesús es acusado con testigos falsos y maltratado injustamente", "nota": ""}
+]},
+{"inicio": 24123, "etiquetas": [
+  {"tema": "2.3", "rol": "acompaña", "fuerza": 3, "clave": ["26:74", "26:75"], "motivo": "Pedro niega a Jesús y, al recordar, llora amargamente su falla", "nota": ""}
+]},
+{"inicio": 24130, "etiquetas": []},
+{"inicio": 24132, "etiquetas": []},
+{"inicio": 24140, "etiquetas": []},
+{"inicio": 24144, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["27:18", "27:23", "27:26"], "motivo": "Un inocente es condenado por envidia y presión de la multitud", "nota": ""}
+]},
+{"inicio": 24160, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["27:46"], "motivo": "Jesús en la cruz da voz al sentimiento de abandono por Dios", "nota": ""}
+]},
+{"inicio": 24186, "etiquetas": []},
+{"inicio": 24191, "etiquetas": []},
+{"inicio": 24196, "etiquetas": [
+  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["28:6", "28:7"], "motivo": "La tumba vacía muestra que la muerte no tuvo la última palabra", "nota": ""},
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["28:5", "28:10"], "motivo": "El ángel y Jesús resucitado repiten a las mujeres que no teman", "nota": ""}
+]},
+{"inicio": 24206, "etiquetas": []},
+{"inicio": 24211, "etiquetas": [
+  {"tema": "1.4", "rol": "consuela", "fuerza": 2, "clave": ["28:20"], "motivo": "Promesa de su presencia constante todos los días", "nota": ""},
+  {"tema": "3.4", "rol": "consuela", "fuerza": 2, "clave": ["28:17", "28:18"], "motivo": "Aunque algunos dudaban, Jesús se acerca y les habla igual", "nota": ""}
+]},
+{"inicio": 26045, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["1:12", "1:14"], "motivo": "Quien recibe a Jesús y cree en él llega a ser hijo de Dios", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["1:14", "1:16"], "motivo": "En Jesús llega una gracia abundante, una tras otra", "nota": ""}
+]},
+{"inicio": 26063, "etiquetas": []},
+{"inicio": 26073, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["1:29"], "motivo": "Jesús presentado como quien quita el pecado del mundo", "nota": ""}
+]},
+{"inicio": 26079, "etiquetas": []},
+{"inicio": 26087, "etiquetas": []},
+{"inicio": 26096, "etiquetas": []},
+{"inicio": 26108, "etiquetas": []},
+{"inicio": 26121, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["3:3", "3:5", "3:15"], "motivo": "Explica la necesidad de nacer de nuevo y creer para tener vida eterna", "nota": ""}
+]},
+{"inicio": 26136, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["3:16", "3:17"], "motivo": "Dios entregó a su Hijo para que quien cree tenga vida eterna", "nota": ""},
+  {"tema": "3.8", "rol": "consuela", "fuerza": 3, "clave": ["3:17", "3:18"], "motivo": "Jesús no vino a condenar; el que cree no es condenado", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["3:16"], "motivo": "Muestra el tamaño del amor de Dios por el mundo", "nota": ""}
+]},
+{"inicio": 26142, "etiquetas": [
+  {"tema": "3.2", "rol": "anuncia", "fuerza": 2, "clave": ["3:36"], "motivo": "El que cree en el Hijo ya tiene vida eterna", "nota": ""}
+]},
+{"inicio": 26163, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["4:10", "4:14"], "motivo": "Jesús ofrece un agua viva que sacia para siempre a quien la pide", "nota": ""},
+  {"tema": "2.2", "rol": "consuela", "fuerza": 2, "clave": ["4:18", "4:29", "4:39"], "motivo": "Jesús conoce su pasado entero y aun así la busca y la convierte en testigo", "nota": ""}
+]},
+{"inicio": 26199, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["4:47", "4:50"], "motivo": "Un padre ruega por su hijo moribundo y Jesús le devuelve la vida", "nota": "Puede doler a quien perdió un hijo pese a haber orado."}
+]},
+{"inicio": 26211, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["5:5", "5:6", "5:8"], "motivo": "Jesús se fija en alguien enfermo durante décadas y lo levanta", "nota": "5:14 podría leerse como que la enfermedad es castigo por pecado."},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["5:7"], "motivo": "El enfermo expresa que no tiene a nadie que lo ayude", "nota": ""}
+]},
+{"inicio": 26229, "etiquetas": [
+  {"tema": "3.2", "rol": "consuela", "fuerza": 3, "clave": ["5:24"], "motivo": "Quien cree ya tiene vida eterna y pasó de muerte a vida", "nota": ""},
+  {"tema": "3.8", "rol": "consuela", "fuerza": 2, "clave": ["5:24"], "motivo": "El que oye y cree no vendrá a condenación", "nota": ""}
+]},
+{"inicio": 26236, "etiquetas": []},
+{"inicio": 26258, "etiquetas": []},
+{"inicio": 26273, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["6:18", "6:20"], "motivo": "En la oscuridad y el viento, Jesús se acerca y pide no temer", "nota": ""}
+]},
+{"inicio": 26279, "etiquetas": []},
+{"inicio": 26282, "etiquetas": [
+  {"tema": "3.2", "rol": "consuela", "fuerza": 3, "clave": ["6:37", "6:39", "6:40"], "motivo": "Jesús no rechaza a quien viene y no pierde a ninguno de los suyos", "nota": ""},
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["6:35", "6:47"], "motivo": "Venir a Jesús y creer en él da vida eterna", "nota": ""}
+]},
+{"inicio": 26317, "etiquetas": [
+  {"tema": "3.4", "rol": "acompaña", "fuerza": 2, "clave": ["6:60", "6:67", "6:68"], "motivo": "Ante palabras difíciles muchos se van; Pedro reconoce que no hay otro adonde ir", "nota": ""}
+]},
+{"inicio": 26329, "etiquetas": []},
+{"inicio": 26338, "etiquetas": []}
+]

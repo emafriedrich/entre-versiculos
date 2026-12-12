@@ -1,0 +1,256 @@
+[
+{"inicio": 18615, "etiquetas": [
+  {"tema": "3.10", "rol": "consuela", "fuerza": 2, "clave": ["48:17", "48:18"], "motivo": "Dios se presenta como quien enseña y guía por el camino correcto a su pueblo.", "nota": "El pasaje es mayormente reproche por infidelidad."}
+]},
+{"inicio": 18637, "etiquetas": [
+  {"tema": "1.8", "rol": "acompaña", "fuerza": 2, "clave": ["49:4", "49:5"], "motivo": "El siervo siente que se esforzó en vano, pero confía en que Dios valora su trabajo.", "nota": ""}
+]},
+{"inicio": 18644, "etiquetas": [
+  {"tema": "3.6", "rol": "consuela", "fuerza": 3, "clave": ["49:14", "49:15", "49:16"], "motivo": "Ante el sentimiento de abandono, Dios asegura que nunca olvida, más que una madre.", "nota": "49:26 contiene imágenes violentas de castigo a los enemigos."},
+  {"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["49:13", "49:23"], "motivo": "Quien espera en Dios no queda defraudado; anuncio de consuelo y restauración.", "nota": ""}
+]},
+{"inicio": 18663, "etiquetas": [
+  {"tema": "3.9", "rol": "exhorta", "fuerza": 2, "clave": ["50:10"], "motivo": "Invita a quien camina sin luz a apoyarse y confiar en el nombre de Dios.", "nota": "50:11 anuncia castigo."},
+  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["50:6", "50:7", "50:8"], "motivo": "El siervo maltratado e insultado se sabe sostenido por Dios, que defiende su causa.", "nota": ""}
+]},
+{"inicio": 18674, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["51:7", "51:12", "51:13"], "motivo": "Dios se presenta como consolador y pide no temer a hombres pasajeros.", "nota": "51:17-20 describe la copa de la ira de Dios sobre Jerusalén."},
+  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["51:3", "51:11"], "motivo": "Promete que la tristeza y el lamento terminarán y vendrá alegría.", "nota": ""}
+]},
+{"inicio": 18697, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["52:12"], "motivo": "Dios va delante y detrás de su pueblo, protegiéndolo en el camino.", "nota": ""}
+]},
+{"inicio": 18709, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["53:5", "53:6", "53:11"], "motivo": "El siervo carga el castigo de todos para dar paz y justificar a muchos.", "nota": "53:5 'por sus heridas somos sanados' no es promesa de sanidad física inmediata."},
+  {"tema": "2.1", "rol": "anuncia", "fuerza": 3, "clave": ["53:5", "53:6"], "motivo": "La culpa propia fue puesta sobre otro que la cargó en nuestro lugar.", "nota": ""},
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["53:3", "53:4"], "motivo": "Un varón de dolores que conoce el sufrimiento y carga con el nuestro.", "nota": ""}
+]},
+{"inicio": 18724, "etiquetas": [
+  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["54:7", "54:8", "54:10"], "motivo": "Dios promete compasión eterna y un amor que no se aparta aunque todo se mueva.", "nota": ""},
+  {"tema": "2.2", "rol": "consuela", "fuerza": 2, "clave": ["54:4"], "motivo": "Promete que la vergüenza del pasado quedará olvidada.", "nota": ""},
+  {"tema": "4.7", "rol": "consuela", "fuerza": 2, "clave": ["54:5", "54:6"], "motivo": "A la esposa despedida y afligida, Dios mismo se ofrece como esposo que la recibe.", "nota": ""}
+]},
+{"inicio": 18741, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["55:1", "55:3", "55:7"], "motivo": "Invitación gratuita a venir a Dios para tener vida, sin pago.", "nota": ""},
+  {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["55:6", "55:7"], "motivo": "Llama al pecador a dejar su camino y volver, porque Dios perdona por completo.", "nota": ""},
+  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["55:6", "55:7"], "motivo": "Invita a buscar a Dios mientras está cerca y regresar a él.", "nota": ""}
+]},
+{"inicio": 18754, "etiquetas": [
+  {"tema": "4.3", "rol": "consuela", "fuerza": 2, "clave": ["56:3", "56:5"], "motivo": "Al que no puede tener hijos, Dios le promete un nombre eterno mejor que hijos.", "nota": ""},
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["56:3", "56:5"], "motivo": "Quien se siente excluido o 'árbol seco' recibe lugar y nombre en la casa de Dios.", "nota": ""}
+]},
+{"inicio": 18766, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["57:15", "57:18"], "motivo": "Dios habita con el abatido para reanimarlo y consolar a los tristes.", "nota": "La mayor parte del pasaje acusa de idolatría y anuncia juicio."},
+  {"tema": "2.10", "rol": "consuela", "fuerza": 2, "clave": ["57:17", "57:18", "57:19"], "motivo": "Aunque el pueblo se alejó, Dios promete sanarlo, guiarlo y darle paz.", "nota": ""}
+]},
+{"inicio": 18787, "etiquetas": []},
+{"inicio": 18799, "etiquetas": []},
+{"inicio": 18801, "etiquetas": [
+  {"tema": "2.4", "rol": "acompaña", "fuerza": 2, "clave": ["59:12", "59:13"], "motivo": "Pone en palabras una confesión honesta de pecados y rebeldía ante Dios.", "nota": "59:2 vincula el silencio de Dios con el pecado; puede herir a quien ora sin respuesta."}
+]},
+{"inicio": 18822, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["60:20"], "motivo": "Dios será luz eterna y pondrá fin a los días de tristeza.", "nota": "60:12 anuncia destrucción de naciones."},
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["60:15"], "motivo": "La que fue abandonada y odiada será motivo de orgullo y alegría.", "nota": ""}
+]},
+{"inicio": 18844, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 3, "clave": ["61:1", "61:2", "61:3"], "motivo": "Misión de consolar a los tristes y cambiar el luto por alegría.", "nota": ""},
+  {"tema": "4.6", "rol": "consuela", "fuerza": 2, "clave": ["61:1"], "motivo": "Anuncia sanidad para los de corazón herido.", "nota": ""},
+  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["61:10"], "motivo": "Expresa el gozo de sentirse vestido de salvación por Dios.", "nota": ""}
+]},
+{"inicio": 18855, "etiquetas": [
+  {"tema": "4.6", "rol": "consuela", "fuerza": 2, "clave": ["62:4", "62:5", "62:12"], "motivo": "La llamada abandonada pasa a ser deseada y motivo de alegría para Dios.", "nota": ""},
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["62:3", "62:4"], "motivo": "Dios la considera corona hermosa y se deleita en ella.", "nota": ""}
+]},
+{"inicio": 18867, "etiquetas": []},
+{"inicio": 18873, "etiquetas": [
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["63:7"], "motivo": "Recuerda con gratitud las misericordias y bondades de Dios.", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["63:9"], "motivo": "Dios mismo, por amor, sufrió con su pueblo y lo llevó en brazos.", "nota": ""}
+]},
+{"inicio": 18881, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["63:15", "64:12"], "motivo": "Clamor a un Dios que parece ausente y callado ante el dolor.", "nota": ""},
+  {"tema": "2.5", "rol": "acompaña", "fuerza": 2, "clave": ["64:6", "64:8", "64:9"], "motivo": "Reconoce que hasta lo bueno está manchado, pero se entrega como barro al Padre.", "nota": ""}
+]},
+{"inicio": 18898, "etiquetas": []},
+{"inicio": 18914, "etiquetas": [
+  {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["65:17", "65:19"], "motivo": "Promesa de una creación nueva sin llanto ni lamento.", "nota": ""},
+  {"tema": "3.5", "rol": "consuela", "fuerza": 2, "clave": ["65:24"], "motivo": "Dios promete responder aun antes de que le pidan.", "nota": ""}
+]},
+{"inicio": 18923, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["66:2", "66:13"], "motivo": "Dios mira al de espíritu herido y lo consuela como una madre.", "nota": "66:15-16 y 66:24 describen juicio con fuego."}
+]},
+{"inicio": 20311, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["1:2", "1:16"], "motivo": "Llanto nocturno y lágrimas de quien no encuentra quién la consuele.", "nota": "Atribuye el sufrimiento al pecado; 1:21-22 pide castigo para los enemigos."},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 3, "clave": ["1:1", "1:2", "1:21"], "motivo": "Expresa la soledad de quien quedó sin nadie que la acompañe.", "nota": ""},
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["1:2", "1:19"], "motivo": "Lamenta la traición de amigos y seres queridos.", "nota": ""}
+]},
+{"inicio": 20333, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["2:11", "2:18", "2:19"], "motivo": "Llanto sin consuelo y llamado a derramar el corazón ante Dios.", "nota": "Presenta a Dios como enemigo y describe muertes de niños con crudeza."},
+  {"tema": "3.7", "rol": "acompaña", "fuerza": 2, "clave": ["2:5", "2:20"], "motivo": "Se le reclama a Dios por qué permitió tanta destrucción.", "nota": ""}
+]},
+{"inicio": 20355, "etiquetas": [
+  {"tema": "1.5", "rol": "consuela", "fuerza": 3, "clave": ["3:18", "3:21", "3:22"], "motivo": "De la esperanza agotada a recordar que la misericordia de Dios no se acaba.", "nota": "3:39 liga el dolor al castigo por pecado; 3:64-66 pide castigo a enemigos."},
+  {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["3:22", "3:23", "3:24"], "motivo": "Misericordias nuevas cada mañana sostienen la esperanza en Dios.", "nota": ""},
+  {"tema": "3.5", "rol": "acompaña", "fuerza": 2, "clave": ["3:8", "3:44", "3:56"], "motivo": "Siente que su oración no llega, y luego reconoce que Dios lo escuchó.", "nota": ""}
+]},
+{"inicio": 20421, "etiquetas": []},
+{"inicio": 20443, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["5:20", "5:21"], "motivo": "Pregunta por qué Dios olvidó y se alejó, y le ruega volver.", "nota": "Termina sin resolución, con sensación de rechazo."},
+  {"tema": "2.10", "rol": "acompaña", "fuerza": 2, "clave": ["5:21"], "motivo": "Pide a Dios que lo haga volver a él y renueve sus días.", "nota": ""},
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["5:15", "5:17"], "motivo": "Expresa la alegría perdida y el corazón debilitado.", "nota": ""}
+]},
+{"inicio": 23145, "etiquetas": []},
+{"inicio": 23162, "etiquetas": [
+  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["1:21", "1:23"], "motivo": "Jesús viene a salvar de los pecados; Dios con nosotros.", "nota": ""}
+]},
+{"inicio": 23170, "etiquetas": []},
+{"inicio": 23182, "etiquetas": []},
+{"inicio": 23185, "etiquetas": [
+  {"tema": "4.2", "rol": "acompaña", "fuerza": 2, "clave": ["2:18"], "motivo": "Una madre que llora a sus hijos y no quiere ser consolada.", "nota": "Relata la matanza de niños."}
+]},
+{"inicio": 23188, "etiquetas": []},
+{"inicio": 23193, "etiquetas": [
+  {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["3:2", "3:6", "3:8"], "motivo": "Llamado a arrepentirse, confesar pecados y vivir de acuerdo.", "nota": "3:10-12 habla de fuego para quien no da fruto."}
+]},
+{"inicio": 23205, "etiquetas": []},
+{"inicio": 23210, "etiquetas": [
+  {"tema": "2.7", "rol": "exhorta", "fuerza": 2, "clave": ["4:4", "4:10"], "motivo": "Jesús resiste la tentación apoyándose en la palabra de Dios.", "nota": ""}
+]},
+{"inicio": 23221, "etiquetas": []},
+{"inicio": 23227, "etiquetas": []},
+{"inicio": 23235, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 3, "clave": ["5:4"], "motivo": "Promete consuelo a quienes lloran.", "nota": ""},
+  {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["5:10", "5:11", "5:12"], "motivo": "Declara bienaventurados a los perseguidos e insultados por su fe.", "nota": ""}
+]},
+{"inicio": 23247, "etiquetas": []},
+{"inicio": 23251, "etiquetas": []},
+{"inicio": 23255, "etiquetas": [
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 3, "clave": ["5:22", "5:24"], "motivo": "Toma en serio el enojo y pide reconciliarse con el hermano.", "nota": ""}
+]},
+{"inicio": 23261, "etiquetas": [
+  {"tema": "2.9", "rol": "exhorta", "fuerza": 3, "clave": ["5:28", "5:29"], "motivo": "El deseo sexual desordenado empieza en el corazón; pide cortar de raíz.", "nota": "5:29-30 es lenguaje figurado; no debe leerse como invitación a dañarse."}
+]},
+{"inicio": 23265, "etiquetas": [
+  {"tema": "4.7", "rol": "exhorta", "fuerza": 2, "clave": ["5:32"], "motivo": "Enseñanza directa de Jesús sobre la seriedad del divorcio.", "nota": "Puede herir a personas divorciadas o abandonadas si se lee sin contexto pastoral."}
+]},
+{"inicio": 23267, "etiquetas": []},
+{"inicio": 23272, "etiquetas": [
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["5:38", "5:39"], "motivo": "Pide renunciar a la venganza ante quien hace daño.", "nota": "No debe usarse para justificar quedarse en una situación de abuso."}
+]},
+{"inicio": 23277, "etiquetas": [
+  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["5:44", "5:45"], "motivo": "Llama a amar y orar por quienes hacen daño, como hace el Padre.", "nota": ""}
+]},
+{"inicio": 23283, "etiquetas": []},
+{"inicio": 23287, "etiquetas": [
+  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["6:12", "6:14"], "motivo": "Une el perdón recibido de Dios con perdonar a otros.", "nota": "6:15 puede pesar sobre quien todavía no logra perdonar."},
+  {"tema": "2.7", "rol": "exhorta", "fuerza": 2, "clave": ["6:13"], "motivo": "Enseña a pedir a Dios ayuda para no caer en tentación.", "nota": ""}
+]},
+{"inicio": 23298, "etiquetas": []},
+{"inicio": 23301, "etiquetas": [
+  {"tema": "6.4", "rol": "exhorta", "fuerza": 2, "clave": ["6:19", "6:20", "6:21"], "motivo": "Invita a poner el corazón en lo eterno y no en acumular bienes.", "nota": ""}
+]},
+{"inicio": 23304, "etiquetas": []},
+{"inicio": 23306, "etiquetas": [
+  {"tema": "1.2", "rol": "consuela", "fuerza": 3, "clave": ["6:25", "6:26", "6:34"], "motivo": "Jesús invita a no vivir preocupado porque el Padre cuida de cada uno.", "nota": ""},
+  {"tema": "4.10", "rol": "consuela", "fuerza": 2, "clave": ["6:31", "6:32", "6:33"], "motivo": "El Padre sabe que necesitamos comida y ropa, y provee.", "nota": ""}
+]},
+{"inicio": 23317, "etiquetas": []},
+{"inicio": 23323, "etiquetas": [
+  {"tema": "3.5", "rol": "exhorta", "fuerza": 2, "clave": ["7:7", "7:11"], "motivo": "Anima a seguir pidiendo a un Padre que da cosas buenas.", "nota": "Puede doler a quien pidió algo concreto y no lo recibió."}
+]},
+{"inicio": 23329, "etiquetas": [
+  {"tema": "3.1", "rol": "exhorta", "fuerza": 2, "clave": ["7:13", "7:14"], "motivo": "Invita a entrar por el camino estrecho que lleva a la vida.", "nota": ""}
+]},
+{"inicio": 23331, "etiquetas": []},
+{"inicio": 23337, "etiquetas": []},
+{"inicio": 23340, "etiquetas": [
+  {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["7:24", "7:25"], "motivo": "Quien edifica sobre las palabras de Jesús resiste las tormentas.", "nota": ""}
+]},
+{"inicio": 23344, "etiquetas": []},
+{"inicio": 23346, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 3, "clave": ["8:2", "8:3"], "motivo": "Jesús toca al enfermo excluido y muestra que quiere sanarlo.", "nota": "La sanidad inmediata no es promesa para todo enfermo."}
+]},
+{"inicio": 23350, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["8:6", "8:7"], "motivo": "Jesús responde con disposición al ruego por un enfermo que sufre.", "nota": "8:13 'como has creído' puede herir a quien no vio sanidad."}
+]},
+{"inicio": 23359, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["8:16", "8:17"], "motivo": "Jesús sana a muchos y carga con nuestras enfermedades.", "nota": ""}
+]},
+{"inicio": 23363, "etiquetas": []},
+{"inicio": 23368, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["8:25", "8:26"], "motivo": "En medio de la tormenta, Jesús calma el mar y el miedo.", "nota": ""}
+]},
+{"inicio": 23373, "etiquetas": []},
+{"inicio": 23380, "etiquetas": [
+  {"tema": "2.1", "rol": "consuela", "fuerza": 3, "clave": ["9:2", "9:6"], "motivo": "Jesús declara perdonados los pecados y tiene autoridad para hacerlo.", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["9:2"], "motivo": "Lo llama hijo y lo anima antes de cualquier otra cosa.", "nota": ""}
+]},
+{"inicio": 23388, "etiquetas": [
+  {"tema": "2.5", "rol": "consuela", "fuerza": 3, "clave": ["9:12", "9:13"], "motivo": "Jesús vino a buscar pecadores, como el médico busca a los enfermos.", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["9:10", "9:13"], "motivo": "Come con pecadores mal vistos y prefiere la misericordia.", "nota": ""}
+]},
+{"inicio": 23393, "etiquetas": []},
+{"inicio": 23397, "etiquetas": []},
+{"inicio": 23399, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 3, "clave": ["9:20", "9:21", "9:22"], "motivo": "Tras años de enfermedad, la mujer es vista, llamada hija y sanada.", "nota": "'Tu fe te ha sanado' puede herir a quien no sanó."}
+]},
+{"inicio": 23402, "etiquetas": [
+  {"tema": "4.2", "rol": "consuela", "fuerza": 2, "clave": ["9:24", "9:25"], "motivo": "Jesús toma de la mano a la niña muerta y la levanta.", "nota": "Para quien perdió un hijo, el relato no es promesa de resurrección inmediata."}
+]},
+{"inicio": 23406, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["9:27", "9:29"], "motivo": "Jesús responde al clamor de dos ciegos y los sana.", "nota": "'Conforme a su fe' puede herir a quien no fue sanado."}
+]},
+{"inicio": 23411, "etiquetas": []},
+{"inicio": 23414, "etiquetas": [
+  {"tema": "1.7", "rol": "consuela", "fuerza": 2, "clave": ["9:36"], "motivo": "Jesús siente compasión de los agotados y desamparados.", "nota": ""}
+]},
+{"inicio": 23418, "etiquetas": []},
+{"inicio": 23422, "etiquetas": []},
+{"inicio": 23433, "etiquetas": [
+  {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["10:19", "10:20", "10:22"], "motivo": "Ante la persecución por la fe, promete la ayuda del Espíritu.", "nota": ""}
+]},
+{"inicio": 23443, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["10:29", "10:30", "10:31"], "motivo": "No temer: el Padre cuida hasta el más pequeño detalle de cada vida.", "nota": ""},
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["10:31"], "motivo": "Afirma el gran valor de cada persona ante Dios.", "nota": ""}
+]},
+{"inicio": 23449, "etiquetas": []},
+{"inicio": 23451, "etiquetas": []},
+{"inicio": 23457, "etiquetas": []},
+{"inicio": 23461, "etiquetas": [
+  {"tema": "3.4", "rol": "acompaña", "fuerza": 2, "clave": ["11:3", "11:4", "11:5"], "motivo": "Juan duda desde la cárcel y Jesús responde con evidencias, sin reproche.", "nota": ""}
+]},
+{"inicio": 23466, "etiquetas": []},
+{"inicio": 23479, "etiquetas": []},
+{"inicio": 23484, "etiquetas": [
+  {"tema": "1.7", "rol": "consuela", "fuerza": 3, "clave": ["11:28", "11:29", "11:30"], "motivo": "Jesús invita a los agotados y cargados a encontrar descanso en él.", "nota": ""},
+  {"tema": "1.2", "rol": "consuela", "fuerza": 2, "clave": ["11:28", "11:29"], "motivo": "Ofrece alivio a quien vive desbordado por sus cargas.", "nota": ""}
+]},
+{"inicio": 23490, "etiquetas": []},
+{"inicio": 23498, "etiquetas": []},
+{"inicio": 23504, "etiquetas": [
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["12:20"], "motivo": "El siervo de Dios no descarta al débil ni al que está por apagarse.", "nota": ""}
+]},
+{"inicio": 23511, "etiquetas": []},
+{"inicio": 23520, "etiquetas": []},
+{"inicio": 23522, "etiquetas": []},
+{"inicio": 23527, "etiquetas": []},
+{"inicio": 23530, "etiquetas": []},
+{"inicio": 23532, "etiquetas": []},
+{"inicio": 23535, "etiquetas": [
+  {"tema": "1.4", "rol": "consuela", "fuerza": 2, "clave": ["12:49", "12:50"], "motivo": "Jesús llama familia suya a quienes hacen la voluntad del Padre.", "nota": ""}
+]},
+{"inicio": 23540, "etiquetas": []},
+{"inicio": 23549, "etiquetas": []},
+{"inicio": 23557, "etiquetas": []},
+{"inicio": 23563, "etiquetas": []},
+{"inicio": 23570, "etiquetas": []},
+{"inicio": 23572, "etiquetas": []},
+{"inicio": 23573, "etiquetas": []},
+{"inicio": 23575, "etiquetas": []},
+{"inicio": 23583, "etiquetas": []},
+{"inicio": 23584, "etiquetas": []},
+{"inicio": 23586, "etiquetas": []},
+{"inicio": 23590, "etiquetas": []},
+{"inicio": 23592, "etiquetas": [
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["13:55", "13:57"], "motivo": "Jesús es despreciado por los de su propio pueblo y su casa.", "nota": ""}
+]}
+]

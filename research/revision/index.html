@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión del etiquetado por tema</title>
+<style>
+  :root { --bg:#15161f; --panel:#1f2130; --edge:#33364a; --text:#ece9f5; --muted:#9a9cb3; --si:#4fbf8f; --no:#e06c75; --rev:#e5b45a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:20px 16px 80px; }
+  h1 { font-size:1.3rem; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .bar { position:sticky; top:0; z-index:2; background:var(--bg); padding:10px 0; border-bottom:1px solid var(--edge); }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  select, textarea, button { font:inherit; color:inherit; background:var(--panel); border:1px solid var(--edge); border-radius:8px; }
+  select { padding:6px 8px; }
+  .progress { margin-top:8px; font-size:.9rem; color:var(--muted); }
+  .meter { height:6px; background:var(--edge); border-radius:3px; overflow:hidden; margin-top:4px; }
+  .meter i { display:block; height:100%; background:var(--si); width:0; }
+  .card { background:var(--panel); border:1px solid var(--edge); border-left:4px solid var(--edge); border-radius:10px; padding:14px 16px; margin:14px 0; }
+  .card:focus-within, .card.current { outline:2px solid #7c74c9; }
+  .card[data-d=si] { border-left-color:var(--si); }
+  .card[data-d=no] { border-left-color:var(--no); opacity:.75; }
+  .card[data-d=revisar] { border-left-color:var(--rev); }
+  .head { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .ref { font-weight:600; font-size:1.05rem; }
+  .tags { color:var(--muted); font-size:.85rem; }
+  .ob { color:#62bcea; }
+  .motivo { margin:6px 0 0; }
+  .nota { margin:6px 0 0; color:var(--rev); }
+  .text { font:1rem/1.55 Georgia,serif; margin:10px 0; color:#cfcde0; }
+  .text sup { color:var(--muted); font-size:.7em; margin-right:2px; }
+  .text mark { background:#4a3f7a; color:var(--text); border-radius:3px; padding:0 2px; }
+  .text.short .far { display:none; }
+  .more { background:none; border:none; color:#9289fa; padding:0; cursor:pointer; font-size:.85rem; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; align-items:flex-start; }
+  .actions button { padding:6px 14px; cursor:pointer; }
+  .actions button[aria-pressed=true][data-v=si] { background:var(--si); color:#111; border-color:var(--si); }
+  .actions button[aria-pressed=true][data-v=no] { background:var(--no); color:#111; border-color:var(--no); }
+  .actions button[aria-pressed=true][data-v=revisar] { background:var(--rev); color:#111; border-color:var(--rev); }
+  textarea { width:100%; margin-top:8px; padding:8px; min-height:38px; resize:vertical; }
+  .saved { color:var(--muted); font-size:.8rem; min-height:1em; }
+  .help { color:var(--muted); font-size:.85rem; }
+  kbd { border:1px solid var(--edge); border-radius:4px; padding:0 4px; font-size:.8rem; }
+  .empty { color:var(--muted); padding:30px 0; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Revisión del etiquetado por tema</h1>
+  <p class="sub">Marcá cada pasaje: <b>Sí</b> sirve para ese tema, <b>No</b> no sirve, <b>Revisar</b> con una aclaración. Todo se guarda solo.</p>
+  <div class="bar">
+    <div class="filters">
+      <label>Tema <select id="tema"></select></label>
+      <label>Fuente
+        <select id="fuente">
+          <option value="">Todas</option>
+          <option value="propia">Etiquetado propio</option>
+          <option value="openbible">Candidatos OpenBible</option>
+        </select>
+      </label>
+      <label>Mostrar
+        <select id="estado">
+          <option value="pendientes">Pendientes</option>
+          <option value="">Todas</option>
+          <option value="si">Sí</option>
+          <option value="no">No</option>
+          <option value="revisar">Revisar</option>
+        </select>
+      </label>
+    </div>
+    <div class="progress"><span id="prog"></span><div class="meter"><i id="meter"></i></div></div>
+    <p class="help">Atajos: <kbd>j</kbd>/<kbd>k</kbd> siguiente/anterior · <kbd>s</kbd> Sí · <kbd>n</kbd> No · <kbd>r</kbd> Revisar (abre la aclaración)</p>
+  </div>
+  <div id="list"></div>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const S = { temas: [], items: [], dec: {}, current: 0 };
+const nf = new Intl.NumberFormat('es-AR');
+const LABEL = { si: 'Sí', no: 'No', revisar: 'Revisar' };
+
+async function save(id, decision, comentario, card) {
+  const out = card.querySelector('.saved');
+  try {
+    const r = await fetch('/api/decision', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id, decision, comentario }) });
+    if (!r.ok) throw new Error();
+    if (decision || comentario.trim()) S.dec[id] = { decision, comentario }; else delete S.dec[id];
+    out.textContent = 'Guardado ' + new Date().toLocaleTimeString('es-AR');
+    progress(); temaOptions();
+  } catch { out.textContent = 'No se pudo guardar: ¿está corriendo scripts/review_server.py?'; }
+}
+
+function visible() {
+  const tema = $('tema').value, fuente = $('fuente').value, estado = $('estado').value;
+  return S.items.filter(x => (!tema || x.tema === tema) && (!fuente || x.fuente === fuente) && (
+    !estado || (estado === 'pendientes' ? !S.dec[x.id]?.decision : S.dec[x.id]?.decision === estado)));
+}
+
+function progress() {
+  const done = S.items.filter(x => S.dec[x.id]?.decision).length;
+  $('prog').textContent = nf.format(done) + ' de ' + nf.format(S.items.length) + ' revisadas';
+  $('meter').style.width = (100 * done / S.items.length) + '%';
+}
+
+function temaOptions() {
+  const sel = $('tema'), keep = sel.value;
+  const opts = S.temas.map(t => {
+    const all = S.items.filter(x => x.tema === t.id);
+    const pend = all.filter(x => !S.dec[x.id]?.decision).length;
+    return new Option(`${t.id} ${t.nombre} (${pend} de ${all.length} pendientes)`, t.id);
+  });
+  sel.replaceChildren(new Option('Todos los temas', ''), ...opts);
+  sel.value = keep;
+}
+
+function card(x) {
+  const el = document.createElement('article');
+  el.className = 'card'; el.dataset.id = x.id; el.dataset.d = S.dec[x.id]?.decision || '';
+  const tema = S.temas.find(t => t.id === x.tema);
+  const head = document.createElement('div'); head.className = 'head';
+  const ref = document.createElement('div'); ref.className = 'ref'; ref.textContent = x.ref;
+  const tags = document.createElement('div'); tags.className = 'tags';
+  tags.textContent = x.tema + ' ' + (tema?.nombre || '') + (x.fuente === 'propia' ? ' · ' + x.rol + ' · fuerza ' + x.fuerza : '');
+  head.append(ref, tags); el.append(head);
+  const sub = document.createElement('div'); sub.className = 'tags' + (x.fuente === 'openbible' ? ' ob' : ''); sub.textContent = x.titulo;
+  el.append(sub);
+  if (x.motivo) { const p = document.createElement('p'); p.className = 'motivo'; p.textContent = x.motivo; el.append(p); }
+  if (x.nota) { const p = document.createElement('p'); p.className = 'nota'; p.textContent = '⚠️ ' + x.nota; el.append(p); }
+
+  // Texto: los versículos clave resaltados; los alejados de la clave, plegados si el pasaje es largo
+  const keys = new Set(x.clave), idx = x.versos.map(([r]) => keys.has(r));
+  const near = i => idx.some((k, j) => k && Math.abs(i - j) <= 1);
+  const long = x.versos.length > 8 && keys.size > 0;
+  const text = document.createElement('div'); text.className = 'text' + (long ? ' short' : '');
+  x.versos.forEach(([r, t], i) => {
+    const span = document.createElement('span');
+    if (long && !near(i)) span.className = 'far';
+    const sup = document.createElement('sup'); sup.textContent = r;
+    const body = document.createElement(keys.has(r) ? 'mark' : 'span'); body.textContent = t;
+    span.append(sup, body, ' ');
+    text.append(span);
+  });
+  el.append(text);
+  if (long) {
+    const more = document.createElement('button'); more.className = 'more'; more.type = 'button';
+    more.textContent = `Ver el pasaje completo (${x.versos.length} versículos)`;
+    more.onclick = () => { text.classList.toggle('short'); more.textContent = text.classList.contains('short') ? `Ver el pasaje completo (${x.versos.length} versículos)` : 'Mostrar solo lo clave'; };
+    el.append(more);
+  }
+
+  const actions = document.createElement('div'); actions.className = 'actions';
+  const note = document.createElement('textarea'); note.placeholder = 'Aclaración (opcional; obligatoria si es "Revisar")';
+  note.value = S.dec[x.id]?.comentario || '';
+  for (const v of ['si', 'no', 'revisar']) {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.v = v; b.textContent = LABEL[v];
+    b.setAttribute('aria-pressed', String(el.dataset.d === v));
+    b.onclick = () => decide(el, x, el.dataset.d === v ? '' : v);
+    actions.append(b);
+  }
+  let timer;
+  note.oninput = () => { clearTimeout(timer); timer = setTimeout(() => save(x.id, el.dataset.d, note.value, el), 700); };
+  const saved = document.createElement('div'); saved.className = 'saved';
+  el.append(actions, note, saved);
+  el.addEventListener('click', () => setCurrent([...$('list').children].indexOf(el), false));
+  return el;
+}
+
+function decide(el, x, v) {
+  el.dataset.d = v;
+  for (const b of el.querySelectorAll('.actions button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+  save(x.id, v, el.querySelector('textarea').value, el);
+  if (v === 'revisar') el.querySelector('textarea').focus();
+}
+
+function render() {
+  const list = visible();
+  $('list').replaceChildren(...(list.length ? list.map(card) : [Object.assign(document.createElement('p'), { className: 'empty', textContent: 'No hay pasajes con este filtro.' })]));
+  S.current = 0; setCurrent(0, false);
+}
+
+function setCurrent(i, scroll = true) {
+  const cards = [...$('list').querySelectorAll('.card')];
+  if (!cards.length) return;
+  S.current = Math.max(0, Math.min(cards.length - 1, i));
+  cards.forEach((c, j) => c.classList.toggle('current', j === S.current));
+  if (scroll) cards[S.current].scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+document.addEventListener('keydown', e => {
+  if (e.target.matches?.('textarea, select') || e.metaKey || e.ctrlKey || e.altKey) return;
+  const cards = [...$('list').querySelectorAll('.card')], el = cards[S.current];
+  if (e.key === 'j') setCurrent(S.current + 1);
+  else if (e.key === 'k') setCurrent(S.current - 1);
+  else if (el && 'snr'.includes(e.key)) {
+    e.preventDefault();
+    const v = { s: 'si', n: 'no', r: 'revisar' }[e.key];
+    const x = S.items.find(i => i.id === el.dataset.id);
+    decide(el, x, v);
+    if (v !== 'revisar') setCurrent(S.current + 1);
+  }
+});
+for (const id of ['tema', 'fuente', 'estado']) $(id).addEventListener('change', render);
+
+Promise.all([fetch('/api/items').then(r => r.json()), fetch('/api/decisiones').then(r => r.json())]).then(([data, dec]) => {
+  Object.assign(S, data, { dec });
+  temaOptions(); progress(); render();
+}).catch(() => { $('list').textContent = 'No se pudieron cargar los datos. Corré: python3 scripts/review_server.py'; });
+</script>
+</body>
+</html>

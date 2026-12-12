@@ -1,0 +1,100 @@
+[
+{"inicio": 1520, "etiquetas": [
+  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["50:19", "50:20", "50:21"], "motivo": "José perdona a los hermanos que lo vendieron y elige cuidarlos en vez de vengarse.", "nota": ""},
+  {"tema": "4.6", "rol": "consuela", "fuerza": 2, "clave": ["50:20"], "motivo": "La traición de los propios hermanos no tuvo la última palabra: Dios sacó bien del daño.", "nota": ""},
+  {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["50:17", "50:21"], "motivo": "Los hermanos cargan años de culpa y reciben perdón y palabras bondadosas en vez de castigo.", "nota": ""}
+]},
+{"inicio": 1530, "etiquetas": [
+  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["50:24"], "motivo": "José, a punto de morir, confía en que Dios seguirá cuidando a los suyos.", "nota": ""}
+]},
+{"inicio": 7213, "etiquetas": [
+  {"tema": "4.3", "rol": "acompaña", "fuerza": 3, "clave": ["1:6", "1:7", "1:8"], "motivo": "Ana sufre año tras año por no tener hijos, burlada por otra mujer, llorando sin comer.", "nota": "Dice que el Señor no le permitía tener hijos; puede doler leído suelto. Y la pregunta del esposo minimiza su dolor."},
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["1:7", "1:8"], "motivo": "Retrata una tristeza que quita el apetito y que otros no logran entender.", "nota": ""}
+]},
+{"inicio": 7221, "etiquetas": [
+  {"tema": "4.3", "rol": "acompaña", "fuerza": 3, "clave": ["1:10", "1:11", "1:15"], "motivo": "Ana derrama ante Dios su deseo de un hijo con llanto amargo y un pedido sincero.", "nota": ""},
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["1:10", "1:15", "1:18"], "motivo": "Abrir el corazón triste delante de Dios, aun malentendida por otros, y salir aliviada.", "nota": ""}
+]},
+{"inicio": 7231, "etiquetas": [
+  {"tema": "4.3", "rol": "consuela", "fuerza": 2, "clave": ["1:19", "1:27"], "motivo": "Dios se acuerda de Ana y responde su pedido de un hijo.", "nota": "No todos los que piden un hijo lo reciben; no presentarlo como promesa garantizada."},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["1:27", "1:28"], "motivo": "Ana reconoce agradecida que Dios le dio lo que pidió y se lo devuelve.", "nota": ""}
+]},
+{"inicio": 7241, "etiquetas": [
+  {"tema": "6.2", "rol": "acompaña", "fuerza": 3, "clave": ["2:1", "2:2"], "motivo": "Un canto de alegría desbordante en Dios después de años de humillación.", "nota": ""},
+  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["2:7", "2:8"], "motivo": "Dios levanta al que está en el polvo y le da un lugar de honor.", "nota": "Mezcla el consuelo con anuncios de juicio contra los malvados (2:9-10)."},
+  {"tema": "4.3", "rol": "consuela", "fuerza": 2, "clave": ["2:5"], "motivo": "Celebra que Dios da hijos a la mujer que no los tenía.", "nota": "Puede doler a quien nunca pudo tener hijos; no es promesa para cada caso."}
+]},
+{"inicio": 7251, "etiquetas": []},
+{"inicio": 7277, "etiquetas": [
+  {"tema": "3.10", "rol": "exhorta", "fuerza": 2, "clave": ["3:9", "3:10"], "motivo": "Samuel aprende a disponerse a escuchar a Dios cuando no entiende quién lo llama.", "nota": ""}
+]},
+{"inicio": 7298, "etiquetas": [
+  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["4:19", "4:20", "4:21"], "motivo": "Una mujer recibe juntas la muerte de esposo y suegro; el dolor la vuelve inconsolable.", "nota": "Relato sin consuelo: ella muere en el parto y el desastre se presenta como juicio sobre la familia."}
+]},
+{"inicio": 7320, "etiquetas": []},
+{"inicio": 7332, "etiquetas": []},
+{"inicio": 7353, "etiquetas": [
+  {"tema": "2.10", "rol": "exhorta", "fuerza": 3, "clave": ["7:2", "7:3"], "motivo": "Un pueblo que se había alejado es invitado a volver a Dios de todo corazón.", "nota": ""},
+  {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["7:6"], "motivo": "Confiesan juntos su pecado ante Dios y él responde.", "nota": ""},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["7:12"], "motivo": "Levantar una señal para recordar cuánto ha ayudado Dios hasta hoy.", "nota": ""}
+]},
+{"inicio": 7370, "etiquetas": []},
+{"inicio": 7373, "etiquetas": []},
+{"inicio": 7392, "etiquetas": []},
+{"inicio": 7419, "etiquetas": []},
+{"inicio": 7446, "etiquetas": []},
+{"inicio": 7461, "etiquetas": [
+  {"tema": "2.10", "rol": "consuela", "fuerza": 3, "clave": ["12:20", "12:22"], "motivo": "Aunque hicieron mal, no deben apartarse: Dios no abandona a los suyos y los llama de vuelta.", "nota": "Termina con una advertencia de destrucción si siguen en el mal (12:25)."},
+  {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["12:19", "12:20"], "motivo": "Ante el pueblo asustado por su culpa, la respuesta es no tener miedo y seguir a Dios.", "nota": ""}
+]},
+{"inicio": 7486, "etiquetas": []},
+{"inicio": 7509, "etiquetas": [
+  {"tema": "3.9", "rol": "exhorta", "fuerza": 2, "clave": ["14:6"], "motivo": "Jonatán se apoya en que para Dios no hay límite de recursos para salvar.", "nota": ""}
+]},
+{"inicio": 7532, "etiquetas": []},
+{"inicio": 7561, "etiquetas": []},
+{"inicio": 7596, "etiquetas": [
+  {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["16:7", "16:11", "16:12"], "motivo": "El hijo olvidado, ni siquiera invitado, es el elegido: Dios mira el corazón, no la apariencia.", "nota": ""}
+]},
+{"inicio": 7609, "etiquetas": []},
+{"inicio": 7616, "etiquetas": []},
+{"inicio": 7619, "etiquetas": []},
+{"inicio": 7630, "etiquetas": [
+  {"tema": "1.3", "rol": "exhorta", "fuerza": 3, "clave": ["17:32", "17:37", "17:47"], "motivo": "Frente a lo que aterra a todos, David enfrenta el miedo apoyado en Dios que ya lo libró antes.", "nota": ""},
+  {"tema": "3.9", "rol": "exhorta", "fuerza": 2, "clave": ["17:37", "17:45"], "motivo": "Recordar lo que Dios ya hizo sostiene la confianza ante lo nuevo.", "nota": ""}
+]},
+{"inicio": 7677, "etiquetas": [
+  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["18:8", "18:9"], "motivo": "Muestra cómo compararse y envidiar el éxito ajeno va consumiendo a Saúl.", "nota": ""}
+]},
+{"inicio": 7707, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["19:5", "19:10"], "motivo": "David es perseguido a muerte sin motivo, y un amigo se pone de su lado.", "nota": ""}
+]},
+{"inicio": 7731, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["20:1", "20:3"], "motivo": "David pregunta qué hizo para que lo quieran matar; injusticia vivida con angustia.", "nota": ""},
+  {"tema": "4.8", "rol": "acompaña", "fuerza": 2, "clave": ["20:30", "20:33", "20:34"], "motivo": "Un padre insulta, humilla y ataca con violencia a su hijo; se ve su dolor.", "nota": "El relato no consuela a Jonatán ni condena explícitamente al padre; solo lo muestra."}
+]},
+{"inicio": 7773, "etiquetas": []},
+{"inicio": 7788, "etiquetas": [
+  {"tema": "2.3", "rol": "acompaña", "fuerza": 2, "clave": ["22:22", "22:23"], "motivo": "David asume que su descuido costó vidas inocentes y protege al sobreviviente.", "nota": "Narra una masacre de familias enteras, incluidos niños."}
+]},
+{"inicio": 7811, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["23:16", "23:17"], "motivo": "En plena huida, un amigo llega a animar a David a apoyarse en Dios.", "nota": ""},
+  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["23:14"], "motivo": "Perseguido cada día, David no es entregado: Dios lo guarda.", "nota": ""}
+]},
+{"inicio": 7840, "etiquetas": [
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 3, "clave": ["24:6", "24:12"], "motivo": "Teniendo la venganza en la mano, David la rechaza y deja que Dios juzgue.", "nota": ""},
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["24:11", "24:15"], "motivo": "El perseguido inocente pone su causa en manos de Dios como juez.", "nota": ""}
+]},
+{"inicio": 7862, "etiquetas": [
+  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["25:1"], "motivo": "Todo un pueblo llora junto la muerte de alguien querido.", "nota": ""}
+]},
+{"inicio": 7863, "etiquetas": [
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 3, "clave": ["25:26", "25:31", "25:33"], "motivo": "Una intervención sabia frena la ira de David y lo libra de vengarse por mano propia.", "nota": ""}
+]},
+{"inicio": 7906, "etiquetas": [
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["26:9", "26:11", "26:23"], "motivo": "David vuelve a renunciar a la venganza contra quien lo persigue.", "nota": ""},
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["26:18", "26:24"], "motivo": "El acosado pregunta qué hizo y pide a Dios que valore su vida.", "nota": ""}
+]},
+{"inicio": 7931, "etiquetas": []},
+{"inicio": 7943, "etiquetas": []}
+]

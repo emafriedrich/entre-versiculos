@@ -1,0 +1,222 @@
+[
+{"inicio": 13940, "etiquetas": []},
+{"inicio": 13946, "etiquetas": []},
+{"inicio": 13958, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["3:3", "3:5", "3:6"], "motivo": "Rodeado de enemigos, el salmista duerme tranquilo porque Dios lo sostiene y no teme.", "nota": ""}
+]},
+{"inicio": 13966, "etiquetas": [
+  {"tema": "1.7", "rol": "consuela", "fuerza": 2, "clave": ["4:4", "4:8"], "motivo": "Con el corazón angustiado en la cama, puede acostarse y dormir porque Dios lo guarda.", "nota": ""},
+  {"tema": "6.3", "rol": "consuela", "fuerza": 2, "clave": ["4:7", "4:8"], "motivo": "Paz y alegría interior que vienen de Dios, más que la abundancia material.", "nota": ""}
+]},
+{"inicio": 13974, "etiquetas": []},
+{"inicio": 13986, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["6:3", "6:6", "6:9"], "motivo": "Llanto de noche entera y alma angustiada; termina sabiendo que Dios escuchó su llanto.", "nota": ""},
+  {"tema": "1.7", "rol": "acompaña", "fuerza": 2, "clave": ["6:2", "6:6"], "motivo": "Sin fuerzas y agotado de llorar, pide a Dios que lo sane.", "nota": ""}
+]},
+{"inicio": 13996, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["7:1", "7:10"], "motivo": "Perseguido sin causa, se refugia en Dios como escudo y pide justicia.", "nota": "Gran parte del salmo describe el castigo de los malvados."}
+]},
+{"inicio": 14013, "etiquetas": [
+  {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["8:4", "8:5"], "motivo": "Ante la grandeza del universo, Dios se acuerda del ser humano y lo corona de honor.", "nota": ""}
+]},
+{"inicio": 14022, "etiquetas": [
+  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["9:9", "9:12", "9:18"], "motivo": "Dios es refugio del oprimido y no olvida el clamor del pobre.", "nota": "Mezcla el consuelo con el juicio y destrucción de las naciones."},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["9:1", "9:2"], "motivo": "Alabanza de corazón entero contando lo que Dios hizo.", "nota": ""}
+]},
+{"inicio": 14042, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 2, "clave": ["10:1"], "motivo": "Pregunta abierta a Dios de por qué se esconde en el momento de angustia.", "nota": ""},
+  {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["10:14", "10:17", "10:18"], "motivo": "Dios ve el abuso del poderoso sobre el débil y hará justicia al afligido.", "nota": ""}
+]},
+{"inicio": 14060, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["11:1", "11:4"], "motivo": "Cuando le aconsejan huir con miedo, elige confiar en el Dios que sigue reinando.", "nota": ""}
+]},
+{"inicio": 14067, "etiquetas": [
+  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["12:5", "12:7"], "motivo": "Dios promete levantarse por el oprimido en un mundo lleno de engaño.", "nota": ""}
+]},
+{"inicio": 14075, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["13:1", "13:5"], "motivo": "Siente que Dios lo olvidó y esconde su rostro, pero se aferra a su amor.", "nota": ""},
+  {"tema": "3.5", "rol": "acompaña", "fuerza": 3, "clave": ["13:1", "13:3", "13:5"], "motivo": "El hasta cuándo de quien espera respuesta y no la recibe, y elige seguir confiando.", "nota": ""},
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["13:2"], "motivo": "Tristeza en el corazón todos los días, dicha a Dios sin filtro.", "nota": ""}
+]},
+{"inicio": 14081, "etiquetas": []},
+{"inicio": 14088, "etiquetas": []},
+{"inicio": 14093, "etiquetas": [
+  {"tema": "6.4", "rol": "acompaña", "fuerza": 3, "clave": ["16:2", "16:5", "16:6"], "motivo": "Encuentra en Dios todo su bien y se siente conforme con lo que le tocó.", "nota": ""},
+  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["16:9", "16:11"], "motivo": "Gozo completo y seguro en la presencia de Dios.", "nota": ""},
+  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["16:10", "16:11"], "motivo": "Dios no abandona a los suyos en la muerte y muestra el camino de la vida.", "nota": ""}
+]},
+{"inicio": 14104, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["17:1", "17:8", "17:9"], "motivo": "Acusado y acosado sin razón, pide a Dios que lo cuide como a la niña de sus ojos.", "nota": ""}
+]},
+{"inicio": 14119, "etiquetas": [
+  {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["18:6", "18:16", "18:28"], "motivo": "Desde lo más hondo de la angustia clamó y Dios lo sacó e iluminó su oscuridad.", "nota": ""},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["18:1", "18:2", "18:46"], "motivo": "Canto de amor y gratitud a Dios como roca y libertador.", "nota": ""}
+]},
+{"inicio": 14169, "etiquetas": [
+  {"tema": "2.7", "rol": "acompaña", "fuerza": 2, "clave": ["19:12", "19:13", "19:14"], "motivo": "Pide ser limpiado de faltas ocultas y que el pecado no lo domine.", "nota": ""}
+]},
+{"inicio": 14183, "etiquetas": [
+  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["20:1", "20:2", "20:7"], "motivo": "Bendición para el día difícil: ayuda y fuerza que vienen de Dios.", "nota": ""}
+]},
+{"inicio": 14192, "etiquetas": []},
+{"inicio": 14205, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["22:1", "22:11", "22:24"], "motivo": "El grito de sentirse abandonado por Dios, que termina viendo que Dios no le ocultó el rostro.", "nota": ""},
+  {"tema": "3.5", "rol": "acompaña", "fuerza": 3, "clave": ["22:2", "22:24"], "motivo": "Clama de día y de noche sin respuesta, y al final reconoce que Dios escuchó.", "nota": ""},
+  {"tema": "1.8", "rol": "acompaña", "fuerza": 2, "clave": ["22:6", "22:9", "22:10"], "motivo": "Despreciado hasta sentirse un gusano, recuerda que Dios lo cuidó desde antes de nacer.", "nota": ""}
+]},
+{"inicio": 14236, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["23:4"], "motivo": "En el valle más oscuro no hay que temer porque el pastor está al lado.", "nota": ""},
+  {"tema": "1.7", "rol": "consuela", "fuerza": 2, "clave": ["23:2", "23:3"], "motivo": "Dios hace descansar y renueva el alma cansada.", "nota": ""},
+  {"tema": "6.4", "rol": "consuela", "fuerza": 2, "clave": ["23:1", "23:5"], "motivo": "Con Dios como pastor no falta nada; la copa rebosa.", "nota": ""}
+]},
+{"inicio": 14242, "etiquetas": []},
+{"inicio": 14252, "etiquetas": [
+  {"tema": "2.4", "rol": "acompaña", "fuerza": 3, "clave": ["25:7", "25:11", "25:18"], "motivo": "Pide perdón por pecados pasados y presentes apelando a la misericordia de Dios.", "nota": ""},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["25:16", "25:17"], "motivo": "Afligido y sin nadie que lo ayude, le pide a Dios que se vuelva hacia él.", "nota": ""},
+  {"tema": "3.10", "rol": "consuela", "fuerza": 2, "clave": ["25:4", "25:5", "25:12"], "motivo": "Pide a Dios que le muestre el camino; Dios enseña a quien lo busca.", "nota": ""}
+]},
+{"inicio": 14274, "etiquetas": []},
+{"inicio": 14286, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["27:1", "27:3", "27:5"], "motivo": "Con Dios como luz y fortaleza, el corazón no tiembla aunque lo ataquen.", "nota": ""},
+  {"tema": "1.4", "rol": "consuela", "fuerza": 2, "clave": ["27:10"], "motivo": "Aunque hasta los padres abandonen, Dios recibe y sostiene.", "nota": ""},
+  {"tema": "3.5", "rol": "exhorta", "fuerza": 2, "clave": ["27:13", "27:14"], "motivo": "Casi sin esperanza, se anima a seguir esperando en Dios con valor.", "nota": ""}
+]},
+{"inicio": 14300, "etiquetas": [
+  {"tema": "3.5", "rol": "acompaña", "fuerza": 2, "clave": ["28:1", "28:6", "28:7"], "motivo": "Teme el silencio de Dios y luego celebra que escuchó su súplica.", "nota": ""}
+]},
+{"inicio": 14309, "etiquetas": [
+  {"tema": "6.3", "rol": "consuela", "fuerza": 2, "clave": ["29:11"], "motivo": "El Dios de la tormenta poderosa termina dando paz a su pueblo.", "nota": ""}
+]},
+{"inicio": 14320, "etiquetas": [
+  {"tema": "1.1", "rol": "consuela", "fuerza": 3, "clave": ["30:5", "30:11"], "motivo": "El llanto de la noche da paso a la alegría; Dios cambia el luto en danza.", "nota": ""},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 3, "clave": ["30:1", "30:12"], "motivo": "Gratitud de quien fue levantado y no puede callar su alabanza.", "nota": ""},
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["30:2", "30:3"], "motivo": "Clamó en peligro de muerte y Dios lo sanó.", "nota": ""}
+]},
+{"inicio": 14332, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["31:9", "31:10"], "motivo": "Años de tristeza y llanto que debilitan cuerpo y alma, puestos delante de Dios.", "nota": ""},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["31:11", "31:12"], "motivo": "Evitado por amigos y vecinos, olvidado como un muerto, como vasija rota.", "nota": ""},
+  {"tema": "3.6", "rol": "consuela", "fuerza": 2, "clave": ["31:14", "31:22"], "motivo": "Creyó estar fuera de la vista de Dios, pero Dios oyó su súplica.", "nota": ""}
+]},
+{"inicio": 14356, "etiquetas": [
+  {"tema": "2.1", "rol": "consuela", "fuerza": 3, "clave": ["32:3", "32:4", "32:5"], "motivo": "La culpa callada lo consumía; al confesarla, Dios lo perdonó por completo.", "nota": ""},
+  {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["32:5", "32:6"], "motivo": "Invita a poner el pecado delante de Dios sin ocultarlo, mientras está cerca.", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["32:1", "32:2"], "motivo": "Dichoso quien recibe el perdón y ya no tiene el pecado en su cuenta.", "nota": ""}
+]},
+{"inicio": 14367, "etiquetas": [
+  {"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["33:18", "33:20", "33:22"], "motivo": "Dios cuida a quienes esperan en su amor; la esperanza está en él, no en la fuerza.", "nota": ""}
+]},
+{"inicio": 14389, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["34:4", "34:7"], "motivo": "Buscó a Dios y fue librado de todos sus temores.", "nota": ""},
+  {"tema": "4.6", "rol": "consuela", "fuerza": 3, "clave": ["34:18"], "motivo": "Dios está cerca del que tiene el corazón roto y el espíritu abatido.", "nota": ""},
+  {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["34:17", "34:19"], "motivo": "Las angustias del justo son muchas, pero Dios lo saca de todas.", "nota": ""}
+]},
+{"inicio": 14411, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 3, "clave": ["35:11", "35:12", "35:19"], "motivo": "Acusado con mentiras y odiado sin causa, pide a Dios que defienda su causa.", "nota": ""},
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["35:13", "35:14", "35:15"], "motivo": "Cuidó y lloró por otros como hermanos, y le pagaron con burla en su caída.", "nota": ""}
+]},
+{"inicio": 14439, "etiquetas": [
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["36:5", "36:7"], "motivo": "El amor fiel de Dios es inmenso y todos pueden refugiarse bajo sus alas.", "nota": ""}
+]},
+{"inicio": 14451, "etiquetas": [
+  {"tema": "1.9", "rol": "exhorta", "fuerza": 3, "clave": ["37:1", "37:7", "37:16"], "motivo": "No envidiar al que prospera haciendo mal; lo poco del justo vale más.", "nota": "37:25 puede doler a quien es fiel y pasa necesidad."},
+  {"tema": "1.6", "rol": "exhorta", "fuerza": 3, "clave": ["37:7", "37:8"], "motivo": "Invita a soltar la ira y la rabia y descansar en Dios.", "nota": ""},
+  {"tema": "3.9", "rol": "exhorta", "fuerza": 2, "clave": ["37:3", "37:5", "37:24"], "motivo": "Poner la vida en manos de Dios, que sostiene aunque uno caiga.", "nota": ""}
+]},
+{"inicio": 14491, "etiquetas": [
+  {"tema": "2.1", "rol": "acompaña", "fuerza": 3, "clave": ["38:3", "38:4", "38:18"], "motivo": "Las culpas pesan como una carga insoportable y lo llenan de tristeza.", "nota": ""},
+  {"tema": "4.4", "rol": "acompaña", "fuerza": 2, "clave": ["38:7", "38:10", "38:17"], "motivo": "Cuerpo enfermo, fuerzas agotadas y dolor constante expresados a Dios.", "nota": "Vincula su enfermedad con su pecado; no generalizar a todo enfermo."},
+  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["38:11", "38:21"], "motivo": "Amigos y parientes se alejan; pide a Dios que no lo abandone.", "nota": ""}
+]},
+{"inicio": 14513, "etiquetas": [
+  {"tema": "4.5", "rol": "acompaña", "fuerza": 2, "clave": ["39:4", "39:5", "39:7"], "motivo": "Mira lo breve de la vida y en esa fragilidad pone su esperanza en Dios.", "nota": "El final es sombrío y no cierra con consuelo."}
+]},
+{"inicio": 14526, "etiquetas": [
+  {"tema": "1.5", "rol": "consuela", "fuerza": 3, "clave": ["40:1", "40:2", "40:3"], "motivo": "Dios lo sacó de un pozo de barro y le puso los pies sobre roca firme.", "nota": ""},
+  {"tema": "3.5", "rol": "consuela", "fuerza": 2, "clave": ["40:1"], "motivo": "Esperó con paciencia y Dios se inclinó a escuchar su clamor.", "nota": ""},
+  {"tema": "2.1", "rol": "acompaña", "fuerza": 2, "clave": ["40:12", "40:17"], "motivo": "Doblado bajo el peso de sus pecados, sabe que Dios se acuerda de él.", "nota": ""}
+]},
+{"inicio": 14543, "etiquetas": [
+  {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["41:3", "41:4"], "motivo": "Dios sostiene al enfermo en su cama de dolor.", "nota": "La promesa de 41:1-3 se liga a cuidar al pobre; puede leerse como condición."},
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["41:9"], "motivo": "Traicionado por el amigo de confianza con quien compartía la mesa.", "nota": ""}
+]},
+{"inicio": 14556, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["42:3", "42:5", "42:11"], "motivo": "Lágrimas día y noche; el alma abatida se habla a sí misma para volver a esperar.", "nota": ""},
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["42:2", "42:9"], "motivo": "Sed de Dios y sensación de haber sido olvidado por él.", "nota": ""}
+]},
+{"inicio": 14567, "etiquetas": [
+  {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["43:2", "43:5"], "motivo": "Camina triste y abatido, pero se anima a esperar en Dios.", "nota": ""},
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 2, "clave": ["43:2", "43:3"], "motivo": "Se siente rechazado por Dios y le pide luz para volver a su presencia.", "nota": ""}
+]},
+{"inicio": 14572, "etiquetas": [
+  {"tema": "3.7", "rol": "acompaña", "fuerza": 3, "clave": ["44:9", "44:23", "44:24"], "motivo": "Reclamo directo a Dios: fueron fieles y aun así sufren; le preguntan por qué duerme.", "nota": ""},
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 2, "clave": ["44:24", "44:26"], "motivo": "Sienten que Dios esconde el rostro y le piden que no los abandone.", "nota": ""}
+]},
+{"inicio": 14598, "etiquetas": []},
+{"inicio": 14615, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["46:1", "46:2", "46:7"], "motivo": "Aunque todo se derrumbe no hay que temer: Dios es refugio presente.", "nota": ""},
+  {"tema": "1.2", "rol": "exhorta", "fuerza": 2, "clave": ["46:10"], "motivo": "En medio del caos, invita a quedarse quieto y reconocer que Dios es Dios.", "nota": ""}
+]},
+{"inicio": 14626, "etiquetas": []},
+{"inicio": 14635, "etiquetas": []},
+{"inicio": 14649, "etiquetas": [
+  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["49:15"], "motivo": "Nadie puede comprar su vida, pero Dios rescata del poder de la muerte.", "nota": ""},
+  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["49:16", "49:17"], "motivo": "No temer ni envidiar al rico: al morir no se lleva nada.", "nota": ""}
+]},
+{"inicio": 14669, "etiquetas": [
+  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["50:15"], "motivo": "Dios invita a llamarlo en el día de angustia y promete librar.", "nota": "El resto del salmo es una reprensión y advertencia de juicio."},
+  {"tema": "6.1", "rol": "exhorta", "fuerza": 2, "clave": ["50:14", "50:23"], "motivo": "Lo que Dios quiere es gratitud sincera más que ofrendas.", "nota": ""}
+]},
+{"inicio": 14692, "etiquetas": [
+  {"tema": "2.4", "rol": "acompaña", "fuerza": 3, "clave": ["51:1", "51:10", "51:12"], "motivo": "Oración de confesión que pide limpieza, un corazón nuevo y volver a la alegría.", "nota": ""},
+  {"tema": "2.1", "rol": "acompaña", "fuerza": 3, "clave": ["51:3", "51:7", "51:9"], "motivo": "El pecado siempre presente ante los ojos, y el pedido de ser lavado.", "nota": ""},
+  {"tema": "2.5", "rol": "acompaña", "fuerza": 3, "clave": ["51:3", "51:4", "51:5"], "motivo": "Reconoce su maldad hasta la raíz, sin excusas, delante de Dios.", "nota": ""},
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["51:1", "51:17"], "motivo": "Dios no rechaza un corazón quebrantado; su compasión borra el pecado.", "nota": ""}
+]},
+{"inicio": 14711, "etiquetas": []},
+{"inicio": 14720, "etiquetas": []},
+{"inicio": 14726, "etiquetas": [
+  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["54:3", "54:4"], "motivo": "Perseguido por violentos, afirma que Dios sostiene su vida.", "nota": ""}
+]},
+{"inicio": 14733, "etiquetas": [
+  {"tema": "4.6", "rol": "acompaña", "fuerza": 3, "clave": ["55:12", "55:13", "55:14"], "motivo": "El dolor de ser traicionado no por un enemigo sino por un amigo íntimo.", "nota": ""},
+  {"tema": "1.2", "rol": "exhorta", "fuerza": 3, "clave": ["55:2", "55:4", "55:22"], "motivo": "Angustia y temor desbordantes; invita a echar las preocupaciones sobre Dios.", "nota": ""},
+  {"tema": "1.7", "rol": "acompaña", "fuerza": 2, "clave": ["55:6", "55:7"], "motivo": "El deseo de huir lejos y descansar de todo.", "nota": ""}
+]},
+{"inicio": 14756, "etiquetas": [
+  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["56:3", "56:4", "56:11"], "motivo": "Cuando llega el miedo, elige confiar en Dios y no temer a las personas.", "nota": ""},
+  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["56:8"], "motivo": "Dios guarda y cuenta cada lágrima; ninguna se pierde.", "nota": ""}
+]},
+{"inicio": 14769, "etiquetas": [
+  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["57:1", "57:3", "57:7"], "motivo": "Se refugia bajo las alas de Dios hasta que pase la desgracia.", "nota": ""}
+]},
+{"inicio": 14780, "etiquetas": []},
+{"inicio": 14791, "etiquetas": [
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["59:3", "59:16"], "motivo": "Atacado sin haber hecho mal, encuentra en Dios su fortaleza en el día de angustia.", "nota": "Contiene pedidos fuertes de castigo contra los enemigos."}
+]},
+{"inicio": 14808, "etiquetas": [
+  {"tema": "4.11", "rol": "acompaña", "fuerza": 2, "clave": ["60:3", "60:11", "60:12"], "motivo": "Tiempos que hacen tambalear; la ayuda humana no alcanza y piden la de Dios.", "nota": ""}
+]},
+{"inicio": 14820, "etiquetas": [
+  {"tema": "1.5", "rol": "consuela", "fuerza": 2, "clave": ["61:2", "61:3"], "motivo": "Desde el extremo, con el corazón desfallecido, pide ser llevado a una roca más alta.", "nota": ""}
+]},
+{"inicio": 14828, "etiquetas": [
+  {"tema": "3.9", "rol": "exhorta", "fuerza": 3, "clave": ["62:1", "62:5", "62:8"], "motivo": "El alma se anima a descansar y confiar solo en Dios, su roca.", "nota": ""},
+  {"tema": "1.2", "rol": "exhorta", "fuerza": 2, "clave": ["62:2", "62:8"], "motivo": "Invita a derramar el corazón ante Dios; con él no habrá gran sacudida.", "nota": ""}
+]},
+{"inicio": 14840, "etiquetas": [
+  {"tema": "3.6", "rol": "acompaña", "fuerza": 2, "clave": ["63:1", "63:8"], "motivo": "Sed de Dios como tierra seca, y la seguridad de que su mano lo sostiene.", "nota": ""},
+  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["63:3", "63:5", "63:7"], "motivo": "Alegría y satisfacción profunda en el amor de Dios, aun de noche.", "nota": ""}
+]},
+{"inicio": 14851, "etiquetas": [
+  {"tema": "1.3", "rol": "acompaña", "fuerza": 2, "clave": ["64:1"], "motivo": "Pide a Dios que proteja su vida del miedo a quienes lo atacan.", "nota": ""},
+  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["64:2", "64:4"], "motivo": "Víctima de palabras crueles y planes ocultos, confía en que Dios actuará.", "nota": ""}
+]},
+{"inicio": 14861, "etiquetas": [
+  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["65:3"], "motivo": "Aunque el mal los venció, Dios quita sus pecados.", "nota": ""},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["65:9", "65:11"], "motivo": "Gratitud por los bienes de la tierra y la cosecha que Dios da.", "nota": ""}
+]},
+{"inicio": 14874, "etiquetas": [
+  {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["66:10", "66:12"], "motivo": "Pasaron por fuego y agua como prueba, y Dios los sacó a un lugar amplio.", "nota": ""},
+  {"tema": "6.1", "rol": "acompaña", "fuerza": 3, "clave": ["66:16", "66:19", "66:20"], "motivo": "Testimonio agradecido de quien fue escuchado por Dios.", "nota": "66:18 puede leerse como que la oración no respondida se debe al pecado."}
+]}
+]

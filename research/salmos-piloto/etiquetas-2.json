@@ -1,0 +1,129 @@
+[
+  {"inicio": 14769, "pasaje": "Salmos 57:1–57:11", "etiquetas": [
+    {"estado": "miedo", "rol": "consuela", "fuerza": 3, "clave": ["57:3", "57:7"], "motivo": "Rodeado de enemigos, el salmista se refugia en Dios y encuentra un corazón firme para cantar.", "nota": ""}
+  ]},
+  {"inicio": 14780, "pasaje": "Salmos 58:1–58:11", "etiquetas": []},
+  {"inicio": 14791, "pasaje": "Salmos 59:1–59:17", "etiquetas": [
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["59:9", "59:16", "59:17"], "motivo": "Ante quienes acechan su vida, el orante declara a Dios su fuerza y torre en la angustia.", "nota": "Contiene pedidos de castigo y destrucción de los enemigos (59:5, 59:11-13)."}
+  ]},
+  {"inicio": 14808, "pasaje": "Salmos 60:1–60:12", "etiquetas": [
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 2, "clave": ["60:10", "60:11"], "motivo": "Da voz a la sensación de haber sido rechazados por Dios y pide su ayuda cuando la humana no alcanza.", "nota": "Interpreta la derrota como enojo de Dios; puede pesar a quien ya se siente castigado."}
+  ]},
+  {"inicio": 14820, "pasaje": "Salmos 61:1–61:8", "etiquetas": [
+    {"estado": "tristeza", "rol": "consuela", "fuerza": 2, "clave": ["61:2", "61:4"], "motivo": "Con el corazón desfallecido, el orante pide ser llevado a una roca más alta y se refugia en Dios.", "nota": ""},
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["61:3", "61:4"], "motivo": "Dios ha sido refugio y torre frente a quienes atacan; bajo sus alas hay amparo.", "nota": ""}
+  ]},
+  {"inicio": 14828, "pasaje": "Salmos 62:1–62:12", "etiquetas": [
+    {"estado": "ansiedad", "rol": "exhorta", "fuerza": 3, "clave": ["62:5", "62:6", "62:8"], "motivo": "Invita al alma a aquietarse en Dios y a volcar ante él todo lo que pesa en el corazón.", "nota": ""},
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["62:2", "62:7"], "motivo": "Aunque otros intentan derribarlo, el salmista se sabe firme porque Dios es su roca.", "nota": ""}
+  ]},
+  {"inicio": 14840, "pasaje": "Salmos 63:1–63:11", "etiquetas": [
+    {"estado": "soledad", "rol": "consuela", "fuerza": 2, "clave": ["63:7", "63:8"], "motivo": "En la sequedad del desierto, el orante anhela a Dios y se sabe sostenido por su mano.", "nota": "El final anuncia una muerte violenta para los enemigos (63:9-10)."},
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 2, "clave": ["63:6", "63:7"], "motivo": "Las vigilias nocturnas se llenan con el recuerdo de Dios y su protección, en lugar de inquietud.", "nota": "El final anuncia una muerte violenta para los enemigos (63:9-10)."}
+  ]},
+  {"inicio": 14851, "pasaje": "Salmos 64:1–64:10", "etiquetas": [
+    {"estado": "miedo", "rol": "acompaña", "fuerza": 3, "clave": ["64:2", "64:10"], "motivo": "Nombra el temor a ataques ocultos y palabras hirientes, y lo pone en manos de Dios.", "nota": ""}
+  ]},
+  {"inicio": 14861, "pasaje": "Salmos 65:1–65:13", "etiquetas": [
+    {"estado": "culpa", "rol": "consuela", "fuerza": 2, "clave": ["65:3"], "motivo": "Reconoce que el mal nos venció, pero afirma que Dios quita los pecados.", "nota": ""}
+  ]},
+  {"inicio": 14874, "pasaje": "Salmos 66:1–66:20", "etiquetas": [
+    {"estado": "tristeza", "rol": "consuela", "fuerza": 2, "clave": ["66:10", "66:12", "66:20"], "motivo": "Tras pasar por fuego y agua, Dios saca a un lugar amplio y no retira su misericordia.", "nota": "66:18 condiciona la respuesta de Dios a no albergar mal; puede inquietar a quien carga culpa."}
+  ]},
+  {"inicio": 14894, "pasaje": "Salmos 67:1–67:7", "etiquetas": []},
+  {"inicio": 14901, "pasaje": "Salmos 68:1–68:35", "etiquetas": [
+    {"estado": "soledad", "rol": "consuela", "fuerza": 2, "clave": ["68:5", "68:6"], "motivo": "Presenta a Dios como padre del huérfano que da familia a quien está solo.", "nota": "El salmo incluye imágenes bélicas y sangrientas contra los enemigos (68:21-23)."}
+  ]},
+  {"inicio": 14936, "pasaje": "Salmos 69:1–69:36", "etiquetas": [
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 3, "clave": ["69:2", "69:3", "69:20"], "motivo": "Describe el hundimiento, el agotamiento de clamar y el corazón roto sin hallar consuelo.", "nota": "Contiene imprecaciones extensas contra los enemigos (69:22-28)."},
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 3, "clave": ["69:8", "69:20"], "motivo": "Expresa ser extraño para la propia familia y no encontrar a nadie que se compadezca.", "nota": "Contiene imprecaciones extensas contra los enemigos (69:22-28)."},
+    {"estado": "culpa", "rol": "acompaña", "fuerza": 2, "clave": ["69:5", "69:19"], "motivo": "Admite ante Dios sus faltas y la vergüenza que lo cubre, sabiendo que él lo conoce.", "nota": ""}
+  ]},
+  {"inicio": 14972, "pasaje": "Salmos 70:1–70:5", "etiquetas": [
+    {"estado": "ansiedad", "rol": "acompaña", "fuerza": 2, "clave": ["70:5"], "motivo": "Breve clamor urgente de quien se siente necesitado y pide a Dios que no tarde.", "nota": ""}
+  ]},
+  {"inicio": 14977, "pasaje": "Salmos 71:1–71:24", "etiquetas": [
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 3, "clave": ["71:9", "71:12", "71:18"], "motivo": "Ruego de quien envejece y teme ser abandonado, mientras otros dicen que Dios lo dejó.", "nota": ""},
+    {"estado": "tristeza", "rol": "consuela", "fuerza": 2, "clave": ["71:20", "71:21"], "motivo": "Tras angustias amargas, confía en que Dios le devolverá la vida y lo consolará.", "nota": ""},
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["71:3", "71:7"], "motivo": "Frente a quienes buscan dañarlo, Dios es roca y torre fuerte desde la juventud.", "nota": ""}
+  ]},
+  {"inicio": 15001, "pasaje": "Salmos 72:1–72:20", "etiquetas": []},
+  {"inicio": 15021, "pasaje": "Salmos 73:1–73:28", "etiquetas": [
+    {"estado": "tristeza", "rol": "consuela", "fuerza": 3, "clave": ["73:21", "73:23", "73:26"], "motivo": "De la amargura y el desánimo pasa a descubrir que Dios lo sostiene aunque todo se consuma.", "nota": "Describe la destrucción de los malvados y de quienes se alejan de Dios (73:18-19, 73:27)."},
+    {"estado": "soledad", "rol": "consuela", "fuerza": 2, "clave": ["73:23", "73:25"], "motivo": "Afirma que siempre está con Dios, tomado de su mano, y que él le basta.", "nota": ""}
+  ]},
+  {"inicio": 15049, "pasaje": "Salmos 74:1–74:23", "etiquetas": [
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 2, "clave": ["74:10", "74:11", "74:19"], "motivo": "Lamento comunitario que pregunta por qué Dios parece ausente y pide que no olvide a los pobres.", "nota": ""}
+  ]},
+  {"inicio": 15072, "pasaje": "Salmos 75:1–75:10", "etiquetas": []},
+  {"inicio": 15082, "pasaje": "Salmos 76:1–76:12", "etiquetas": []},
+  {"inicio": 15094, "pasaje": "Salmos 77:1–77:20", "etiquetas": [
+    {"estado": "ansiedad", "rol": "acompaña", "fuerza": 3, "clave": ["77:2", "77:4", "77:11"], "motivo": "Retrata noches sin dormir y pensamientos turbados, y muestra el giro hacia recordar las obras de Dios.", "nota": ""},
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 3, "clave": ["77:7", "77:9"], "motivo": "Formula sin rodeos el miedo a que Dios lo haya rechazado u olvidado su compasión.", "nota": ""},
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 2, "clave": ["77:2", "77:3"], "motivo": "Expresa un alma que no acepta consuelo y un espíritu que desfallece.", "nota": ""}
+  ]},
+  {"inicio": 15114, "pasaje": "Salmos 78:1–78:72", "etiquetas": [
+    {"estado": "culpa", "rol": "consuela", "fuerza": 2, "clave": ["78:38", "78:39"], "motivo": "En medio de la historia de rebeldía, Dios aparece compasivo, perdonando y recordando nuestra fragilidad.", "nota": "La mayor parte narra castigos y muertes por la desobediencia del pueblo (78:31, 78:59-64)."}
+  ]},
+  {"inicio": 15186, "pasaje": "Salmos 79:1–79:13", "etiquetas": [
+    {"estado": "culpa", "rol": "acompaña", "fuerza": 2, "clave": ["79:8", "79:9"], "motivo": "El pueblo abatido pide que Dios no le cuente sus pecados y que lo perdone.", "nota": "Incluye imágenes de muerte y pedidos de venganza contra las naciones (79:2-3, 79:6, 79:12)."},
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 2, "clave": ["79:5", "79:8"], "motivo": "Pone en palabras el abatimiento y la pregunta de hasta cuándo durará el dolor.", "nota": "Incluye imágenes de muerte y pedidos de venganza contra las naciones (79:2-3, 79:6, 79:12)."}
+  ]},
+  {"inicio": 15199, "pasaje": "Salmos 80:1–80:19", "etiquetas": [
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 2, "clave": ["80:5", "80:19"], "motivo": "Habla de comer llanto y beber tristeza, y repite el pedido de que Dios restaure.", "nota": "Atribuye el sufrimiento a la ira de Dios (80:4, 80:16)."}
+  ]},
+  {"inicio": 15218, "pasaje": "Salmos 81:1–81:16", "etiquetas": [
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 2, "clave": ["81:6", "81:7"], "motivo": "Dios recuerda que quitó la carga de la espalda y respondió al clamor en la angustia.", "nota": "Dios entrega al pueblo a sus propios deseos por no escucharlo (81:11-12)."}
+  ]},
+  {"inicio": 15234, "pasaje": "Salmos 82:1–82:8", "etiquetas": []},
+  {"inicio": 15242, "pasaje": "Salmos 83:1–83:18", "etiquetas": []},
+  {"inicio": 15260, "pasaje": "Salmos 84:1–84:12", "etiquetas": []},
+  {"inicio": 15272, "pasaje": "Salmos 85:1–85:13", "etiquetas": [
+    {"estado": "culpa", "rol": "consuela", "fuerza": 2, "clave": ["85:2", "85:7", "85:10"], "motivo": "Recuerda que Dios ya perdonó y cubrió pecados, y pide de nuevo misericordia y paz.", "nota": ""}
+  ]},
+  {"inicio": 15285, "pasaje": "Salmos 86:1–86:17", "etiquetas": [
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 3, "clave": ["86:3", "86:7"], "motivo": "Clamor constante de quien está en angustia, con la certeza de que Dios responderá.", "nota": ""},
+    {"estado": "culpa", "rol": "consuela", "fuerza": 2, "clave": ["86:5", "86:15"], "motivo": "Describe a Dios como bueno, perdonador y lento para enojarse con quien lo invoca.", "nota": ""},
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["86:15", "86:16"], "motivo": "Frente a hombres violentos que buscan su vida, se apoya en la compasión y fuerza de Dios.", "nota": ""}
+  ]},
+  {"inicio": 15302, "pasaje": "Salmos 87:1–87:7", "etiquetas": []},
+  {"inicio": 15309, "pasaje": "Salmos 88:1–88:18", "etiquetas": [
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 3, "clave": ["88:3", "88:9", "88:13"], "motivo": "Lamento crudo de quien se siente al borde de la muerte y sigue clamando cada día.", "nota": "No tiene resolución y atribuye el sufrimiento a la ira de Dios; útil para validar, no para animar."},
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 3, "clave": ["88:8", "88:14", "88:18"], "motivo": "Expresa el abandono de amigos y seres queridos y la sensación de que Dios oculta su rostro.", "nota": "No tiene resolución y atribuye el sufrimiento a la ira de Dios; útil para validar, no para animar."},
+    {"estado": "miedo", "rol": "acompaña", "fuerza": 2, "clave": ["88:15"], "motivo": "Confiesa un miedo a la muerte sostenido desde la juventud.", "nota": "Termina en oscuridad, sin palabra de esperanza."}
+  ]},
+  {"inicio": 15327, "pasaje": "Salmos 89:1–89:52", "etiquetas": [
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 2, "clave": ["89:46", "89:49"], "motivo": "Tras celebrar la fidelidad de Dios, pregunta dónde quedó y hasta cuándo seguirá oculto.", "nota": ""}
+  ]},
+  {"inicio": 15379, "pasaje": "Salmos 90:1–90:17", "etiquetas": [
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 2, "clave": ["90:14", "90:15"], "motivo": "Reconoce una vida breve y dolorosa y pide alegría en proporción a los días tristes.", "nota": "Habla con fuerza de la ira de Dios sobre los pecados (90:7-9, 90:11)."}
+  ]},
+  {"inicio": 15396, "pasaje": "Salmos 91:1–91:16", "etiquetas": [
+    {"estado": "miedo", "rol": "consuela", "fuerza": 3, "clave": ["91:4", "91:5", "91:15"], "motivo": "Promete el amparo de Dios frente a peligros de día y de noche y su compañía en la angustia.", "nota": "Las promesas de que ningún mal llegará (91:7, 91:10) pueden herir a quien ya enfermó o sufrió una pérdida."},
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 2, "clave": ["91:1", "91:2"], "motivo": "Invita a descansar a la sombra de Dios como lugar seguro.", "nota": "Las promesas de que ningún mal llegará (91:7, 91:10) pueden leerse como garantía absoluta."}
+  ]},
+  {"inicio": 15412, "pasaje": "Salmos 92:1–92:15", "etiquetas": []},
+  {"inicio": 15427, "pasaje": "Salmos 93:1–93:5", "etiquetas": [
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 2, "clave": ["93:1", "93:4"], "motivo": "Ante el estruendo de las aguas, afirma que Dios es más fuerte y el mundo sigue firme.", "nota": ""}
+  ]},
+  {"inicio": 15432, "pasaje": "Salmos 94:1–94:23", "etiquetas": [
+    {"estado": "ansiedad", "rol": "consuela", "fuerza": 3, "clave": ["94:18", "94:19"], "motivo": "Cuando los pensamientos angustiados se multiplican, el consuelo de Dios sostiene y alegra.", "nota": "Comienza pidiendo castigo para los orgullosos y termina anunciando su destrucción (94:1-2, 94:23)."},
+    {"estado": "soledad", "rol": "consuela", "fuerza": 2, "clave": ["94:14"], "motivo": "Afirma que Dios no abandona a los suyos ni deja de sostenerlos.", "nota": ""},
+    {"estado": "miedo", "rol": "consuela", "fuerza": 2, "clave": ["94:17", "94:22"], "motivo": "Reconoce que sin la ayuda de Dios habría caído y lo llama refugio seguro.", "nota": ""}
+  ]},
+  {"inicio": 15455, "pasaje": "Salmos 95:1–95:11", "etiquetas": []},
+  {"inicio": 15466, "pasaje": "Salmos 96:1–96:13", "etiquetas": []},
+  {"inicio": 15479, "pasaje": "Salmos 97:1–97:12", "etiquetas": []},
+  {"inicio": 15491, "pasaje": "Salmos 98:1–98:9", "etiquetas": []},
+  {"inicio": 15500, "pasaje": "Salmos 99:1–99:9", "etiquetas": []},
+  {"inicio": 15509, "pasaje": "Salmos 100:1–100:5", "etiquetas": []},
+  {"inicio": 15514, "pasaje": "Salmos 101:1–101:8", "etiquetas": []},
+  {"inicio": 15522, "pasaje": "Salmos 102:1–102:28", "etiquetas": [
+    {"estado": "tristeza", "rol": "acompaña", "fuerza": 3, "clave": ["102:4", "102:9", "102:17"], "motivo": "Describe un corazón destrozado, lágrimas y falta de apetito, y abre esperanza en que Dios escucha.", "nota": "Atribuye el abatimiento al enojo de Dios (102:10)."},
+    {"estado": "soledad", "rol": "acompaña", "fuerza": 3, "clave": ["102:6", "102:7"], "motivo": "Imágenes de un ave solitaria que pasa la noche despierta expresan el aislamiento.", "nota": ""}
+  ]},
+  {"inicio": 15550, "pasaje": "Salmos 103:1–103:22", "etiquetas": [
+    {"estado": "culpa", "rol": "consuela", "fuerza": 3, "clave": ["103:3", "103:10", "103:12"], "motivo": "Dios perdona, no paga según la culpa y aleja los pecados con compasión de padre.", "nota": ""}
+  ]},
+  {"inicio": 15572, "pasaje": "Salmos 104:1–104:35", "etiquetas": []}
+]

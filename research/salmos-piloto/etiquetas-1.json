@@ -1,0 +1,1089 @@
+[
+  {
+    "inicio": 13940,
+    "pasaje": "Salmos 1:1–1:6",
+    "etiquetas": []
+  },
+  {
+    "inicio": 13946,
+    "pasaje": "Salmos 2:1–2:12",
+    "etiquetas": []
+  },
+  {
+    "inicio": 13958,
+    "pasaje": "Salmos 3:1–3:8",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "3:3",
+          "3:5",
+          "3:6"
+        ],
+        "motivo": "Rodeado de adversarios, el salmista encuentra protección en Dios y declara que no se dejará dominar por el temor.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:5"
+        ],
+        "motivo": "Poder dormir tranquilo en medio del acoso porque Dios sostiene durante la noche.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13966,
+    "pasaje": "Salmos 4:1–4:8",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:4",
+          "4:5",
+          "4:8"
+        ],
+        "motivo": "Invita a aquietar el corazón inquieto en la cama y termina en un descanso seguro bajo el cuidado divino.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13974,
+    "pasaje": "Salmos 5:1–5:12",
+    "etiquetas": []
+  },
+  {
+    "inicio": 13986,
+    "pasaje": "Salmos 6:1–6:10",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "6:6",
+          "6:7",
+          "6:9"
+        ],
+        "motivo": "Describe noches enteras de llanto y agotamiento, y llega a la certeza de que Dios escuchó.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "6:3"
+        ],
+        "motivo": "Da voz a un alma angustiada que le pregunta a Dios cuánto más tendrá que esperar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13996,
+    "pasaje": "Salmos 7:1–7:17",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "7:10"
+        ],
+        "motivo": "Perseguido por alguien violento, el orante se apoya en Dios como escudo que protege al íntegro.",
+        "nota": "Incluye imágenes de juicio y armas divinas contra el malvado (7:11-16) que pueden pesar a quien se siente culpable."
+      }
+    ]
+  },
+  {
+    "inicio": 14013,
+    "pasaje": "Salmos 8:1–8:9",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "8:4",
+          "8:5"
+        ],
+        "motivo": "Ante la inmensidad del cosmos, asombra que Dios se ocupe personalmente de cada ser humano y lo honre.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14022,
+    "pasaje": "Salmos 9:1–9:20",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "9:9",
+          "9:10"
+        ],
+        "motivo": "Dios aparece como refugio elevado para los oprimidos en tiempos de angustia; nunca deja a quien lo busca.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "9:12",
+          "9:18"
+        ],
+        "motivo": "Afirma que Dios no olvida al afligido ni deja que la esperanza del necesitado se pierda.",
+        "nota": "Habla de naciones destruidas y de pecadores que van a la muerte (9:5-6, 9:17)."
+      }
+    ]
+  },
+  {
+    "inicio": 14042,
+    "pasaje": "Salmos 10:1–10:18",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "10:1",
+          "10:14",
+          "10:17"
+        ],
+        "motivo": "Pregunta con franqueza por qué Dios parece lejano en la angustia, y termina confiando en que ve y escucha.",
+        "nota": "Contiene un pedido de castigo contra el malvado (10:15)."
+      }
+    ]
+  },
+  {
+    "inicio": 14060,
+    "pasaje": "Salmos 11:1–11:7",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "11:3",
+          "11:4"
+        ],
+        "motivo": "Cuando todo parece derrumbarse y otros aconsejan huir, el salmista se afirma en que Dios sigue reinando y mirando.",
+        "nota": "Anuncia fuego y castigo sobre el malvado (11:6)."
+      }
+    ]
+  },
+  {
+    "inicio": 14067,
+    "pasaje": "Salmos 12:1–12:8",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14075,
+    "pasaje": "Salmos 13:1–13:6",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "13:2",
+          "13:3"
+        ],
+        "motivo": "Pone en palabras la sensación de que Dios se olvidó y esconde su rostro por tiempo indefinido.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "13:2",
+          "13:5",
+          "13:6"
+        ],
+        "motivo": "Nombra la pena diaria del corazón y avanza, sin negarla, hacia la confianza en el amor fiel.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14081,
+    "pasaje": "Salmos 14:1–14:7",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14088,
+    "pasaje": "Salmos 15:1–15:5",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14093,
+    "pasaje": "Salmos 16:1–16:11",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "16:8",
+          "16:9"
+        ],
+        "motivo": "Tener a Dios siempre cerca da estabilidad y permite que hasta el cuerpo descanse con esperanza.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "16:10",
+          "16:11"
+        ],
+        "motivo": "Frente a la muerte, confía en que Dios no abandonará a los suyos y les mostrará vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14104,
+    "pasaje": "Salmos 17:1–17:15",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "17:7",
+          "17:8"
+        ],
+        "motivo": "Acosado por enemigos que buscan su vida, pide ser protegido con la ternura con que se cuida lo más valioso.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14119,
+    "pasaje": "Salmos 18:1–18:50",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "18:4",
+          "18:6",
+          "18:16"
+        ],
+        "motivo": "Rodeado por el terror de la muerte, clamó y Dios bajó a rescatarlo de las aguas profundas.",
+        "nota": "Tiene largas secciones de victoria violenta sobre enemigos (18:37-42) y una insistencia en la propia inocencia (18:20-24) que puede pesar al que se siente culpable."
+      },
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "18:28"
+        ],
+        "motivo": "Promete que Dios encenderá luz en la propia oscuridad.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14169,
+    "pasaje": "Salmos 19:1–19:14",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "19:12",
+          "19:13",
+          "19:14"
+        ],
+        "motivo": "Reconoce faltas que uno ni siquiera ve y pide a Dios limpieza y un corazón que le agrade.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14183,
+    "pasaje": "Salmos 20:1–20:9",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "20:2",
+          "20:7"
+        ],
+        "motivo": "Bendición para el día difícil: ayuda que viene de Dios y una fuerza que no depende de recursos humanos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14192,
+    "pasaje": "Salmos 21:1–21:13",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14205,
+    "pasaje": "Salmos 22:1–22:31",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "22:2",
+          "22:11",
+          "22:24"
+        ],
+        "motivo": "Grito de quien se siente abandonado por Dios y sin ayuda, que luego descubre que sí fue escuchado.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:14",
+          "22:19"
+        ],
+        "motivo": "Describe el desfallecimiento físico de quien está cercado por amenazas y pide ayuda urgente.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14236,
+    "pasaje": "Salmos 23:1–23:6",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "23:4"
+        ],
+        "motivo": "Aun en el tramo más oscuro, la compañía del pastor quita el temor y da consuelo.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "23:2",
+          "23:3"
+        ],
+        "motivo": "Imágenes de reposo, agua calma y alma restaurada bajo el cuidado de un pastor.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:4",
+          "23:6"
+        ],
+        "motivo": "La presencia de Dios acompaña en cada paso y su amor fiel sigue al orante toda la vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14242,
+    "pasaje": "Salmos 24:1–24:10",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14252,
+    "pasaje": "Salmos 25:1–25:22",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "25:7",
+          "25:11",
+          "25:18"
+        ],
+        "motivo": "Ruego honesto por perdón de faltas pasadas y presentes, apoyado en la compasión de Dios.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "25:16"
+        ],
+        "motivo": "Expresa sentirse afligido y sin nadie que lo ayude, y pide que Dios se vuelva hacia él.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "25:15",
+          "25:17"
+        ],
+        "motivo": "Las angustias del corazón crecen y el orante pide salir de ellas, mirando a Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14274,
+    "pasaje": "Salmos 26:1–26:12",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14286,
+    "pasaje": "Salmos 27:1–27:14",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "27:3",
+          "27:5"
+        ],
+        "motivo": "Aun ante un ejército, el corazón se sostiene porque Dios esconde y protege en el día malo.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "27:9",
+          "27:10"
+        ],
+        "motivo": "Si hasta los padres abandonan, Dios sigue recibiendo y sosteniendo.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "27:13",
+          "27:14"
+        ],
+        "motivo": "Tras casi perder la esperanza, invita a esperar en Dios con ánimo firme.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14300,
+    "pasaje": "Salmos 28:1–28:9",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14309,
+    "pasaje": "Salmos 29:1–29:11",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14320,
+    "pasaje": "Salmos 30:1–30:12",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "30:5",
+          "30:11"
+        ],
+        "motivo": "El llanto puede durar la noche, pero Dios transforma el luto en alegría.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "30:7",
+          "30:10"
+        ],
+        "motivo": "Cuenta cómo la seguridad se volvió angustia al sentir a Dios lejano, y el clamor que siguió.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14332,
+    "pasaje": "Salmos 31:1–31:24",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "31:9",
+          "31:10"
+        ],
+        "motivo": "Describe una vida gastada en pena y llanto, con cuerpo y alma debilitados.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "31:11",
+          "31:12",
+          "31:22"
+        ],
+        "motivo": "Rechazado por vecinos y amigos, olvidado como un muerto, y aun así escuchado por Dios.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "31:13",
+          "31:14",
+          "31:15"
+        ],
+        "motivo": "Con amenazas por todas partes, pone su vida en manos de Dios y confía.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14356,
+    "pasaje": "Salmos 32:1–32:11",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "32:3",
+          "32:5",
+          "32:2"
+        ],
+        "motivo": "Callar el pecado desgasta; confesarlo trae el perdón completo de Dios y una dicha nueva.",
+        "nota": "Advierte que el pecador tendrá muchas penas (32:10)."
+      }
+    ]
+  },
+  {
+    "inicio": 14367,
+    "pasaje": "Salmos 33:1–33:22",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "33:18",
+          "33:20",
+          "33:22"
+        ],
+        "motivo": "Dios vigila a quienes esperan en su amor y los sostiene en tiempos de necesidad.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14389,
+    "pasaje": "Salmos 34:1–34:22",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "34:4",
+          "34:7"
+        ],
+        "motivo": "Testimonio de alguien a quien Dios libró de todos sus temores y que es custodiado de cerca.",
+        "nota": "Anuncia que el mal acabará con el pecador (34:16, 34:21)."
+      },
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "34:18",
+          "34:19"
+        ],
+        "motivo": "Dios está próximo a quienes tienen el corazón roto y rescata al abatido.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "34:6",
+          "34:17"
+        ],
+        "motivo": "Quien clamó en su angustia fue escuchado y librado de todas sus aflicciones.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14411,
+    "pasaje": "Salmos 35:1–35:28",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "35:14",
+          "35:15",
+          "35:22"
+        ],
+        "motivo": "Duele la traición de quienes fueron cuidados con cariño; pide a Dios que no se aleje.",
+        "nota": "Contiene muchos pedidos de ruina contra los enemigos (35:4-8, 35:26)."
+      }
+    ]
+  },
+  {
+    "inicio": 14439,
+    "pasaje": "Salmos 36:1–36:12",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14451,
+    "pasaje": "Salmos 37:1–37:40",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "37:5",
+          "37:7",
+          "37:24"
+        ],
+        "motivo": "Llama a dejar en manos de Dios las preocupaciones, descansar y esperar con calma.",
+        "nota": "Repite que los malvados serán destruidos (37:20, 37:38)."
+      }
+    ]
+  },
+  {
+    "inicio": 14491,
+    "pasaje": "Salmos 38:1–38:22",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "38:4",
+          "38:18"
+        ],
+        "motivo": "Expresa el peso abrumador de las propias faltas y la decisión de confesarlas.",
+        "nota": "Relaciona la enfermedad con castigo divino por el pecado (38:3-5); puede herir a quien está enfermo."
+      },
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "38:6",
+          "38:9",
+          "38:10"
+        ],
+        "motivo": "Un dolor que no cesa, conocido por Dios aunque las fuerzas se acaben.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "38:11",
+          "38:21"
+        ],
+        "motivo": "Amigos y parientes se apartan; el orante ruega que Dios no lo deje.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14513,
+    "pasaje": "Salmos 39:1–39:13",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "39:2",
+          "39:7",
+          "39:12"
+        ],
+        "motivo": "Un dolor contenido que crece, la fragilidad de la vida, y una esperanza puesta en Dios entre lágrimas.",
+        "nota": "Ve el sufrimiento como golpe de Dios y termina sin resolución (39:10-13)."
+      },
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "39:8"
+        ],
+        "motivo": "Pide ser librado de los propios pecados.",
+        "nota": "Asocia el sufrimiento con castigo divino por el pecado (39:11)."
+      }
+    ]
+  },
+  {
+    "inicio": 14526,
+    "pasaje": "Salmos 40:1–40:17",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "40:2",
+          "40:3"
+        ],
+        "motivo": "Dios saca del pozo y del lodo, afirma los pasos y devuelve el canto.",
+        "nota": ""
+      },
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "40:11",
+          "40:12"
+        ],
+        "motivo": "Las faltas acumuladas agobian; ruega que la compasión de Dios no se retire.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "40:17"
+        ],
+        "motivo": "Aun siendo pobre y necesitado, el orante sabe que Dios piensa en él.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14543,
+    "pasaje": "Salmos 41:1–41:13",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "41:9",
+          "41:12"
+        ],
+        "motivo": "Habla de la traición de un amigo íntimo y del lugar seguro ante Dios.",
+        "nota": "Pide fuerzas para devolver el castigo a los enemigos (41:10)."
+      }
+    ]
+  },
+  {
+    "inicio": 14556,
+    "pasaje": "Salmos 42:1–42:11",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "42:3",
+          "42:5",
+          "42:8"
+        ],
+        "motivo": "Lágrimas día y noche, recuerdos que duelen y un diálogo con el propio abatimiento hacia la esperanza.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:9",
+          "42:4"
+        ],
+        "motivo": "Siente que Dios lo olvidó y extraña la compañía de otros en la adoración.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "42:11"
+        ],
+        "motivo": "Se habla a sí mismo en medio de la inquietud y se anima a esperar en Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14567,
+    "pasaje": "Salmos 43:1–43:5",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "43:2",
+          "43:5"
+        ],
+        "motivo": "Pregunta por qué anda triste y se anima a sí mismo a esperar en Dios.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "43:2"
+        ],
+        "motivo": "Expresa la sensación de haber sido rechazado por el Dios que es su fuerza.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14572,
+    "pasaje": "Salmos 44:1–44:26",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "44:23",
+          "44:24"
+        ],
+        "motivo": "Lamento comunitario que reclama a un Dios que parece dormido y olvidado del sufrimiento.",
+        "nota": "Es un lamento colectivo y nacional que termina sin respuesta."
+      }
+    ]
+  },
+  {
+    "inicio": 14598,
+    "pasaje": "Salmos 45:1–45:17",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14615,
+    "pasaje": "Salmos 46:1–46:11",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "46:2",
+          "46:7"
+        ],
+        "motivo": "Aunque el mundo se sacuda, no hay que temer: Dios está con su pueblo como refugio firme.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "46:10",
+          "46:11"
+        ],
+        "motivo": "Invita a aquietarse y reconocer a Dios en medio del caos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14626,
+    "pasaje": "Salmos 47:1–47:9",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14635,
+    "pasaje": "Salmos 48:1–48:14",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14649,
+    "pasaje": "Salmos 49:1–49:20",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "49:5",
+          "49:15"
+        ],
+        "motivo": "Frente a la amenaza y a la muerte, confía en que Dios rescatará su vida.",
+        "nota": "Insiste con dureza en la muerte de los ricos y necios (49:10-14)."
+      }
+    ]
+  },
+  {
+    "inicio": 14669,
+    "pasaje": "Salmos 50:1–50:23",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "50:15"
+        ],
+        "motivo": "En medio de un salmo de juicio, Dios invita a llamarlo en el día difícil.",
+        "nota": "La mayor parte es reproche y juicio contra el pueblo y el pecador (50:16-22)."
+      }
+    ]
+  },
+  {
+    "inicio": 14692,
+    "pasaje": "Salmos 51:1–51:19",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "51:3",
+          "51:10",
+          "51:17"
+        ],
+        "motivo": "Confesión profunda que reconoce la falta, pide un corazón nuevo y confía en que Dios no rechaza al quebrantado.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14711,
+    "pasaje": "Salmos 52:1–52:9",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14720,
+    "pasaje": "Salmos 53:1–53:6",
+    "etiquetas": []
+  },
+  {
+    "inicio": 14726,
+    "pasaje": "Salmos 54:1–54:7",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "54:3",
+          "54:4"
+        ],
+        "motivo": "Perseguido por hombres violentos, afirma que Dios sostiene su vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14733,
+    "pasaje": "Salmos 55:1–55:23",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "55:4",
+          "55:5"
+        ],
+        "motivo": "Describe sin filtros el terror y el temblor ante la amenaza de muerte.",
+        "nota": "Incluye deseos de muerte contra los enemigos (55:15, 55:23)."
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "55:6",
+          "55:17",
+          "55:22"
+        ],
+        "motivo": "Del deseo de escapar pasa a orar sin cesar y a dejar las cargas en manos de Dios.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "55:13",
+          "55:14"
+        ],
+        "motivo": "El dolor de ser traicionado por un amigo cercano con quien se compartía la fe.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 14756,
+    "pasaje": "Salmos 56:1–56:13",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "56:3",
+          "56:4",
+          "56:9"
+        ],
+        "motivo": "Ante el temor real, decide confiar en Dios y descubre que Él está de su lado.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "56:8"
+        ],
+        "motivo": "Dios registra cada lágrima; ninguna pena pasa desapercibida.",
+        "nota": ""
+      }
+    ]
+  }
+]

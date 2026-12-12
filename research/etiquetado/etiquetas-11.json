@@ -1,0 +1,566 @@
+[
+  {
+    "inicio": 0,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:27",
+          "1:31"
+        ],
+        "motivo": "Todo ser humano lleva la imagen de Dios y él lo declara muy bueno.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 35,
+    "etiquetas": [
+      {
+        "tema": "1.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:18"
+        ],
+        "motivo": "Dios mismo ve que la soledad humana no es buena y se ocupa de ella.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 51,
+    "etiquetas": []
+  },
+  {
+    "inicio": 56,
+    "etiquetas": [
+      {
+        "tema": "2.2",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "3:7",
+          "3:10",
+          "3:21"
+        ],
+        "motivo": "Tras pecar se esconden avergonzados; Dios los busca y él mismo los viste.",
+        "nota": "El pasaje incluye las maldiciones y la expulsión del jardín; no leer la sentencia como consuelo."
+      },
+      {
+        "tema": "2.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "3:9",
+          "3:12",
+          "3:13"
+        ],
+        "motivo": "Muestra la culpa que se esconde y se echa a otros cuando Dios pregunta.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 80,
+    "etiquetas": [
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:6",
+          "4:7"
+        ],
+        "motivo": "Dios confronta el enojo de Caín y le pide dominarlo antes de que lo domine.",
+        "nota": "El relato termina en homicidio y castigo; el consuelo es solo la protección de 4:15."
+      },
+      {
+        "tema": "2.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:7"
+        ],
+        "motivo": "El pecado acecha como fiera a la puerta y hay que resistirlo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 104,
+    "etiquetas": []
+  },
+  {
+    "inicio": 106,
+    "etiquetas": []
+  },
+  {
+    "inicio": 138,
+    "etiquetas": []
+  },
+  {
+    "inicio": 146,
+    "etiquetas": []
+  },
+  {
+    "inicio": 151,
+    "etiquetas": []
+  },
+  {
+    "inicio": 160,
+    "etiquetas": []
+  },
+  {
+    "inicio": 184,
+    "etiquetas": [
+      {
+        "tema": "3.6",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "8:1"
+        ],
+        "motivo": "En medio del encierro largo Dios no se olvida de Noé y actúa.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 206,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "9:13",
+          "9:15"
+        ],
+        "motivo": "Después de la catástrofe Dios pone una señal de que su pacto de vida sigue en pie.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 223,
+    "etiquetas": [
+      {
+        "tema": "2.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "9:21",
+          "9:23"
+        ],
+        "motivo": "La borrachera deja expuesto a Noé; dos hijos cubren su vergüenza en vez de exhibirla.",
+        "nota": "La maldición sobre Canaán se usó históricamente para justificar la esclavitud; no usar 9:25 como clave."
+      }
+    ]
+  },
+  {
+    "inicio": 235,
+    "etiquetas": []
+  },
+  {
+    "inicio": 267,
+    "etiquetas": []
+  },
+  {
+    "inicio": 276,
+    "etiquetas": []
+  },
+  {
+    "inicio": 293,
+    "etiquetas": [
+      {
+        "tema": "4.3",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "11:30"
+        ],
+        "motivo": "La historia de Abram empieza nombrando sin rodeos la esterilidad de Sarai.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 299,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:1",
+          "12:4"
+        ],
+        "motivo": "Dios llama a salir sin mostrar aún el destino y promete guiar el camino.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 307,
+    "etiquetas": []
+  },
+  {
+    "inicio": 319,
+    "etiquetas": []
+  },
+  {
+    "inicio": 337,
+    "etiquetas": []
+  },
+  {
+    "inicio": 353,
+    "etiquetas": []
+  },
+  {
+    "inicio": 361,
+    "etiquetas": [
+      {
+        "tema": "4.3",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "15:2",
+          "15:3",
+          "15:5"
+        ],
+        "motivo": "Abram se queja ante Dios por no tener hijos y Dios le responde con una promesa.",
+        "nota": "La promesa de un hijo es para Abram; no presentarla como garantía para quien no logra concebir."
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "15:1"
+        ],
+        "motivo": "Dios le dice que no tema porque él mismo lo protege.",
+        "nota": ""
+      },
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "15:6"
+        ],
+        "motivo": "Abram cree a Dios y eso le es contado como justicia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 382,
+    "etiquetas": [
+      {
+        "tema": "4.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "16:6",
+          "16:11",
+          "16:13"
+        ],
+        "motivo": "Agar, usada y maltratada, huye; Dios la encuentra, escucha su aflicción y la ve.",
+        "nota": "El ángel le manda volver con quien la maltrataba (16:9) y el texto no condena el abuso; puede revictimizar si se lee como mandato."
+      },
+      {
+        "tema": "4.3",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "16:1",
+          "16:2"
+        ],
+        "motivo": "El dolor de Sarai por no tener hijos la lleva a una salida que trae más dolor.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 398,
+    "etiquetas": []
+  },
+  {
+    "inicio": 412,
+    "etiquetas": [
+      {
+        "tema": "3.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "17:17",
+          "17:19"
+        ],
+        "motivo": "Abraham se ríe incrédulo ante la promesa y Dios la reafirma sin rechazarlo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 425,
+    "etiquetas": [
+      {
+        "tema": "4.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "18:11",
+          "18:14"
+        ],
+        "motivo": "A Sara, pasada la edad de concebir, Dios le anuncia un hijo: nada es imposible para él.",
+        "nota": "La promesa es particular a Sara; no prometer embarazo a quien lo busca."
+      },
+      {
+        "tema": "3.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "18:12",
+          "18:14"
+        ],
+        "motivo": "Sara duda y se ríe; Dios responde a su incredulidad con su poder.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 458,
+    "etiquetas": []
+  },
+  {
+    "inicio": 487,
+    "etiquetas": []
+  },
+  {
+    "inicio": 496,
+    "etiquetas": []
+  },
+  {
+    "inicio": 514,
+    "etiquetas": [
+      {
+        "tema": "6.2",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "21:6",
+          "21:7"
+        ],
+        "motivo": "Sara estalla de alegría y risa al recibir el hijo esperado tanto tiempo.",
+        "nota": ""
+      },
+      {
+        "tema": "4.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "21:1",
+          "21:2"
+        ],
+        "motivo": "Dios cumple su promesa a Sara después de años sin hijos.",
+        "nota": "Final feliz particular; puede doler a quien no tuvo ese desenlace."
+      }
+    ]
+  },
+  {
+    "inicio": 522,
+    "etiquetas": [
+      {
+        "tema": "1.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "21:16",
+          "21:17",
+          "21:19"
+        ],
+        "motivo": "Agar, sin agua ni salida, llora esperando la muerte de su hijo; Dios oye y le abre los ojos.",
+        "nota": "Dios avala la expulsión (21:12); puede herir a quien fue echado de su familia."
+      },
+      {
+        "tema": "4.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "21:11",
+          "21:14",
+          "21:20"
+        ],
+        "motivo": "Una familia se rompe: madre e hijo despedidos con dolor, y Dios sigue con el muchacho.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 535,
+    "etiquetas": []
+  },
+  {
+    "inicio": 548,
+    "etiquetas": [
+      {
+        "tema": "3.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "22:8",
+          "22:14"
+        ],
+        "motivo": "En la prueba más dura Abraham confía en que Dios proveerá, y Dios provee.",
+        "nota": "Un padre a punto de matar a su hijo por orden divina puede herir a víctimas de abuso familiar o a padres en duelo."
+      }
+    ]
+  },
+  {
+    "inicio": 567,
+    "etiquetas": []
+  },
+  {
+    "inicio": 572,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "23:2",
+          "23:4"
+        ],
+        "motivo": "Abraham llora a su esposa y, extranjero, busca dónde darle sepultura.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 581,
+    "etiquetas": []
+  },
+  {
+    "inicio": 592,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:12",
+          "24:27"
+        ],
+        "motivo": "El siervo pide dirección en una decisión importante y reconoce que Dios lo guió.",
+        "nota": ""
+      },
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:67"
+        ],
+        "motivo": "Isaac encuentra consuelo en un nuevo amor tras la muerte de su madre.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 659,
+    "etiquetas": []
+  },
+  {
+    "inicio": 665,
+    "etiquetas": []
+  },
+  {
+    "inicio": 670,
+    "etiquetas": []
+  },
+  {
+    "inicio": 677,
+    "etiquetas": [
+      {
+        "tema": "4.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "25:21"
+        ],
+        "motivo": "Isaac ora por su mujer estéril y Dios escucha su oración.",
+        "nota": "No leer como garantía de que toda oración por un hijo se responde con embarazo."
+      }
+    ]
+  },
+  {
+    "inicio": 687,
+    "etiquetas": []
+  },
+  {
+    "inicio": 693,
+    "etiquetas": []
+  },
+  {
+    "inicio": 704,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "26:24"
+        ],
+        "motivo": "En medio de hostilidad Dios le dice a Isaac que no tema porque está con él.",
+        "nota": ""
+      },
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "26:20",
+          "26:22",
+          "26:27"
+        ],
+        "motivo": "Envidiado, echado y despojado de sus pozos, Isaac sigue adelante sin pelear hasta hallar espacio.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 728,
+    "etiquetas": [
+      {
+        "tema": "4.6",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "27:34",
+          "27:36",
+          "27:38"
+        ],
+        "motivo": "Esaú, engañado por su hermano y su madre, grita y llora amargamente ante lo perdido.",
+        "nota": "El relato no consuela a Esaú; acompaña el dolor sin resolverlo."
+      },
+      {
+        "tema": "4.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "27:13",
+          "27:35"
+        ],
+        "motivo": "Favoritismos y engaño dentro de casa dejan a la familia dividida.",
+        "nota": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,1007 @@
+[
+ {
+  "ref": "37:1",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:2",
+  "tags": [],
+  "nota": "Habla de la destrucción de los malvados; quien se siente culpable o fracasado puede leerse ahí."
+ },
+ {
+  "ref": "37:3",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:4",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:5",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:6",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:7",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:8",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:9",
+  "tags": [],
+  "nota": "Habla de la destrucción de los malvados; quien se siente culpable o fracasado puede leerse ahí."
+ },
+ {
+  "ref": "37:10",
+  "tags": [],
+  "nota": "Habla de la destrucción de los malvados; quien se siente culpable o fracasado puede leerse ahí."
+ },
+ {
+  "ref": "37:11",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:12",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:13",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:14",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:15",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:16",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:17",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:18",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:19",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:20",
+  "tags": [],
+  "nota": "Habla de la destrucción de los malvados; quien se siente culpable o fracasado puede leerse ahí."
+ },
+ {
+  "ref": "37:21",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:22",
+  "tags": [],
+  "nota": "Dice que los maldecidos por Dios serán destruidos; puede asustar a quien se siente rechazado."
+ },
+ {
+  "ref": "37:23",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:24",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:25",
+  "tags": [],
+  "nota": "Puede doler a quien pasa necesidad: sugiere que al justo nunca le falta, como si la escasez fuera señal de no serlo."
+ },
+ {
+  "ref": "37:26",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:27",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:28",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Termina anunciando la destrucción de la descendencia de los malvados."
+ },
+ {
+  "ref": "37:29",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:30",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:31",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:32",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:33",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:34",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:35",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:36",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:37",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "37:38",
+  "tags": [],
+  "nota": "Habla de la destrucción de los malvados; quien se siente culpable o fracasado puede leerse ahí."
+ },
+ {
+  "ref": "37:39",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "37:40",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:1",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:2",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:3",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:4",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:5",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:6",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:7",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:8",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:9",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:10",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:11",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:12",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:13",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:14",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:15",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:16",
+  "tags": [
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:17",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:18",
+  "tags": [
+   {
+    "estado": "miedo",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:19",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:20",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:21",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:22",
+  "tags": [],
+  "nota": "Pedido de castigo contra los enemigos; puede chocar o asustar a quien ya sufre."
+ },
+ {
+  "ref": "69:23",
+  "tags": [],
+  "nota": "Pedido de castigo contra los enemigos; puede chocar o asustar a quien ya sufre."
+ },
+ {
+  "ref": "69:24",
+  "tags": [],
+  "nota": "Pedido de castigo contra los enemigos; puede chocar o asustar a quien ya sufre."
+ },
+ {
+  "ref": "69:25",
+  "tags": [],
+  "nota": "Pedido de castigo contra los enemigos; puede chocar o asustar a quien ya sufre."
+ },
+ {
+  "ref": "69:26",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Presenta el sufrimiento como castigo o herida de Dios; quien sufre puede sentirse castigado."
+ },
+ {
+  "ref": "69:27",
+  "tags": [],
+  "nota": "Pedido de castigo contra los enemigos; puede chocar o asustar a quien ya sufre."
+ },
+ {
+  "ref": "69:28",
+  "tags": [],
+  "nota": "Pide que borren a los enemigos del libro de la vida; puede asustar a quien teme estar lejos de Dios."
+ },
+ {
+  "ref": "69:29",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:30",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:31",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:32",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:33",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 2
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "69:34",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:35",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "69:36",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "51:1",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:2",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:3",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:4",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:5",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": "Leído solo, puede reforzar en alguien con culpa la idea de ser malo desde el origen."
+ },
+ {
+  "ref": "51:6",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:7",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:8",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:9",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:10",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:11",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:12",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:13",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "51:14",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:15",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "51:16",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:17",
+  "tags": [
+   {
+    "estado": "culpa",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "51:18",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "51:19",
+  "tags": [],
+  "nota": ""
+ },
+ {
+  "ref": "42:1",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:2",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:3",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:4",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:5",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "exhorta",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:6",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:7",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:8",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "consuela",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "consuela",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:9",
+  "tags": [
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 3
+   },
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:10",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "acompaña",
+    "fuerza": 2
+   },
+   {
+    "estado": "soledad",
+    "rol": "acompaña",
+    "fuerza": 2
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "ref": "42:11",
+  "tags": [
+   {
+    "estado": "tristeza",
+    "rol": "exhorta",
+    "fuerza": 3
+   },
+   {
+    "estado": "ansiedad",
+    "rol": "exhorta",
+    "fuerza": 3
+   }
+  ],
+  "nota": ""
+ }
+]

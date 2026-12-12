@@ -1,0 +1,1146 @@
+[
+  {
+    "inicio": 15607,
+    "pasaje": "Salmos 105:1–105:45",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15652,
+    "pasaje": "Salmos 106:1–106:48",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "106:6",
+          "106:44",
+          "106:45"
+        ],
+        "motivo": "Confiesa el pecado compartido y muestra que Dios escucha el clamor y perdona por su misericordia.",
+        "nota": "Gran parte del salmo relata castigos, plagas y la ira de Dios contra el pueblo."
+      }
+    ]
+  },
+  {
+    "inicio": 15700,
+    "pasaje": "Salmos 107:1–107:43",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "107:6",
+          "107:9",
+          "107:29"
+        ],
+        "motivo": "Personas en angustia y sin rumbo claman y Dios calma la tormenta y sacia al alma inquieta.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "107:13",
+          "107:14"
+        ],
+        "motivo": "Quien está en oscuridad y dolor es sacado de ella cuando clama.",
+        "nota": ""
+      },
+      {
+        "estado": "culpa",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "107:19",
+          "107:20"
+        ],
+        "motivo": "Aun quienes sufren por sus propias faltas son escuchados y sanados al clamar.",
+        "nota": "Presenta el sufrimiento como consecuencia del pecado y castigos sobre tierras enteras."
+      }
+    ]
+  },
+  {
+    "inicio": 15743,
+    "pasaje": "Salmos 108:1–108:13",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15756,
+    "pasaje": "Salmos 109:1–109:31",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "109:22",
+          "109:23",
+          "109:26"
+        ],
+        "motivo": "Da voz a un corazón herido, débil y humillado que pide ayuda.",
+        "nota": "Los versículos 6 al 20 son maldiciones extensas contra el enemigo y su familia."
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "109:21",
+          "109:31"
+        ],
+        "motivo": "Afirma que Dios se pone al lado del necesitado frente a quienes amenazan su vida.",
+        "nota": "Los versículos 6 al 20 son maldiciones extensas contra el enemigo y su familia."
+      }
+    ]
+  },
+  {
+    "inicio": 15787,
+    "pasaje": "Salmos 110:1–110:7",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15794,
+    "pasaje": "Salmos 111:1–111:10",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15804,
+    "pasaje": "Salmos 112:1–112:10",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "112:7",
+          "112:8"
+        ],
+        "motivo": "Quien confía en Dios no vive pendiente de las malas noticias; su corazón queda firme.",
+        "nota": "Describe al justo como condición y cierra con la ruina del malvado; puede leerse como exigencia."
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "112:7"
+        ],
+        "motivo": "La confianza en Dios afirma el corazón ante lo que pueda venir.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15814,
+    "pasaje": "Salmos 113:1–113:9",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "113:7",
+          "113:9"
+        ],
+        "motivo": "Dios mira hacia abajo y levanta al que está en el polvo y la humillación.",
+        "nota": "La mención de la mujer estéril que recibe hijos puede doler a quien no los tuvo."
+      }
+    ]
+  },
+  {
+    "inicio": 15823,
+    "pasaje": "Salmos 114:1–114:8",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15831,
+    "pasaje": "Salmos 115:1–115:18",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "115:9",
+          "115:11"
+        ],
+        "motivo": "Invita repetidamente a confiar en Dios como ayuda y protección ante la burla y la amenaza.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15849,
+    "pasaje": "Salmos 116:1–116:19",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "116:4",
+          "116:7"
+        ],
+        "motivo": "Quien estaba atrapado por la angustia oró, fue oído y puede volver a descansar.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "116:3",
+          "116:8"
+        ],
+        "motivo": "Narra el cerco de la muerte y la liberación de Dios con mucha cercanía.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "116:6",
+          "116:8"
+        ],
+        "motivo": "Dios rescata al abatido y seca sus lágrimas.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15868,
+    "pasaje": "Salmos 117:1–117:2",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15870,
+    "pasaje": "Salmos 118:1–118:29",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "118:5",
+          "118:6",
+          "118:17"
+        ],
+        "motivo": "Con Dios de su lado, el orante deja de temer lo que otros puedan hacerle.",
+        "nota": "Habla de destruir a las naciones que lo rodean, en lenguaje bélico."
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "118:5",
+          "118:8"
+        ],
+        "motivo": "De la estrechez de la angustia Dios lleva a un lugar amplio; mejor confiar en él.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15899,
+    "pasaje": "Salmos 119:1–119:8",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:5",
+          "119:8"
+        ],
+        "motivo": "Expresa el deseo de vivir con integridad, la vergüenza posible y el pedido de no ser abandonado.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15907,
+    "pasaje": "Salmos 119:9–119:16",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15915,
+    "pasaje": "Salmos 119:17–119:24",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:19",
+          "119:23"
+        ],
+        "motivo": "Pone en palabras sentirse extranjero, insultado y rodeado de quienes conspiran.",
+        "nota": "Menciona maldición sobre quienes se apartan del camino."
+      }
+    ]
+  },
+  {
+    "inicio": 15923,
+    "pasaje": "Salmos 119:25–119:32",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "119:25",
+          "119:28"
+        ],
+        "motivo": "Describe un alma hundida y consumida de tristeza que pide fuerzas y vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15931,
+    "pasaje": "Salmos 119:33–119:40",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15939,
+    "pasaje": "Salmos 119:41–119:48",
+    "etiquetas": []
+  },
+  {
+    "inicio": 15947,
+    "pasaje": "Salmos 119:49–119:56",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:50",
+          "119:52"
+        ],
+        "motivo": "En medio de la angustia, la palabra de Dios es fuente de consuelo y vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15955,
+    "pasaje": "Salmos 119:57–119:64",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "119:58",
+          "119:59"
+        ],
+        "motivo": "Muestra el camino de revisar la propia conducta, pedir misericordia y volver.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15963,
+    "pasaje": "Salmos 119:65–119:72",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:71",
+          "119:68"
+        ],
+        "motivo": "Encuentra sentido y aprendizaje en el sufrimiento, afirmando la bondad de Dios.",
+        "nota": "Decir que sufrir hizo bien puede sonar a minimizar el dolor de quien está mal."
+      }
+    ]
+  },
+  {
+    "inicio": 15971,
+    "pasaje": "Salmos 119:73–119:80",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:76",
+          "119:77"
+        ],
+        "motivo": "Pide que la misericordia de Dios sea consuelo concreto en el sufrimiento.",
+        "nota": "Afirma que Dios hizo sufrir al orante por fidelidad; puede doler a quien sufre."
+      }
+    ]
+  },
+  {
+    "inicio": 15979,
+    "pasaje": "Salmos 119:81–119:88",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "119:81",
+          "119:82",
+          "119:83"
+        ],
+        "motivo": "Lamento de quien se siente consumido y pregunta cuándo llegará el consuelo.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:86",
+          "119:87"
+        ],
+        "motivo": "Expresa la persecución y el haber estado cerca de ser destruido, pidiendo ayuda.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15987,
+    "pasaje": "Salmos 119:89–119:96",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:92",
+          "119:93"
+        ],
+        "motivo": "Reconoce que en las dificultades la palabra de Dios lo sostuvo y le dio vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 15995,
+    "pasaje": "Salmos 119:97–119:104",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16003,
+    "pasaje": "Salmos 119:105–119:112",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:107"
+        ],
+        "motivo": "Admite estar muy afligido y pide a Dios que le devuelva la vida.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:109",
+          "119:110"
+        ],
+        "motivo": "Habla de vivir en peligro y rodeado de trampas sin soltar la confianza.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16011,
+    "pasaje": "Salmos 119:113–119:120",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:114",
+          "119:116",
+          "119:117"
+        ],
+        "motivo": "Dios es refugio y escudo ante el peligro; sostiene para no caer.",
+        "nota": "Habla de odiar a quienes dudan y de los pecadores como desecho; puede herir a quien duda."
+      }
+    ]
+  },
+  {
+    "inicio": 16019,
+    "pasaje": "Salmos 119:121–119:128",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:122",
+          "119:123"
+        ],
+        "motivo": "Expresa el cansancio de esperar la ayuda y pide que Dios se ocupe de sus asuntos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16027,
+    "pasaje": "Salmos 119:129–119:136",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:132",
+          "119:133"
+        ],
+        "motivo": "Pide misericordia y que el pecado no lo domine, reconociendo su fragilidad.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16035,
+    "pasaje": "Salmos 119:137–119:144",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:143"
+        ],
+        "motivo": "Aun vencido por el dolor y la angustia, encuentra alegría en la palabra de Dios.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:141"
+        ],
+        "motivo": "Da voz a quien se siente pequeño e ignorado por los demás.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16043,
+    "pasaje": "Salmos 119:145–119:152",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:146",
+          "119:147",
+          "119:148"
+        ],
+        "motivo": "Ora de madrugada y en vela, pidiendo ser librado de la angustia.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:150",
+          "119:151"
+        ],
+        "motivo": "Frente a quienes se acercan con malas intenciones, Dios está aún más cerca.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16051,
+    "pasaje": "Salmos 119:153–119:160",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:153",
+          "119:156"
+        ],
+        "motivo": "Pide a Dios que mire su angustia y le dé vida por su misericordia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16059,
+    "pasaje": "Salmos 119:161–119:168",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "119:165",
+          "119:166"
+        ],
+        "motivo": "Promete paz profunda y estabilidad a quienes aman la palabra de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16067,
+    "pasaje": "Salmos 119:169–119:176",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:176"
+        ],
+        "motivo": "Se reconoce como oveja extraviada y pide a Dios que salga a buscarlo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16075,
+    "pasaje": "Salmos 120:1–120:7",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "120:5",
+          "120:6",
+          "120:7"
+        ],
+        "motivo": "Lamento de quien vive como extraño entre gente hostil y no encuentra paz.",
+        "nota": ""
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "120:1",
+          "120:2"
+        ],
+        "motivo": "Clama en la angustia causada por mentiras y engaños, y recuerda que fue respondido.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16082,
+    "pasaje": "Salmos 121:1–121:8",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "121:2",
+          "121:3",
+          "121:4"
+        ],
+        "motivo": "Dios cuida sin descanso ni distracción; la ayuda no depende de uno.",
+        "nota": ""
+      },
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "121:5",
+          "121:7",
+          "121:8"
+        ],
+        "motivo": "Promesa de protección constante sobre la vida en todo momento y lugar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16090,
+    "pasaje": "Salmos 122:1–122:9",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16099,
+    "pasaje": "Salmos 123:1–123:4",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "123:2",
+          "123:3",
+          "123:4"
+        ],
+        "motivo": "Expresa el cansancio de ser despreciado y burlado mientras se espera la misericordia de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16103,
+    "pasaje": "Salmos 124:1–124:8",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "124:2",
+          "124:7",
+          "124:8"
+        ],
+        "motivo": "Recuerda que, ante un peligro que parecía devorarlos, Dios estuvo de su lado y los libró.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16111,
+    "pasaje": "Salmos 125:1–125:5",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "125:1",
+          "125:2"
+        ],
+        "motivo": "Quien confía en Dios es estable como un monte y está rodeado por él.",
+        "nota": "El final habla de quitar de en medio a quienes se apartan del camino."
+      }
+    ]
+  },
+  {
+    "inicio": 16116,
+    "pasaje": "Salmos 126:1–126:6",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "126:5",
+          "126:6"
+        ],
+        "motivo": "Promete que las lágrimas sembradas darán paso a una cosecha de alegría.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16122,
+    "pasaje": "Salmos 127:1–127:5",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "127:1",
+          "127:2"
+        ],
+        "motivo": "Desactiva el afán de controlarlo todo: Dios cuida y da descanso a los suyos.",
+        "nota": "Los versículos sobre hijos como bendición pueden doler a quien no los tiene."
+      }
+    ]
+  },
+  {
+    "inicio": 16127,
+    "pasaje": "Salmos 128:1–128:6",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16133,
+    "pasaje": "Salmos 129:1–129:8",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "129:2",
+          "129:4"
+        ],
+        "motivo": "Reconoce un sufrimiento largo y profundo que no logró vencer, por la fidelidad de Dios.",
+        "nota": "Termina deseando ruina y vergüenza a los enemigos de Sión."
+      }
+    ]
+  },
+  {
+    "inicio": 16141,
+    "pasaje": "Salmos 130:1–130:8",
+    "etiquetas": [
+      {
+        "estado": "culpa",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "130:3",
+          "130:4",
+          "130:7"
+        ],
+        "motivo": "Ante el peso del pecado afirma que en Dios hay perdón y redención completa.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "130:1",
+          "130:5",
+          "130:6"
+        ],
+        "motivo": "Clamor desde lo profundo y espera ansiosa de quien aguarda la mañana.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16149,
+    "pasaje": "Salmos 131:1–131:3",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "131:2",
+          "131:3"
+        ],
+        "motivo": "Muestra un alma que aprende a aquietarse como un niño en brazos y a esperar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16152,
+    "pasaje": "Salmos 132:1–132:18",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16170,
+    "pasaje": "Salmos 133:1–133:3",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16173,
+    "pasaje": "Salmos 134:1–134:3",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16176,
+    "pasaje": "Salmos 135:1–135:21",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16197,
+    "pasaje": "Salmos 136:1–136:26",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "136:23",
+          "136:24"
+        ],
+        "motivo": "Afirma que Dios se acordó de su pueblo cuando sufría; su amor no se acaba.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16223,
+    "pasaje": "Salmos 137:1–137:9",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "137:1",
+          "137:4"
+        ],
+        "motivo": "Da palabras al llanto del destierro y a la imposibilidad de cantar en el dolor.",
+        "nota": "Los últimos versículos piden venganza violenta, incluso contra niños."
+      },
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "137:1",
+          "137:4"
+        ],
+        "motivo": "Expresa el desarraigo de vivir lejos del hogar, entre quienes se burlan.",
+        "nota": "Los últimos versículos piden venganza violenta, incluso contra niños."
+      }
+    ]
+  },
+  {
+    "inicio": 16232,
+    "pasaje": "Salmos 138:1–138:8",
+    "etiquetas": [
+      {
+        "estado": "ansiedad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "138:3",
+          "138:7",
+          "138:8"
+        ],
+        "motivo": "Aunque las dificultades rodeen, Dios da fuerza y llevará todo a buen término.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16240,
+    "pasaje": "Salmos 139:1–139:24",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "139:7",
+          "139:8",
+          "139:10"
+        ],
+        "motivo": "No hay lugar ni oscuridad donde uno quede fuera de la presencia y el cuidado de Dios.",
+        "nota": "Los versículos 19 al 22 expresan odio y deseo de muerte para los malvados."
+      },
+      {
+        "estado": "ansiedad",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "139:23",
+          "139:24"
+        ],
+        "motivo": "Entrega a Dios los pensamientos inquietos y pide que guíe el camino.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16264,
+    "pasaje": "Salmos 140:1–140:13",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "140:4",
+          "140:6",
+          "140:7"
+        ],
+        "motivo": "Pide protección ante gente violenta y recuerda que Dios lo cubrió en la batalla.",
+        "nota": "Los versículos 9 al 11 piden fuego y destrucción para los enemigos."
+      }
+    ]
+  },
+  {
+    "inicio": 16277,
+    "pasaje": "Salmos 141:1–141:10",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "141:8",
+          "141:9"
+        ],
+        "motivo": "En peligro de muerte y trampas, vuelve la mirada y la esperanza a Dios.",
+        "nota": "Menciona la destrucción de jueces y que los malvados caigan en sus trampas."
+      }
+    ]
+  },
+  {
+    "inicio": 16287,
+    "pasaje": "Salmos 142:1–142:7",
+    "etiquetas": [
+      {
+        "estado": "soledad",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "142:4",
+          "142:5"
+        ],
+        "motivo": "Describe no tener a nadie que se preocupe y encontrar en Dios su único refugio.",
+        "nota": ""
+      },
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "142:2",
+          "142:3",
+          "142:6"
+        ],
+        "motivo": "Derrama ante Dios su dolor y abatimiento, sabiendo que él ve sus pasos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16294,
+    "pasaje": "Salmos 143:1–143:12",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "143:4",
+          "143:7",
+          "143:8"
+        ],
+        "motivo": "Pone en palabras el espíritu abatido y sin fuerzas, y pide ver la misericordia al amanecer.",
+        "nota": "El último versículo pide acabar con los enemigos."
+      },
+      {
+        "estado": "miedo",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "143:3",
+          "143:4",
+          "143:9"
+        ],
+        "motivo": "Expresa el miedo de quien es perseguido y aplastado, y busca refugio en Dios.",
+        "nota": "El último versículo pide acabar con los enemigos."
+      }
+    ]
+  },
+  {
+    "inicio": 16306,
+    "pasaje": "Salmos 144:1–144:15",
+    "etiquetas": [
+      {
+        "estado": "miedo",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "144:2",
+          "144:7"
+        ],
+        "motivo": "Presenta a Dios como roca, torre y protector que rescata de aguas peligrosas.",
+        "nota": "Tiene lenguaje bélico y pide destruir a los enemigos."
+      }
+    ]
+  },
+  {
+    "inicio": 16321,
+    "pasaje": "Salmos 145:1–145:21",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "145:14",
+          "145:18"
+        ],
+        "motivo": "Dios sostiene a los abatidos y levanta a los que están doblados.",
+        "nota": "Afirma que Dios destruirá a todos los pecadores."
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "145:18",
+          "145:19"
+        ],
+        "motivo": "Dios está cerca de quienes lo buscan y escucha su clamor.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16342,
+    "pasaje": "Salmos 146:1–146:10",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "146:7",
+          "146:8"
+        ],
+        "motivo": "Dios levanta a los agobiados y defiende a los oprimidos.",
+        "nota": ""
+      },
+      {
+        "estado": "soledad",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "146:9"
+        ],
+        "motivo": "Dios cuida al extranjero, la viuda y el huérfano, los que quedaron sin sostén.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16352,
+    "pasaje": "Salmos 147:1–147:20",
+    "etiquetas": [
+      {
+        "estado": "tristeza",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "147:3"
+        ],
+        "motivo": "Dios sana los corazones destrozados y cura sus heridas.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16372,
+    "pasaje": "Salmos 148:1–148:14",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16386,
+    "pasaje": "Salmos 149:1–149:9",
+    "etiquetas": []
+  },
+  {
+    "inicio": 16395,
+    "pasaje": "Salmos 150:1–150:6",
+    "etiquetas": []
+  }
+]

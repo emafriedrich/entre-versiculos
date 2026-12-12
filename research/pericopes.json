@@ -1,0 +1,10772 @@
+[
+{
+"start": 0,
+"end": 24,
+"title": "La creación"
+},
+{
+"start": 25,
+"end": 34,
+"title": "El hombre"
+},
+{
+"start": 35,
+"end": 50,
+"title": "El hombre en Edén"
+},
+{
+"start": 51,
+"end": 55,
+"title": "La varona"
+},
+{
+"start": 56,
+"end": 79,
+"title": "La caída"
+},
+{
+"start": 80,
+"end": 103,
+"title": "Caín y Abel"
+},
+{
+"start": 104,
+"end": 105,
+"title": "Set"
+},
+{
+"start": 106,
+"end": 137,
+"title": "Descendencia de Adán"
+},
+{
+"start": 138,
+"end": 145,
+"title": "Corrupción de la humanidad"
+},
+{
+"start": 146,
+"end": 150,
+"title": "Descendencia de Noé"
+},
+{
+"start": 151,
+"end": 159,
+"title": "El arca"
+},
+{
+"start": 160,
+"end": 183,
+"title": "Un diluvio"
+},
+{
+"start": 184,
+"end": 205,
+"title": "Cesación del diluvio"
+},
+{
+"start": 206,
+"end": 222,
+"title": "Pacto de ʼElohim con Noé"
+},
+{
+"start": 223,
+"end": 234,
+"title": "Cam"
+},
+{
+"start": 235,
+"end": 266,
+"title": "Descendencia de Sem, Cam y Jafet"
+},
+{
+"start": 267,
+"end": 275,
+"title": "Babilonia"
+},
+{
+"start": 276,
+"end": 292,
+"title": "Descendencia de Sem"
+},
+{
+"start": 293,
+"end": 298,
+"title": "Descendencia de Taré"
+},
+{
+"start": 299,
+"end": 306,
+"title": "Llamamiento de ʼElohim a Abram"
+},
+{
+"start": 307,
+"end": 318,
+"title": "Abram en Egipto"
+},
+{
+"start": 319,
+"end": 336,
+"title": "Abram y Lot"
+},
+{
+"start": 337,
+"end": 352,
+"title": "Rescate de Lot"
+},
+{
+"start": 353,
+"end": 360,
+"title": "Melquisedec"
+},
+{
+"start": 361,
+"end": 381,
+"title": "La promesa"
+},
+{
+"start": 382,
+"end": 397,
+"title": "Agar e Ismael"
+},
+{
+"start": 398,
+"end": 411,
+"title": "La señal del Pacto"
+},
+{
+"start": 412,
+"end": 424,
+"title": "Promesa con respecto a Isaac"
+},
+{
+"start": 425,
+"end": 457,
+"title": "La Teofanía"
+},
+{
+"start": 458,
+"end": 486,
+"title": "Destrucción de Sodoma y Gomorra"
+},
+{
+"start": 487,
+"end": 495,
+"title": "Descendencia de Lot"
+},
+{
+"start": 496,
+"end": 513,
+"title": "Abraham y Sara en Gerar"
+},
+{
+"start": 514,
+"end": 521,
+"title": "Nacimiento de Isaac"
+},
+{
+"start": 522,
+"end": 534,
+"title": "Expulsión de Agar"
+},
+{
+"start": 535,
+"end": 547,
+"title": "Pacto de Abraham con Abimelec"
+},
+{
+"start": 548,
+"end": 566,
+"title": "El sacrificio"
+},
+{
+"start": 567,
+"end": 571,
+"title": "Familia de Nacor"
+},
+{
+"start": 572,
+"end": 580,
+"title": "Muerte de Sara"
+},
+{
+"start": 581,
+"end": 591,
+"title": "La cueva de la Macpela"
+},
+{
+"start": 592,
+"end": 658,
+"title": "El esclavo y Rebeca"
+},
+{
+"start": 659,
+"end": 664,
+"title": "Hijos de Abraham y Cetura"
+},
+{
+"start": 665,
+"end": 669,
+"title": "Muerte de Abraham"
+},
+{
+"start": 670,
+"end": 676,
+"title": "Descendencia de Ismael"
+},
+{
+"start": 677,
+"end": 686,
+"title": "Jacob y Esaú"
+},
+{
+"start": 687,
+"end": 692,
+"title": "La primogenitura"
+},
+{
+"start": 693,
+"end": 703,
+"title": "Isaac en Gerar"
+},
+{
+"start": 704,
+"end": 727,
+"title": "Los pozos de Isaac"
+},
+{
+"start": 728,
+"end": 767,
+"title": "La bendición de Isaac"
+},
+{
+"start": 768,
+"end": 773,
+"title": "Huida de Jacob"
+},
+{
+"start": 774,
+"end": 795,
+"title": "Bet-ʼEl"
+},
+{
+"start": 796,
+"end": 807,
+"title": "Mesopotamia"
+},
+{
+"start": 808,
+"end": 809,
+"title": "Jacob en casa de Labán"
+},
+{
+"start": 810,
+"end": 830,
+"title": "Lea y Raquel"
+},
+{
+"start": 831,
+"end": 873,
+"title": "Prosperidad de Jacob"
+},
+{
+"start": 874,
+"end": 928,
+"title": "El regreso a Canaán"
+},
+{
+"start": 929,
+"end": 951,
+"title": "Los dos campamentos"
+},
+{
+"start": 952,
+"end": 960,
+"title": "La lucha con el Ángel"
+},
+{
+"start": 961,
+"end": 980,
+"title": "Encuentro de Jacob y Esaú"
+},
+{
+"start": 981,
+"end": 992,
+"title": "Rapto de Dina"
+},
+{
+"start": 993,
+"end": 1011,
+"title": "La venganza"
+},
+{
+"start": 1012,
+"end": 1028,
+"title": "Jacob en Bet-ʼEl"
+},
+{
+"start": 1029,
+"end": 1040,
+"title": "Muerte de Raquel e Isaac"
+},
+{
+"start": 1041,
+"end": 1083,
+"title": "Descendencia de Esaú"
+},
+{
+"start": 1084,
+"end": 1094,
+"title": "José y sus hermanos"
+},
+{
+"start": 1095,
+"end": 1119,
+"title": "José vendido por sus hermanos"
+},
+{
+"start": 1120,
+"end": 1149,
+"title": "Judá y Tamar"
+},
+{
+"start": 1150,
+"end": 1172,
+"title": "José en Egipto"
+},
+{
+"start": 1173,
+"end": 1176,
+"title": "En la cárcel"
+},
+{
+"start": 1177,
+"end": 1195,
+"title": "Sueños del copero y del panadero de Faraón"
+},
+{
+"start": 1196,
+"end": 1208,
+"title": "Los sueños de Faraón"
+},
+{
+"start": 1209,
+"end": 1252,
+"title": "José ante Faraón"
+},
+{
+"start": 1253,
+"end": 1290,
+"title": "El primer viaje de los hijos de Israel a Egipto"
+},
+{
+"start": 1291,
+"end": 1324,
+"title": "El segundo viaje de los hijos de Israel a Egipto"
+},
+{
+"start": 1325,
+"end": 1358,
+"title": "La copa de José"
+},
+{
+"start": 1359,
+"end": 1386,
+"title": "José se da a conocer a sus hermanos"
+},
+{
+"start": 1387,
+"end": 1420,
+"title": "Israel en Egipto"
+},
+{
+"start": 1421,
+"end": 1433,
+"title": "Los israelitas en Gosén"
+},
+{
+"start": 1434,
+"end": 1451,
+"title": "Últimos años de la hambruna"
+},
+{
+"start": 1452,
+"end": 1473,
+"title": "Bendición para Efraín y Manasés"
+},
+{
+"start": 1474,
+"end": 1501,
+"title": "Profecía de Jacob para sus hijos"
+},
+{
+"start": 1502,
+"end": 1506,
+"title": "Muerte de Jacob"
+},
+{
+"start": 1507,
+"end": 1519,
+"title": "Exequias de Jacob"
+},
+{
+"start": 1520,
+"end": 1529,
+"title": "Últimos días de José"
+},
+{
+"start": 1530,
+"end": 1532,
+"title": "Última voluntad de José"
+},
+{
+"start": 1533,
+"end": 1554,
+"title": "Esclavitud y genocidio"
+},
+{
+"start": 1555,
+"end": 1564,
+"title": "Moisés"
+},
+{
+"start": 1565,
+"end": 1579,
+"title": "Huida a Madián"
+},
+{
+"start": 1580,
+"end": 1601,
+"title": "Llamamiento y comisión a Moisés"
+},
+{
+"start": 1602,
+"end": 1618,
+"title": "Misión de Moisés"
+},
+{
+"start": 1619,
+"end": 1632,
+"title": "El regreso a Egipto"
+},
+{
+"start": 1633,
+"end": 1655,
+"title": "La primera solicitud"
+},
+{
+"start": 1656,
+"end": 1668,
+"title": "La respuesta divina"
+},
+{
+"start": 1669,
+"end": 1685,
+"title": "Las familias de Rubén, Simeón y Leví"
+},
+{
+"start": 1686,
+"end": 1698,
+"title": "Confirmación del llamamiento"
+},
+{
+"start": 1699,
+"end": 1710,
+"title": "Comienzo de plagas"
+},
+{
+"start": 1711,
+"end": 1742,
+"title": "Segunda, tercera y cuarta plagas"
+},
+{
+"start": 1743,
+"end": 1777,
+"title": "Quinta, sexta y séptima plagas"
+},
+{
+"start": 1778,
+"end": 1806,
+"title": "Octava y novena plagas"
+},
+{
+"start": 1807,
+"end": 1816,
+"title": "Anuncio de la última plaga"
+},
+{
+"start": 1817,
+"end": 1844,
+"title": "La Pascua"
+},
+{
+"start": 1845,
+"end": 1852,
+"title": "Muerte de los primogénitos"
+},
+{
+"start": 1853,
+"end": 1867,
+"title": "El Éxodo"
+},
+{
+"start": 1868,
+"end": 1883,
+"title": "Los primogénitos"
+},
+{
+"start": 1884,
+"end": 1889,
+"title": "El Éxodo"
+},
+{
+"start": 1890,
+"end": 1920,
+"title": "El mar Rojo"
+},
+{
+"start": 1921,
+"end": 1941,
+"title": "Cántico de Moisés"
+},
+{
+"start": 1942,
+"end": 1947,
+"title": "Rumbo a Mara"
+},
+{
+"start": 1948,
+"end": 1969,
+"title": "Maná y codornices"
+},
+{
+"start": 1970,
+"end": 1983,
+"title": "El sábado"
+},
+{
+"start": 1984,
+"end": 1999,
+"title": "La Peña de Horeb"
+},
+{
+"start": 2000,
+"end": 2006,
+"title": "Visita de Jetro"
+},
+{
+"start": 2007,
+"end": 2026,
+"title": "Victoria sobre Amalec"
+},
+{
+"start": 2027,
+"end": 2051,
+"title": "Israel en Sinaí"
+},
+{
+"start": 2052,
+"end": 2068,
+"title": "El Decálogo"
+},
+{
+"start": 2069,
+"end": 2072,
+"title": "Reacción del pueblo"
+},
+{
+"start": 2073,
+"end": 2077,
+"title": "Leyes con respecto al altar"
+},
+{
+"start": 2078,
+"end": 2113,
+"title": "Código del Pacto"
+},
+{
+"start": 2114,
+"end": 2144,
+"title": "Sobre el robo y otros delitos"
+},
+{
+"start": 2145,
+"end": 2157,
+"title": "Otras Leyes"
+},
+{
+"start": 2158,
+"end": 2177,
+"title": "Fiestas solemnes"
+},
+{
+"start": 2178,
+"end": 2195,
+"title": "La sangre del Pacto"
+},
+{
+"start": 2196,
+"end": 2204,
+"title": "El Arca, la mesa de los panes, el candelabro"
+},
+{
+"start": 2205,
+"end": 2235,
+"title": "Mobiliario del Tabernáculo"
+},
+{
+"start": 2236,
+"end": 2272,
+"title": "El Tabernáculo"
+},
+{
+"start": 2273,
+"end": 2293,
+"title": "El altar y el patio"
+},
+{
+"start": 2294,
+"end": 2336,
+"title": "Las ropas sacerdotales"
+},
+{
+"start": 2337,
+"end": 2382,
+"title": "Consagración de Aarón y sus hijos"
+},
+{
+"start": 2383,
+"end": 2403,
+"title": "Prescripciones para el servicio"
+},
+{
+"start": 2404,
+"end": 2420,
+"title": "El aceite de la unción y el incienso"
+},
+{
+"start": 2421,
+"end": 2438,
+"title": "Los artífices del Santuario"
+},
+{
+"start": 2439,
+"end": 2473,
+"title": "El becerro de oro"
+},
+{
+"start": 2474,
+"end": 2496,
+"title": "Yavé ʼElohim promete su presencia"
+},
+{
+"start": 2497,
+"end": 2531,
+"title": "El Decálogo ritual"
+},
+{
+"start": 2532,
+"end": 2566,
+"title": "Ofrenda para el Tabernáculo"
+},
+{
+"start": 2567,
+"end": 2604,
+"title": "Construcción del Tabernáculo"
+},
+{
+"start": 2605,
+"end": 2633,
+"title": "Mobiliario del Tabernáculo"
+},
+{
+"start": 2634,
+"end": 2664,
+"title": "El altar del holocausto"
+},
+{
+"start": 2665,
+"end": 2707,
+"title": "Las ropas sacerdotales"
+},
+{
+"start": 2708,
+"end": 2745,
+"title": "Establecimiento del Tabernáculo"
+},
+{
+"start": 2746,
+"end": 2762,
+"title": "Los holocaustos"
+},
+{
+"start": 2763,
+"end": 2778,
+"title": "La ofrenda vegetal"
+},
+{
+"start": 2779,
+"end": 2795,
+"title": "Ofrendas de paz"
+},
+{
+"start": 2796,
+"end": 2830,
+"title": "Sacrificios por el pecado de ignorancia"
+},
+{
+"start": 2831,
+"end": 2849,
+"title": "Sacrificios por diversos pecados"
+},
+{
+"start": 2850,
+"end": 2879,
+"title": "El holocausto diario"
+},
+{
+"start": 2880,
+"end": 2917,
+"title": "Otras instrucciones sobre los sacrificios"
+},
+{
+"start": 2918,
+"end": 2953,
+"title": "Consagración sacerdotal"
+},
+{
+"start": 2954,
+"end": 2977,
+"title": "Inauguración del ministerio sacerdotal"
+},
+{
+"start": 2978,
+"end": 2997,
+"title": "Pecado de Nadab y Abiú y su respectivo castigo"
+},
+{
+"start": 2998,
+"end": 3044,
+"title": "Animales impuros y animales puros"
+},
+{
+"start": 3045,
+"end": 3052,
+"title": "La purificación después del parto"
+},
+{
+"start": 3053,
+"end": 3111,
+"title": "Ley sobre la lepra"
+},
+{
+"start": 3112,
+"end": 3168,
+"title": "Purificación del leproso"
+},
+{
+"start": 3169,
+"end": 3201,
+"title": "Impurezas sexuales"
+},
+{
+"start": 3202,
+"end": 3235,
+"title": "El día del sacrificio que apacigua"
+},
+{
+"start": 3236,
+"end": 3251,
+"title": "Ordenanzas con respecto a la sangre"
+},
+{
+"start": 3252,
+"end": 3281,
+"title": "Relaciones sexuales prohibidas"
+},
+{
+"start": 3282,
+"end": 3318,
+"title": "Santidad en todo"
+},
+{
+"start": 3319,
+"end": 3345,
+"title": "Contra actos inmorales"
+},
+{
+"start": 3346,
+"end": 3369,
+"title": "Santidad de los sacerdotes"
+},
+{
+"start": 3370,
+"end": 3402,
+"title": "Santidad de las ofrendas"
+},
+{
+"start": 3403,
+"end": 3446,
+"title": "Las fiestas solemnes"
+},
+{
+"start": 3447,
+"end": 3469,
+"title": "El cuidado del Tabernáculo"
+},
+{
+"start": 3470,
+"end": 3524,
+"title": "El reposo de la tierra y el jubileo"
+},
+{
+"start": 3525,
+"end": 3570,
+"title": "Obediencia y desobediencia"
+},
+{
+"start": 3571,
+"end": 3604,
+"title": "Ley para el rescate"
+},
+{
+"start": 3605,
+"end": 3658,
+"title": "El primer censo"
+},
+{
+"start": 3659,
+"end": 3692,
+"title": "Disposiciones para acampar y marchar"
+},
+{
+"start": 3693,
+"end": 3743,
+"title": "Institución y funciones de los levitas"
+},
+{
+"start": 3744,
+"end": 3792,
+"title": "Asignación de tareas a los levitas"
+},
+{
+"start": 3793,
+"end": 3823,
+"title": "Con respecto a los impuros, a la restitución y a los celos"
+},
+{
+"start": 3824,
+"end": 3844,
+"title": "Los Nazareos"
+},
+{
+"start": 3845,
+"end": 3850,
+"title": "La bendición sacerdotal"
+},
+{
+"start": 3851,
+"end": 3939,
+"title": "Consagraciones, ofrendas y sacrificios"
+},
+{
+"start": 3940,
+"end": 3943,
+"title": "El candelabro"
+},
+{
+"start": 3944,
+"end": 3965,
+"title": "Consagración de los levitas"
+},
+{
+"start": 3966,
+"end": 3979,
+"title": "La Pascua"
+},
+{
+"start": 3980,
+"end": 3988,
+"title": "La columna de nube"
+},
+{
+"start": 3989,
+"end": 4024,
+"title": "Las trompetas"
+},
+{
+"start": 4025,
+"end": 4059,
+"title": "Descontento del pueblo"
+},
+{
+"start": 4060,
+"end": 4075,
+"title": "La lepra de Miriam"
+},
+{
+"start": 4076,
+"end": 4108,
+"title": "Los exploradores"
+},
+{
+"start": 4109,
+"end": 4153,
+"title": "Rebelión del pueblo"
+},
+{
+"start": 4154,
+"end": 4194,
+"title": "Diversas instrucciones"
+},
+{
+"start": 4195,
+"end": 4244,
+"title": "La rebelión de Coré"
+},
+{
+"start": 4245,
+"end": 4257,
+"title": "La vara de Aarón"
+},
+{
+"start": 4258,
+"end": 4281,
+"title": "Funciones y derechos de los levitas"
+},
+{
+"start": 4282,
+"end": 4289,
+"title": "El diezmo de los diezmos"
+},
+{
+"start": 4290,
+"end": 4311,
+"title": "La vaca bermeja y la purificación"
+},
+{
+"start": 4312,
+"end": 4333,
+"title": "La peña de Meriba"
+},
+{
+"start": 4334,
+"end": 4340,
+"title": "Muerte de Aarón"
+},
+{
+"start": 4341,
+"end": 4375,
+"title": "La Serpiente de Bronce"
+},
+{
+"start": 4376,
+"end": 4416,
+"title": "Balac y Balaam"
+},
+{
+"start": 4417,
+"end": 4446,
+"title": "Primeras profecías de Balaam"
+},
+{
+"start": 4447,
+"end": 4471,
+"title": "Profecías finales de Balaam"
+},
+{
+"start": 4472,
+"end": 4489,
+"title": "Apostasía en Sitim"
+},
+{
+"start": 4490,
+"end": 4554,
+"title": "Segundo censo"
+},
+{
+"start": 4555,
+"end": 4565,
+"title": "Herencia de las hijas"
+},
+{
+"start": 4566,
+"end": 4577,
+"title": "Josué sucede a Moisés"
+},
+{
+"start": 4578,
+"end": 4608,
+"title": "Sacrificios en las fiestas solemnes"
+},
+{
+"start": 4609,
+"end": 4619,
+"title": "Sacrificios de las fiestas solemnes del séptimo mes"
+},
+{
+"start": 4620,
+"end": 4648,
+"title": "La fiesta solemne de Las Cabañas"
+},
+{
+"start": 4649,
+"end": 4664,
+"title": "Ley sobre los votos"
+},
+{
+"start": 4665,
+"end": 4688,
+"title": "Derrota de los madianitas"
+},
+{
+"start": 4689,
+"end": 4718,
+"title": "Ley sobre el botín"
+},
+{
+"start": 4719,
+"end": 4760,
+"title": "Concesión de la Transjordania"
+},
+{
+"start": 4761,
+"end": 4816,
+"title": "Desde Egipto al Jordán"
+},
+{
+"start": 4817,
+"end": 4845,
+"title": "Fronteras de la Tierra Prometida"
+},
+{
+"start": 4846,
+"end": 4879,
+"title": "Ciudades levíticas y ciudades de refugio"
+},
+{
+"start": 4880,
+"end": 4892,
+"title": "Sobre el matrimonio de las herederas"
+},
+{
+"start": 4893,
+"end": 5004,
+"title": "Recuento histórico"
+},
+{
+"start": 5005,
+"end": 5053,
+"title": "Exhortación a la obediencia"
+},
+{
+"start": 5054,
+"end": 5086,
+"title": "La validez del Decálogo"
+},
+{
+"start": 5087,
+"end": 5111,
+"title": "El ʼElohim de Israel"
+},
+{
+"start": 5112,
+"end": 5137,
+"title": "Exterminio de los cananeos"
+},
+{
+"start": 5138,
+"end": 5157,
+"title": "Las bendiciones divinas"
+},
+{
+"start": 5158,
+"end": 5186,
+"title": "Rebeldía de Israel"
+},
+{
+"start": 5187,
+"end": 5208,
+"title": "Las segundas tablas de la Ley"
+},
+{
+"start": 5209,
+"end": 5240,
+"title": "Beneficios de amar a Yavé"
+},
+{
+"start": 5241,
+"end": 5272,
+"title": "Un solo Santuario"
+},
+{
+"start": 5273,
+"end": 5290,
+"title": "Contra la idolatría"
+},
+{
+"start": 5291,
+"end": 5319,
+"title": "Contra las prácticas paganas"
+},
+{
+"start": 5320,
+"end": 5342,
+"title": "El año de remisión"
+},
+{
+"start": 5343,
+"end": 5364,
+"title": "Principales fiestas"
+},
+{
+"start": 5365,
+"end": 5384,
+"title": "Apostasía, causas graves y deberes del rey"
+},
+{
+"start": 5385,
+"end": 5401,
+"title": "Manutención de los levitas"
+},
+{
+"start": 5402,
+"end": 5406,
+"title": "Profetas verdaderos y falsos"
+},
+{
+"start": 5407,
+"end": 5420,
+"title": "Ciudades de refugio"
+},
+{
+"start": 5421,
+"end": 5427,
+"title": "Procedimientos judiciales"
+},
+{
+"start": 5428,
+"end": 5447,
+"title": "Normas de guerra"
+},
+{
+"start": 5448,
+"end": 5566,
+"title": "Prescripciones varias"
+},
+{
+"start": 5567,
+"end": 5585,
+"title": "Primicias y diezmos"
+},
+{
+"start": 5586,
+"end": 5597,
+"title": "Ratificación del Pacto"
+},
+{
+"start": 5598,
+"end": 5611,
+"title": "Maldiciones"
+},
+{
+"start": 5612,
+"end": 5612,
+"title": "Bendiciones y maldiciones"
+},
+{
+"start": 5613,
+"end": 5624,
+"title": "Bendiciones"
+},
+{
+"start": 5625,
+"end": 5679,
+"title": "Maldiciones"
+},
+{
+"start": 5680,
+"end": 5708,
+"title": "Bondad y justicia de Yavé"
+},
+{
+"start": 5709,
+"end": 5728,
+"title": "Bendición y restauración"
+},
+{
+"start": 5729,
+"end": 5758,
+"title": "Últimas disposiciones de Moisés"
+},
+{
+"start": 5759,
+"end": 5810,
+"title": "Cántico de Moisés"
+},
+{
+"start": 5811,
+"end": 5839,
+"title": "Bendición de Moisés a los hijos de Israel"
+},
+{
+"start": 5840,
+"end": 5851,
+"title": "Muerte de Moisés"
+},
+{
+"start": 5852,
+"end": 5869,
+"title": "Promesa divina"
+},
+{
+"start": 5870,
+"end": 5893,
+"title": "Los dos espías"
+},
+{
+"start": 5894,
+"end": 5910,
+"title": "El paso del Jordán"
+},
+{
+"start": 5911,
+"end": 5934,
+"title": "12 piedras"
+},
+{
+"start": 5935,
+"end": 5949,
+"title": "La circuncisión y la Pascua"
+},
+{
+"start": 5950,
+"end": 5976,
+"title": "La conquista de Jericó"
+},
+{
+"start": 5977,
+"end": 6002,
+"title": "El pecado de Acán"
+},
+{
+"start": 6003,
+"end": 6037,
+"title": "La conquista de Hai"
+},
+{
+"start": 6038,
+"end": 6064,
+"title": "Pacto con Gabaón"
+},
+{
+"start": 6065,
+"end": 6107,
+"title": "Victorias sobre los cananeos"
+},
+{
+"start": 6108,
+"end": 6130,
+"title": "La conquista del norte"
+},
+{
+"start": 6131,
+"end": 6154,
+"title": "Los reyes derrotados"
+},
+{
+"start": 6155,
+"end": 6187,
+"title": "La tierra por conquistar"
+},
+{
+"start": 6188,
+"end": 6202,
+"title": "Repartición de la tierra"
+},
+{
+"start": 6203,
+"end": 6265,
+"title": "Territorio de Judá"
+},
+{
+"start": 6266,
+"end": 6275,
+"title": "Territorio de los hijos de José"
+},
+{
+"start": 6276,
+"end": 6293,
+"title": "Territorio de Manasés"
+},
+{
+"start": 6294,
+"end": 6321,
+"title": "La herencia de Benjamín"
+},
+{
+"start": 6322,
+"end": 6372,
+"title": "Sorteo de los territorios restantes"
+},
+{
+"start": 6373,
+"end": 6381,
+"title": "Ciudades de refugio"
+},
+{
+"start": 6382,
+"end": 6426,
+"title": "Ciudades para los levitas"
+},
+{
+"start": 6427,
+"end": 6460,
+"title": "El altar junto al Jordán"
+},
+{
+"start": 6461,
+"end": 6476,
+"title": "Exhortación de Josué"
+},
+{
+"start": 6477,
+"end": 6509,
+"title": "Renovación del Pacto"
+},
+{
+"start": 6510,
+"end": 6545,
+"title": ""
+},
+{
+"start": 6546,
+"end": 6554,
+"title": "Muerte de Josué"
+},
+{
+"start": 6555,
+"end": 6576,
+"title": "Quebrantamiento del Pacto"
+},
+{
+"start": 6577,
+"end": 6579,
+"title": "Otoniel, el primer juez"
+},
+{
+"start": 6580,
+"end": 6599,
+"title": "Los jueces Ehud y Samgar"
+},
+{
+"start": 6600,
+"end": 6623,
+"title": "Los jueces Débora y Barac"
+},
+{
+"start": 6624,
+"end": 6654,
+"title": "Canto de Débora y Barac"
+},
+{
+"start": 6655,
+"end": 6694,
+"title": "El juez Gedeón"
+},
+{
+"start": 6695,
+"end": 6719,
+"title": "Derrota de los madianitas"
+},
+{
+"start": 6720,
+"end": 6754,
+"title": "Gobierno y muerte de Gedeón"
+},
+{
+"start": 6755,
+"end": 6811,
+"title": "El juez Abimelec"
+},
+{
+"start": 6812,
+"end": 6829,
+"title": "Los jueces Tola y Jaír"
+},
+{
+"start": 6830,
+"end": 6869,
+"title": "El juez Jefté"
+},
+{
+"start": 6870,
+"end": 6884,
+"title": "Los jueces Ibzán, Elón y Abdón"
+},
+{
+"start": 6885,
+"end": 6909,
+"title": "El juez Sansón"
+},
+{
+"start": 6910,
+"end": 6929,
+"title": "El juez Sansón y una mujer filistea"
+},
+{
+"start": 6930,
+"end": 6949,
+"title": "Victorias del juez Sansón"
+},
+{
+"start": 6950,
+"end": 6952,
+"title": "Sansón en Gaza"
+},
+{
+"start": 6953,
+"end": 6971,
+"title": "El secreto de Sansón"
+},
+{
+"start": 6972,
+"end": 6980,
+"title": "Muerte de Sansón"
+},
+{
+"start": 6981,
+"end": 6993,
+"title": "Confusión e idolatría"
+},
+{
+"start": 6994,
+"end": 7024,
+"title": "La conquista de Lais"
+},
+{
+"start": 7025,
+"end": 7054,
+"title": "El crimen de los benjamitas"
+},
+{
+"start": 7055,
+"end": 7102,
+"title": "El castigo a Benjamín"
+},
+{
+"start": 7103,
+"end": 7127,
+"title": "Restauración de la tribu de Benjamín"
+},
+{
+"start": 7128,
+"end": 7149,
+"title": "La familia de Elimelec en Moab"
+},
+{
+"start": 7150,
+"end": 7172,
+"title": "La casa del pan"
+},
+{
+"start": 7173,
+"end": 7190,
+"title": "El pariente cercano"
+},
+{
+"start": 7191,
+"end": 7212,
+"title": "Redención de Rut y Noemí"
+},
+{
+"start": 7213,
+"end": 7220,
+"title": "Elcana y su familia en el Santuario de Silo"
+},
+{
+"start": 7221,
+"end": 7230,
+"title": "Petición y voto de Ana"
+},
+{
+"start": 7231,
+"end": 7240,
+"title": "Nacimiento de Samuel"
+},
+{
+"start": 7241,
+"end": 7250,
+"title": "Cántico de Ana"
+},
+{
+"start": 7251,
+"end": 7276,
+"title": "Conducta perversa de los hijos de Elí"
+},
+{
+"start": 7277,
+"end": 7297,
+"title": "Llamamiento a Samuel"
+},
+{
+"start": 7298,
+"end": 7319,
+"title": "Victoria filistea"
+},
+{
+"start": 7320,
+"end": 7331,
+"title": "El Arca entre los filisteos"
+},
+{
+"start": 7332,
+"end": 7352,
+"title": "Devolución del Arca"
+},
+{
+"start": 7353,
+"end": 7369,
+"title": "Samuel, juez de Israel"
+},
+{
+"start": 7370,
+"end": 7372,
+"title": "Los hijos de Samuel como jueces"
+},
+{
+"start": 7373,
+"end": 7391,
+"title": "Clamor de Israel por un rey"
+},
+{
+"start": 7392,
+"end": 7418,
+"title": "Saúl"
+},
+{
+"start": 7419,
+"end": 7445,
+"title": "Saúl ungido rey"
+},
+{
+"start": 7446,
+"end": 7460,
+"title": "Derrota de los amonitas"
+},
+{
+"start": 7461,
+"end": 7485,
+"title": "Exhortación de Samuel"
+},
+{
+"start": 7486,
+"end": 7508,
+"title": "Guerra contra los filisteos"
+},
+{
+"start": 7509,
+"end": 7531,
+"title": "Valentía de Jonatán"
+},
+{
+"start": 7532,
+"end": 7560,
+"title": "Temeridad de Saúl"
+},
+{
+"start": 7561,
+"end": 7595,
+"title": "Desobediencia de Saúl"
+},
+{
+"start": 7596,
+"end": 7608,
+"title": "Unción de David como rey"
+},
+{
+"start": 7609,
+"end": 7615,
+"title": "Saúl atormentado por un espíritu malo"
+},
+{
+"start": 7616,
+"end": 7618,
+"title": "David en casa de Saúl"
+},
+{
+"start": 7619,
+"end": 7629,
+"title": "David y el gigante Goliat"
+},
+{
+"start": 7630,
+"end": 7676,
+"title": "La nueva condición de David"
+},
+{
+"start": 7677,
+"end": 7706,
+"title": "Jonatán, David y Saúl"
+},
+{
+"start": 7707,
+"end": 7730,
+"title": "Atentado de Saúl contra David"
+},
+{
+"start": 7731,
+"end": 7772,
+"title": "Pacto de David y Jonatán"
+},
+{
+"start": 7773,
+"end": 7787,
+"title": "David en Nob y en Gat"
+},
+{
+"start": 7788,
+"end": 7810,
+"title": "Asesinato de los sacerdotes"
+},
+{
+"start": 7811,
+"end": 7839,
+"title": "Victoria en Queila"
+},
+{
+"start": 7840,
+"end": 7861,
+"title": "En la cueva de Engadí"
+},
+{
+"start": 7862,
+"end": 7862,
+"title": "Muerte de Samuel"
+},
+{
+"start": 7863,
+"end": 7905,
+"title": "Nabal y Abigail"
+},
+{
+"start": 7906,
+"end": 7930,
+"title": "En el campamento de Zif"
+},
+{
+"start": 7931,
+"end": 7942,
+"title": "David entre los filisteos"
+},
+{
+"start": 7943,
+"end": 7967,
+"title": "La bruja de Endor"
+},
+{
+"start": 7968,
+"end": 7978,
+"title": "Desconfianza de los filisteos"
+},
+{
+"start": 7979,
+"end": 8009,
+"title": "Contra los amalecitas"
+},
+{
+"start": 8010,
+"end": 8022,
+"title": "Muerte de Saúl"
+},
+{
+"start": 8023,
+"end": 8040,
+"title": "El informe para David"
+},
+{
+"start": 8041,
+"end": 8049,
+"title": "Endecha El Arco"
+},
+{
+"start": 8050,
+"end": 8081,
+"title": "David en Hebrón"
+},
+{
+"start": 8082,
+"end": 8086,
+"title": "Hijos de David nacidos en Hebrón"
+},
+{
+"start": 8087,
+"end": 8113,
+"title": "Asesinado Abner por parte del vengador de la sangre"
+},
+{
+"start": 8114,
+"end": 8120,
+"title": "Endecha de David por Abner"
+},
+{
+"start": 8121,
+"end": 8132,
+"title": "Asesinado Is-boset"
+},
+{
+"start": 8133,
+"end": 8157,
+"title": "David, rey de Israel"
+},
+{
+"start": 8158,
+"end": 8180,
+"title": "El traslado del Arca"
+},
+{
+"start": 8181,
+"end": 8209,
+"title": "El Pacto de Yavé con David"
+},
+{
+"start": 8210,
+"end": 8227,
+"title": "Victorias de David"
+},
+{
+"start": 8228,
+"end": 8240,
+"title": "El trato a Mefi-boset, hijo de Jonatán"
+},
+{
+"start": 8241,
+"end": 8259,
+"title": "Guerra contra los amonitas"
+},
+{
+"start": 8260,
+"end": 8286,
+"title": "El horrible crimen de David contra Urías"
+},
+{
+"start": 8287,
+"end": 8317,
+"title": "Profecía contra David"
+},
+{
+"start": 8318,
+"end": 8339,
+"title": "La violación de Tamar por Amnón"
+},
+{
+"start": 8340,
+"end": 8356,
+"title": "Muerte de Amnón"
+},
+{
+"start": 8357,
+"end": 8389,
+"title": "El regreso de Absalón"
+},
+{
+"start": 8390,
+"end": 8426,
+"title": "La conspiración de Absalón"
+},
+{
+"start": 8427,
+"end": 8449,
+"title": "La fidelidad de Siba y la perversidad de Simei"
+},
+{
+"start": 8450,
+"end": 8478,
+"title": "Los consejos de Ahitofel y de Husai"
+},
+{
+"start": 8479,
+"end": 8511,
+"title": "Derrota y muerte de Absalón"
+},
+{
+"start": 8512,
+"end": 8554,
+"title": "El regreso a Jerusalén"
+},
+{
+"start": 8555,
+"end": 8580,
+"title": "Rebelión de Seba"
+},
+{
+"start": 8581,
+"end": 8602,
+"title": "Situación de los gabaonitas"
+},
+{
+"start": 8603,
+"end": 8653,
+"title": "Cántico de David"
+},
+{
+"start": 8654,
+"end": 8660,
+"title": "Últimas palabras de David"
+},
+{
+"start": 8661,
+"end": 8692,
+"title": "Los valientes de David"
+},
+{
+"start": 8693,
+"end": 8717,
+"title": "Censo ordenado como castigo por Yavé"
+},
+{
+"start": 8718,
+"end": 8721,
+"title": "La llegada de Abisag sunamita al palacio real"
+},
+{
+"start": 8722,
+"end": 8748,
+"title": "La rebelión de Adonías"
+},
+{
+"start": 8749,
+"end": 8762,
+"title": "Unción de Salomón como rey"
+},
+{
+"start": 8763,
+"end": 8770,
+"title": "Salomón, rey de Israel"
+},
+{
+"start": 8771,
+"end": 8779,
+"title": "Consejos finales de David a Salomón"
+},
+{
+"start": 8780,
+"end": 8816,
+"title": "Muerte de David"
+},
+{
+"start": 8817,
+"end": 8844,
+"title": "Sabiduría de Salomón"
+},
+{
+"start": 8845,
+"end": 8878,
+"title": "Administración del reino"
+},
+{
+"start": 8879,
+"end": 8896,
+"title": "Preparativos para construir la Casa"
+},
+{
+"start": 8897,
+"end": 8934,
+"title": "Construcción de la Casa"
+},
+{
+"start": 8935,
+"end": 8946,
+"title": "Otras obras de Salomón"
+},
+{
+"start": 8947,
+"end": 8956,
+"title": "Los muebles del Templo"
+},
+{
+"start": 8957,
+"end": 8973,
+"title": "El mar de fundición"
+},
+{
+"start": 8974,
+"end": 8985,
+"title": "Otros utensilios"
+},
+{
+"start": 8986,
+"end": 9051,
+"title": "Consagración de la Casa"
+},
+{
+"start": 9052,
+"end": 9060,
+"title": "Condiciones del Pacto"
+},
+{
+"start": 9061,
+"end": 9065,
+"title": "Remuneración de Salomón a Hiram"
+},
+{
+"start": 9066,
+"end": 9070,
+"title": "Otras construcciones y reconstrucciones"
+},
+{
+"start": 9071,
+"end": 9075,
+"title": "Destino de los cananeos que quedaban"
+},
+{
+"start": 9076,
+"end": 9076,
+"title": "Religiosidad de Salomón"
+},
+{
+"start": 9077,
+"end": 9079,
+"title": "La flota mercante de Salomón"
+},
+{
+"start": 9080,
+"end": 9092,
+"title": "Visita de la reina de Sabá a Salomón"
+},
+{
+"start": 9093,
+"end": 9096,
+"title": "Aumento de la riqueza de Salomón"
+},
+{
+"start": 9097,
+"end": 9108,
+"title": "El trono de marfil"
+},
+{
+"start": 9109,
+"end": 9151,
+"title": "Apostasía de Salomón"
+},
+{
+"start": 9152,
+"end": 9184,
+"title": "Rebelión de Israel"
+},
+{
+"start": 9185,
+"end": 9194,
+"title": "Profecía sobre Josías"
+},
+{
+"start": 9195,
+"end": 9218,
+"title": "Los dos profetas"
+},
+{
+"start": 9219,
+"end": 9238,
+"title": "Profecía contra Jeroboam"
+},
+{
+"start": 9239,
+"end": 9242,
+"title": "Reinado de Roboam"
+},
+{
+"start": 9243,
+"end": 9249,
+"title": "Invasión de Sisac, rey egipcio, a Jerusalén"
+},
+{
+"start": 9250,
+"end": 9257,
+"title": "Reinado de Abiam en Judá"
+},
+{
+"start": 9258,
+"end": 9273,
+"title": "Reinado de Asa en Judá"
+},
+{
+"start": 9274,
+"end": 9276,
+"title": "Reinado de Nadab en Israel"
+},
+{
+"start": 9277,
+"end": 9290,
+"title": "Reinado de Baasa en Israel"
+},
+{
+"start": 9291,
+"end": 9292,
+"title": "Reinado de Ela en Israel"
+},
+{
+"start": 9293,
+"end": 9305,
+"title": "Reinado de Zimri en Israel"
+},
+{
+"start": 9306,
+"end": 9311,
+"title": "Reinado de Omri en Israel"
+},
+{
+"start": 9312,
+"end": 9317,
+"title": "Reinado de Acab en Israel"
+},
+{
+"start": 9318,
+"end": 9341,
+"title": "El profeta Elías"
+},
+{
+"start": 9342,
+"end": 9387,
+"title": "Los profetas de baal"
+},
+{
+"start": 9388,
+"end": 9405,
+"title": "La huida de Elías a Horeb"
+},
+{
+"start": 9406,
+"end": 9408,
+"title": "Llamamiento al profeta Eliseo"
+},
+{
+"start": 9409,
+"end": 9451,
+"title": "El rey Acab y la invasión de los sirios"
+},
+{
+"start": 9452,
+"end": 9480,
+"title": "El crimen de Jezabel por el viñedo de Nabot"
+},
+{
+"start": 9481,
+"end": 9520,
+"title": "Josafat y Acab contra los invasores sirios"
+},
+{
+"start": 9521,
+"end": 9530,
+"title": "Reinado de Josafat en Judá"
+},
+{
+"start": 9531,
+"end": 9533,
+"title": "Reinado de Ocozías en Israel"
+},
+{
+"start": 9534,
+"end": 9551,
+"title": "Ministerio de Elías para el rey Ocozías"
+},
+{
+"start": 9552,
+"end": 9576,
+"title": "Arrebatamiento de Elías al cielo en presencia de Eliseo"
+},
+{
+"start": 9577,
+"end": 9579,
+"title": "Joram, rey de Israel"
+},
+{
+"start": 9580,
+"end": 9603,
+"title": "Guerra contra Moab"
+},
+{
+"start": 9604,
+"end": 9610,
+"title": "Provisión de aceite para una viuda"
+},
+{
+"start": 9611,
+"end": 9617,
+"title": "Cuidados de una sunamita para Eliseo"
+},
+{
+"start": 9618,
+"end": 9620,
+"title": "Profecía con respecto a un hijo para la sunamita"
+},
+{
+"start": 9621,
+"end": 9640,
+"title": "Muerte del hijo de la sunamita"
+},
+{
+"start": 9641,
+"end": 9644,
+"title": "La muerte en la olla"
+},
+{
+"start": 9645,
+"end": 9647,
+"title": "Multiplicación de panes"
+},
+{
+"start": 9648,
+"end": 9674,
+"title": "Aventuras del general Naamán"
+},
+{
+"start": 9675,
+"end": 9681,
+"title": "La flotación de un hacha"
+},
+{
+"start": 9682,
+"end": 9697,
+"title": "Persecución de un gran ejército de Siria contra Eliseo"
+},
+{
+"start": 9698,
+"end": 9707,
+"title": "Inicio del sitio a Samaria por parte del rey de Siria"
+},
+{
+"start": 9708,
+"end": 9709,
+"title": "Fin del sitio de Samaria"
+},
+{
+"start": 9710,
+"end": 9712,
+"title": "Cuatro leprosos en la entrada a Samaria sitiada"
+},
+{
+"start": 9713,
+"end": 9727,
+"title": "El triunfo de ʼAdonay sobre los sirios"
+},
+{
+"start": 9728,
+"end": 9742,
+"title": "Eliseo en Damasco"
+},
+{
+"start": 9743,
+"end": 9751,
+"title": "Reinado de Joram, hijo de Josafat, en Judá"
+},
+{
+"start": 9752,
+"end": 9756,
+"title": "Reinado de Ocozías en Judá"
+},
+{
+"start": 9757,
+"end": 9793,
+"title": "Jehú, mano vengadora de Yavé"
+},
+{
+"start": 9794,
+"end": 9829,
+"title": "Reinado de Jehú en Israel"
+},
+{
+"start": 9830,
+"end": 9849,
+"title": "Usurpasión del trono de Judá por Atalía"
+},
+{
+"start": 9850,
+"end": 9871,
+"title": "Reinado de Joás, rey de Judá"
+},
+{
+"start": 9872,
+"end": 9880,
+"title": "Reinado de Joacaz en Israel"
+},
+{
+"start": 9881,
+"end": 9884,
+"title": "Reinado de Jeoás en Israel"
+},
+{
+"start": 9885,
+"end": 9896,
+"title": "Fallecimiento del profeta Eliseo"
+},
+{
+"start": 9897,
+"end": 9916,
+"title": "Reinado de Amasías en Judá"
+},
+{
+"start": 9917,
+"end": 9918,
+"title": "Reinado de Azarías en Judá"
+},
+{
+"start": 9919,
+"end": 9925,
+"title": "Reinado de Jeroboam II en Israel"
+},
+{
+"start": 9926,
+"end": 9932,
+"title": "Reinado de Azarías en Judá"
+},
+{
+"start": 9933,
+"end": 9937,
+"title": "Reinado de Zacarías en Israel"
+},
+{
+"start": 9938,
+"end": 9941,
+"title": "Reinado de Salum en Israel"
+},
+{
+"start": 9942,
+"end": 9947,
+"title": "Reinado de Manahem en Israel"
+},
+{
+"start": 9948,
+"end": 9951,
+"title": "Reinado de Pecaía en Israel"
+},
+{
+"start": 9952,
+"end": 9953,
+"title": "Reinado de Peca en Israel"
+},
+{
+"start": 9954,
+"end": 9956,
+"title": "Deportación de gran parte de Israel a Asiria"
+},
+{
+"start": 9957,
+"end": 9963,
+"title": "Reinado de Jotam en Judá"
+},
+{
+"start": 9964,
+"end": 9983,
+"title": "Reinado de Acaz en Judá"
+},
+{
+"start": 9984,
+"end": 9988,
+"title": "Reinado de Oseas en Israel"
+},
+{
+"start": 9989,
+"end": 10024,
+"title": "Caída de Samaria y cautiverio de Israel"
+},
+{
+"start": 10025,
+"end": 10061,
+"title": "Reinado de Ezequías en Judá"
+},
+{
+"start": 10062,
+"end": 10075,
+"title": "Oración de Ezequías"
+},
+{
+"start": 10076,
+"end": 10089,
+"title": "Oración del rey Ezequías"
+},
+{
+"start": 10090,
+"end": 10092,
+"title": "Señal para el rey Ezequías"
+},
+{
+"start": 10093,
+"end": 10095,
+"title": "Profecía de Isaías contra Senaquerib"
+},
+{
+"start": 10096,
+"end": 10098,
+"title": "Golpe de Yavé contra el rey de Asiria"
+},
+{
+"start": 10099,
+"end": 10109,
+"title": "Enfermedad de Ezequías"
+},
+{
+"start": 10110,
+"end": 10117,
+"title": "Un mal procedimiento de Ezequías"
+},
+{
+"start": 10118,
+"end": 10119,
+"title": "Muerte de Ezequías"
+},
+{
+"start": 10120,
+"end": 10137,
+"title": "Reinado de Manasés en Judá"
+},
+{
+"start": 10138,
+"end": 10145,
+"title": "Reinado de Amón en Judá"
+},
+{
+"start": 10146,
+"end": 10165,
+"title": "Reinado de Josías en Judá"
+},
+{
+"start": 10166,
+"end": 10195,
+"title": "Reformas del rey Josías"
+},
+{
+"start": 10196,
+"end": 10198,
+"title": "Reinado de Joacaz en Judá"
+},
+{
+"start": 10199,
+"end": 10202,
+"title": "Reinado de Joacim en Judá"
+},
+{
+"start": 10203,
+"end": 10209,
+"title": "Reinado de Joacim y Joaquín"
+},
+{
+"start": 10210,
+"end": 10213,
+"title": "Reinado de Joaquín en Judá"
+},
+{
+"start": 10214,
+"end": 10219,
+"title": "Primera deportación"
+},
+{
+"start": 10220,
+"end": 10222,
+"title": "Reinado de Sedequías en Judá"
+},
+{
+"start": 10223,
+"end": 10252,
+"title": "Segunda deportación"
+},
+{
+"start": 10253,
+"end": 10306,
+"title": "Genealogías importantes para Israel"
+},
+{
+"start": 10307,
+"end": 10361,
+"title": "Descendientes de Israel"
+},
+{
+"start": 10362,
+"end": 10385,
+"title": "Descendientes de David"
+},
+{
+"start": 10386,
+"end": 10408,
+"title": "Descendientes de Judá"
+},
+{
+"start": 10409,
+"end": 10428,
+"title": "Descendientes de Simeón"
+},
+{
+"start": 10429,
+"end": 10438,
+"title": "Descendientes de Rubén"
+},
+{
+"start": 10439,
+"end": 10450,
+"title": "Descendientes de Gad"
+},
+{
+"start": 10451,
+"end": 10454,
+"title": "Descendientes de la media tribu de Manasés"
+},
+{
+"start": 10455,
+"end": 10484,
+"title": "Descendientes de Leví"
+},
+{
+"start": 10485,
+"end": 10507,
+"title": "Principios para el servicio del canto"
+},
+{
+"start": 10508,
+"end": 10535,
+"title": "Lugares de residencia de los levitas"
+},
+{
+"start": 10536,
+"end": 10540,
+"title": "Descendientes de Isacar"
+},
+{
+"start": 10541,
+"end": 10547,
+"title": "Descendientes de Benjamín"
+},
+{
+"start": 10548,
+"end": 10548,
+"title": "Descendientes de Neftalí"
+},
+{
+"start": 10549,
+"end": 10554,
+"title": "Descendientes de Manasés"
+},
+{
+"start": 10555,
+"end": 10564,
+"title": "Descendientes de Efraín"
+},
+{
+"start": 10565,
+"end": 10575,
+"title": "Descendientes de Aser"
+},
+{
+"start": 10576,
+"end": 10615,
+"title": "Otros descendientes de Benjamín"
+},
+{
+"start": 10616,
+"end": 10659,
+"title": "Los que regresaron de Babilonia"
+},
+{
+"start": 10660,
+"end": 10673,
+"title": "Muerte de Saúl"
+},
+{
+"start": 10674,
+"end": 10676,
+"title": "Reinado de David en todo Israel"
+},
+{
+"start": 10677,
+"end": 10682,
+"title": "La conquista de Jerusalén"
+},
+{
+"start": 10683,
+"end": 10720,
+"title": "Los valientes guerreros de David"
+},
+{
+"start": 10721,
+"end": 10742,
+"title": "Los ejércitos de David"
+},
+{
+"start": 10743,
+"end": 10760,
+"title": "Guerreros que acudieron a la proclamación de David como rey."
+},
+{
+"start": 10761,
+"end": 10774,
+"title": "Traslado del Arca de Yavé"
+},
+{
+"start": 10775,
+"end": 10791,
+"title": "David y su familia"
+},
+{
+"start": 10792,
+"end": 10820,
+"title": "Traslado del Arca de Yavé a Jerusalén"
+},
+{
+"start": 10821,
+"end": 10863,
+"title": "Alabanza de David"
+},
+{
+"start": 10864,
+"end": 10890,
+"title": "Proyecto de la Casa"
+},
+{
+"start": 10891,
+"end": 10907,
+"title": "Victorias de David"
+},
+{
+"start": 10908,
+"end": 10912,
+"title": "Derrota de los hijos de Amón"
+},
+{
+"start": 10913,
+"end": 10926,
+"title": "Derrota de los sirios"
+},
+{
+"start": 10927,
+"end": 10929,
+"title": "Guerra contra los hijos de Amón"
+},
+{
+"start": 10930,
+"end": 10934,
+"title": "Guerras contra los filisteos"
+},
+{
+"start": 10935,
+"end": 10942,
+"title": "Un censo no ordenado por Yavé"
+},
+{
+"start": 10943,
+"end": 10948,
+"title": "El castigo de Yavé por el atrevimiento de David"
+},
+{
+"start": 10949,
+"end": 10964,
+"title": "La era de Ornán jebuseo"
+},
+{
+"start": 10965,
+"end": 10983,
+"title": "Preparativos para la Casa de Yavé"
+},
+{
+"start": 10984,
+"end": 11015,
+"title": "Asignación de ministerio a los levitas"
+},
+{
+"start": 11016,
+"end": 11046,
+"title": "Organización de los sacerdotes"
+},
+{
+"start": 11047,
+"end": 11077,
+"title": "Organización de los cantores"
+},
+{
+"start": 11078,
+"end": 11096,
+"title": "Organización de los porteros y otros funcionarios"
+},
+{
+"start": 11097,
+"end": 11109,
+"title": "Funcionarios de los levitas"
+},
+{
+"start": 11110,
+"end": 11124,
+"title": "Oficiales del ejército"
+},
+{
+"start": 11125,
+"end": 11133,
+"title": "Comandantes de las tribus de Israel"
+},
+{
+"start": 11134,
+"end": 11143,
+"title": "Otros funcionarios del rey David"
+},
+{
+"start": 11144,
+"end": 11164,
+"title": "Instrucciones de David para la Casa de Yavé"
+},
+{
+"start": 11165,
+"end": 11194,
+"title": "Ofrendas para la Casa de Yavé"
+},
+{
+"start": 11195,
+"end": 11211,
+"title": "Reinado de Salomón en Israel"
+},
+{
+"start": 11212,
+"end": 11229,
+"title": "Preparativos para la Casa de ʼElohim"
+},
+{
+"start": 11230,
+"end": 11246,
+"title": "Construcción de la Casa de Yavé"
+},
+{
+"start": 11247,
+"end": 11268,
+"title": "Mobiliario de la Casa"
+},
+{
+"start": 11269,
+"end": 11282,
+"title": "Traslado del Arca"
+},
+{
+"start": 11283,
+"end": 11324,
+"title": "Dedicación del Templo"
+},
+{
+"start": 11325,
+"end": 11332,
+"title": "Solemnidades de la dedicación del Templo"
+},
+{
+"start": 11333,
+"end": 11335,
+"title": "La asamblea solemne del octavo día"
+},
+{
+"start": 11336,
+"end": 11346,
+"title": "Respuesta de Yavé a la oración de Salomón"
+},
+{
+"start": 11347,
+"end": 11364,
+"title": "Otras obras de Salomón"
+},
+{
+"start": 11365,
+"end": 11395,
+"title": "Una visita de la reina de Sabá a Salomón"
+},
+{
+"start": 11396,
+"end": 11414,
+"title": "División del reino"
+},
+{
+"start": 11415,
+"end": 11437,
+"title": "Reinado de Roboam en Judá"
+},
+{
+"start": 11438,
+"end": 11453,
+"title": "Castigo para Roboam"
+},
+{
+"start": 11454,
+"end": 11475,
+"title": "Reinado de Abías en Judá"
+},
+{
+"start": 11476,
+"end": 11490,
+"title": "Reinado de Asa en Judá"
+},
+{
+"start": 11491,
+"end": 11509,
+"title": "Reformas del rey Asa"
+},
+{
+"start": 11510,
+"end": 11520,
+"title": "Lucha de Asa contra Israel"
+},
+{
+"start": 11521,
+"end": 11523,
+"title": "Muerte del rey Asa"
+},
+{
+"start": 11524,
+"end": 11542,
+"title": "Reinado de Josafat en Judá"
+},
+{
+"start": 11543,
+"end": 11553,
+"title": "Batalla de Acab y Josafat contra Ramot de Galaad"
+},
+{
+"start": 11554,
+"end": 11574,
+"title": "Profecía de Micaías sobre la muerte de Acab"
+},
+{
+"start": 11575,
+"end": 11576,
+"title": "Una flecha al que pueda interesar"
+},
+{
+"start": 11577,
+"end": 11587,
+"title": "Amonestación a Josafat"
+},
+{
+"start": 11588,
+"end": 11624,
+"title": "Victoria contra Moab y Amón"
+},
+{
+"start": 11625,
+"end": 11644,
+"title": "Reinado de Joram en Judá"
+},
+{
+"start": 11645,
+"end": 11653,
+"title": "Reinado de Ocozías en Judá"
+},
+{
+"start": 11654,
+"end": 11656,
+"title": "Usurpación del reino por Atalía"
+},
+{
+"start": 11657,
+"end": 11670,
+"title": "Gran obra del sumo sacerdote Joiada"
+},
+{
+"start": 11671,
+"end": 11677,
+"title": "Muerte de Atalía"
+},
+{
+"start": 11678,
+"end": 11704,
+"title": "Reinado de Joás en Judá"
+},
+{
+"start": 11705,
+"end": 11732,
+"title": "Reinado de Amasías en Judá"
+},
+{
+"start": 11733,
+"end": 11755,
+"title": "Reinado de Uzías en Judá"
+},
+{
+"start": 11756,
+"end": 11764,
+"title": "Reinado de Jotam en Judá"
+},
+{
+"start": 11765,
+"end": 11791,
+"title": "Reinado de Acaz en Judá"
+},
+{
+"start": 11792,
+"end": 11827,
+"title": "Reinado de Ezequías en Judá"
+},
+{
+"start": 11828,
+"end": 11854,
+"title": "Celebración extraordinaria de la Pascua"
+},
+{
+"start": 11855,
+"end": 11875,
+"title": "Reorganización del servicio levítico"
+},
+{
+"start": 11876,
+"end": 11908,
+"title": "Invasión de Senaquerib"
+},
+{
+"start": 11909,
+"end": 11928,
+"title": "Reinados de Manasés en Judá"
+},
+{
+"start": 11929,
+"end": 11933,
+"title": "Reinado de Amón en Judá"
+},
+{
+"start": 11934,
+"end": 11966,
+"title": "Reinado de Josías en Judá"
+},
+{
+"start": 11967,
+"end": 11993,
+"title": "Celebración extraordinaria de la Pascua"
+},
+{
+"start": 11994,
+"end": 11996,
+"title": "Reinado de Joacaz en Judá"
+},
+{
+"start": 11997,
+"end": 11997,
+"title": "Reinado de Joacim en Judá"
+},
+{
+"start": 11998,
+"end": 12001,
+"title": "Reinado de Joacim en Judá"
+},
+{
+"start": 12002,
+"end": 12003,
+"title": "Reinado de Joaquín en Judá"
+},
+{
+"start": 12004,
+"end": 12016,
+"title": "Reinado de Sedequías en Judá"
+},
+{
+"start": 12017,
+"end": 12027,
+"title": "Regreso del cautiverio"
+},
+{
+"start": 12028,
+"end": 12097,
+"title": "El regreso de los deportados"
+},
+{
+"start": 12098,
+"end": 12110,
+"title": "Construcción del altar"
+},
+{
+"start": 12111,
+"end": 12134,
+"title": "Interrupción del trabajo"
+},
+{
+"start": 12135,
+"end": 12151,
+"title": "Reanudación del trabajo"
+},
+{
+"start": 12152,
+"end": 12163,
+"title": "Edicto de Darío"
+},
+{
+"start": 12164,
+"end": 12169,
+"title": "Dedicación del Templo"
+},
+{
+"start": 12170,
+"end": 12173,
+"title": "La Pascua"
+},
+{
+"start": 12174,
+"end": 12183,
+"title": "Misión de Esdras"
+},
+{
+"start": 12184,
+"end": 12201,
+"title": "Decreto de Artajerjes"
+},
+{
+"start": 12202,
+"end": 12231,
+"title": "Compañeros de Esdras"
+},
+{
+"start": 12232,
+"end": 12237,
+"title": "El viaje"
+},
+{
+"start": 12238,
+"end": 12252,
+"title": "Contaminación sexual"
+},
+{
+"start": 12253,
+"end": 12296,
+"title": "Arrepentimiento del pueblo"
+},
+{
+"start": 12297,
+"end": 12307,
+"title": "Oración de Nehemías"
+},
+{
+"start": 12308,
+"end": 12317,
+"title": "Autorización de Artajerjes"
+},
+{
+"start": 12318,
+"end": 12327,
+"title": "Llegada a Jerusalén"
+},
+{
+"start": 12328,
+"end": 12359,
+"title": "Reconstrucción del muro"
+},
+{
+"start": 12360,
+"end": 12382,
+"title": "Oposición de los samaritanos"
+},
+{
+"start": 12383,
+"end": 12401,
+"title": "Eliminación de la usura"
+},
+{
+"start": 12402,
+"end": 12420,
+"title": "Trampas de los enemigos"
+},
+{
+"start": 12421,
+"end": 12424,
+"title": "Previsiones de seguridad"
+},
+{
+"start": 12425,
+"end": 12493,
+"title": "Censo de los repatriados"
+},
+{
+"start": 12494,
+"end": 12505,
+"title": "Lectura de la Ley"
+},
+{
+"start": 12506,
+"end": 12511,
+"title": "Fiesta de las cabañas"
+},
+{
+"start": 12512,
+"end": 12549,
+"title": "Contrición y confesión"
+},
+{
+"start": 12550,
+"end": 12588,
+"title": "Renovación del pacto"
+},
+{
+"start": 12589,
+"end": 12624,
+"title": "Habitantes de Jerusalén y de las ciudades de Judá"
+},
+{
+"start": 12625,
+"end": 12650,
+"title": "Nuevo recuento de sacerdotes y levitas"
+},
+{
+"start": 12651,
+"end": 12667,
+"title": "Dedicación del muro"
+},
+{
+"start": 12668,
+"end": 12671,
+"title": "Reorganización del servicio"
+},
+{
+"start": 12672,
+"end": 12676,
+"title": "Exclusión de extranjeros"
+},
+{
+"start": 12677,
+"end": 12702,
+"title": "Segundo viaje de Nehemías"
+},
+{
+"start": 12703,
+"end": 12711,
+"title": "Un banquete del rey Asuero"
+},
+{
+"start": 12712,
+"end": 12724,
+"title": "La reina Vasti"
+},
+{
+"start": 12725,
+"end": 12747,
+"title": "Ester elegida reina"
+},
+{
+"start": 12748,
+"end": 12762,
+"title": "El adversario de los judíos"
+},
+{
+"start": 12763,
+"end": 12776,
+"title": "Duelo de los judíos"
+},
+{
+"start": 12777,
+"end": 12779,
+"title": "Decisión de Ester"
+},
+{
+"start": 12780,
+"end": 12793,
+"title": "Primer banquete de Ester"
+},
+{
+"start": 12794,
+"end": 12807,
+"title": "Mardoqueo y Amán"
+},
+{
+"start": 12808,
+"end": 12813,
+"title": "Segundo banquete de Ester"
+},
+{
+"start": 12814,
+"end": 12817,
+"title": "Muerte de Amán"
+},
+{
+"start": 12818,
+"end": 12834,
+"title": "El edicto"
+},
+{
+"start": 12835,
+"end": 12866,
+"title": "La fiesta de Purim"
+},
+{
+"start": 12867,
+"end": 12869,
+"title": "Conclusión"
+},
+{
+"start": 12870,
+"end": 12874,
+"title": "Los hijos y las riquezas de Job"
+},
+{
+"start": 12875,
+"end": 12881,
+"title": "Una reunión de los hijos de ʼElohim"
+},
+{
+"start": 12882,
+"end": 12891,
+"title": "Una gran prueba para Job"
+},
+{
+"start": 12892,
+"end": 12901,
+"title": "Prueba para el cuerpo, el hogar y la persona de Job"
+},
+{
+"start": 12902,
+"end": 12904,
+"title": "Los amigos de Job"
+},
+{
+"start": 12905,
+"end": 12930,
+"title": "Imprecación de Job"
+},
+{
+"start": 12931,
+"end": 12978,
+"title": "Intervención de Elifaz temanita"
+},
+{
+"start": 12979,
+"end": 13008,
+"title": "Respuesta de Job a Elifaz temanita"
+},
+{
+"start": 13009,
+"end": 13029,
+"title": "Queja de Job ante ʼElohim"
+},
+{
+"start": 13030,
+"end": 13051,
+"title": "Intervención de Bildad suhita"
+},
+{
+"start": 13052,
+"end": 13086,
+"title": "La aflicción inexplicable de Job"
+},
+{
+"start": 13087,
+"end": 13108,
+"title": "Reclamo de Job ante ʼElohim"
+},
+{
+"start": 13109,
+"end": 13128,
+"title": "Intervención de Sofar naamatita"
+},
+{
+"start": 13129,
+"end": 13153,
+"title": "Respuesta de Job a Sofar naamatita"
+},
+{
+"start": 13154,
+"end": 13181,
+"title": "Defensa de su integridad por parte de Job"
+},
+{
+"start": 13182,
+"end": 13203,
+"title": "La brevedad de la vida"
+},
+{
+"start": 13204,
+"end": 13238,
+"title": "Segunda intervención de Elifaz temanita"
+},
+{
+"start": 13239,
+"end": 13276,
+"title": "Respuesta de Job a Elifaz y sus amigos"
+},
+{
+"start": 13277,
+"end": 13297,
+"title": "Segunda intervención de Bildad suhita"
+},
+{
+"start": 13298,
+"end": 13326,
+"title": "La esperanza de Job: el Redentor que vive"
+},
+{
+"start": 13327,
+"end": 13355,
+"title": "Segunda intervención de Sofar naamatita"
+},
+{
+"start": 13356,
+"end": 13389,
+"title": "La decepción de Job ante el éxito de los perversos"
+},
+{
+"start": 13390,
+"end": 13419,
+"title": "Otra acusación odiosa de Elifaz temanita"
+},
+{
+"start": 13420,
+"end": 13436,
+"title": "Respuesta de Job a Elifaz temanita"
+},
+{
+"start": 13437,
+"end": 13461,
+"title": "Descripción horrible de la perversidad"
+},
+{
+"start": 13462,
+"end": 13467,
+"title": "Respuesta de Bildad suhita a Job"
+},
+{
+"start": 13468,
+"end": 13481,
+"title": "Proclamación de la soberanía divina"
+},
+{
+"start": 13482,
+"end": 13504,
+"title": "El castigo para los perversos"
+},
+{
+"start": 13505,
+"end": 13532,
+"title": "Elogio a la sabiduría"
+},
+{
+"start": 13533,
+"end": 13557,
+"title": "Condición anterior de Job"
+},
+{
+"start": 13558,
+"end": 13588,
+"title": "Lamento de Job por su condición"
+},
+{
+"start": 13589,
+"end": 13628,
+"title": "Reafirmación de su integridad por parte de Job"
+},
+{
+"start": 13629,
+"end": 13650,
+"title": "Intervención de Eliú buzita"
+},
+{
+"start": 13651,
+"end": 13683,
+"title": "Censura de Eliú a Job"
+},
+{
+"start": 13684,
+"end": 13720,
+"title": "Palabras de Eliú a favor de ʼElohim"
+},
+{
+"start": 13721,
+"end": 13736,
+"title": "Tercera parte de las palabras de Eliú"
+},
+{
+"start": 13737,
+"end": 13793,
+"title": "Exaltación de Eliú a la grandeza de ʼElohim"
+},
+{
+"start": 13794,
+"end": 13922,
+"title": "Intervención de Yavé"
+},
+{
+"start": 13923,
+"end": 13928,
+"title": "Arrepentimiento de Job"
+},
+{
+"start": 13929,
+"end": 13939,
+"title": "Epílogo"
+},
+{
+"start": 13940,
+"end": 13945,
+"title": "Salmo 1"
+},
+{
+"start": 13946,
+"end": 13957,
+"title": "Salmo 2"
+},
+{
+"start": 13958,
+"end": 13965,
+"title": "Salmo 3"
+},
+{
+"start": 13966,
+"end": 13973,
+"title": "Salmo 4"
+},
+{
+"start": 13974,
+"end": 13985,
+"title": "Salmo 5"
+},
+{
+"start": 13986,
+"end": 13995,
+"title": "Salmo 6"
+},
+{
+"start": 13996,
+"end": 14012,
+"title": "Salmo 7"
+},
+{
+"start": 14013,
+"end": 14021,
+"title": "Salmo 8"
+},
+{
+"start": 14022,
+"end": 14041,
+"title": "Salmo 9"
+},
+{
+"start": 14042,
+"end": 14059,
+"title": "Salmo 10"
+},
+{
+"start": 14060,
+"end": 14066,
+"title": "Salmo 11"
+},
+{
+"start": 14067,
+"end": 14074,
+"title": "Salmo 12"
+},
+{
+"start": 14075,
+"end": 14080,
+"title": "Salmo 13"
+},
+{
+"start": 14081,
+"end": 14087,
+"title": "Salmo 14"
+},
+{
+"start": 14088,
+"end": 14092,
+"title": "Salmo 15"
+},
+{
+"start": 14093,
+"end": 14103,
+"title": "Salmo 16"
+},
+{
+"start": 14104,
+"end": 14118,
+"title": "Salmo 17"
+},
+{
+"start": 14119,
+"end": 14168,
+"title": "Salmo 18"
+},
+{
+"start": 14169,
+"end": 14182,
+"title": "Salmo 19"
+},
+{
+"start": 14183,
+"end": 14191,
+"title": "Salmo 20"
+},
+{
+"start": 14192,
+"end": 14204,
+"title": "Salmo 21"
+},
+{
+"start": 14205,
+"end": 14235,
+"title": "Salmo 22"
+},
+{
+"start": 14236,
+"end": 14241,
+"title": "Salmo 23"
+},
+{
+"start": 14242,
+"end": 14251,
+"title": "Salmo 24"
+},
+{
+"start": 14252,
+"end": 14273,
+"title": "Salmo 25"
+},
+{
+"start": 14274,
+"end": 14285,
+"title": "Salmo 26"
+},
+{
+"start": 14286,
+"end": 14299,
+"title": "Salmo 27"
+},
+{
+"start": 14300,
+"end": 14308,
+"title": "Salmo 28"
+},
+{
+"start": 14309,
+"end": 14319,
+"title": "Salmo 29"
+},
+{
+"start": 14320,
+"end": 14331,
+"title": "Salmo 30"
+},
+{
+"start": 14332,
+"end": 14355,
+"title": "Salmo 31"
+},
+{
+"start": 14356,
+"end": 14366,
+"title": "Salmo 32"
+},
+{
+"start": 14367,
+"end": 14388,
+"title": "Salmo 33"
+},
+{
+"start": 14389,
+"end": 14410,
+"title": "Salmo 34"
+},
+{
+"start": 14411,
+"end": 14438,
+"title": "Salmo 35"
+},
+{
+"start": 14439,
+"end": 14450,
+"title": "Salmo 36"
+},
+{
+"start": 14451,
+"end": 14490,
+"title": "Salmo 37"
+},
+{
+"start": 14491,
+"end": 14512,
+"title": "Salmo 38"
+},
+{
+"start": 14513,
+"end": 14525,
+"title": "Salmo 39"
+},
+{
+"start": 14526,
+"end": 14542,
+"title": "Salmo 40"
+},
+{
+"start": 14543,
+"end": 14555,
+"title": "Salmo 41"
+},
+{
+"start": 14556,
+"end": 14566,
+"title": "Salmo 42"
+},
+{
+"start": 14567,
+"end": 14571,
+"title": "Salmo 43"
+},
+{
+"start": 14572,
+"end": 14597,
+"title": "Salmo 44"
+},
+{
+"start": 14598,
+"end": 14614,
+"title": "Salmo 45"
+},
+{
+"start": 14615,
+"end": 14625,
+"title": "Salmo 46"
+},
+{
+"start": 14626,
+"end": 14634,
+"title": "Salmo 47"
+},
+{
+"start": 14635,
+"end": 14648,
+"title": "Salmo 48"
+},
+{
+"start": 14649,
+"end": 14668,
+"title": "Salmo 49"
+},
+{
+"start": 14669,
+"end": 14691,
+"title": "Salmo 50"
+},
+{
+"start": 14692,
+"end": 14710,
+"title": "Salmo 51"
+},
+{
+"start": 14711,
+"end": 14719,
+"title": "Salmo 52"
+},
+{
+"start": 14720,
+"end": 14725,
+"title": "Salmo 53"
+},
+{
+"start": 14726,
+"end": 14732,
+"title": "Salmo 54"
+},
+{
+"start": 14733,
+"end": 14755,
+"title": "Salmo 55"
+},
+{
+"start": 14756,
+"end": 14768,
+"title": "Salmo 56"
+},
+{
+"start": 14769,
+"end": 14779,
+"title": "Salmo 57"
+},
+{
+"start": 14780,
+"end": 14790,
+"title": "Salmo 58"
+},
+{
+"start": 14791,
+"end": 14807,
+"title": "Salmo 59"
+},
+{
+"start": 14808,
+"end": 14819,
+"title": "Salmo 60"
+},
+{
+"start": 14820,
+"end": 14827,
+"title": "Salmo 61"
+},
+{
+"start": 14828,
+"end": 14839,
+"title": "Salmo 62"
+},
+{
+"start": 14840,
+"end": 14850,
+"title": "Salmo 63"
+},
+{
+"start": 14851,
+"end": 14860,
+"title": "Salmo 64"
+},
+{
+"start": 14861,
+"end": 14873,
+"title": "Salmo 65"
+},
+{
+"start": 14874,
+"end": 14893,
+"title": "Salmo 66"
+},
+{
+"start": 14894,
+"end": 14900,
+"title": "Salmo 67"
+},
+{
+"start": 14901,
+"end": 14935,
+"title": "Salmo 68"
+},
+{
+"start": 14936,
+"end": 14971,
+"title": "Salmo 69"
+},
+{
+"start": 14972,
+"end": 14976,
+"title": "Salmo 70"
+},
+{
+"start": 14977,
+"end": 15000,
+"title": "Salmo 71"
+},
+{
+"start": 15001,
+"end": 15020,
+"title": "Salmo 72"
+},
+{
+"start": 15021,
+"end": 15048,
+"title": "Salmo 73"
+},
+{
+"start": 15049,
+"end": 15071,
+"title": "Salmo 74"
+},
+{
+"start": 15072,
+"end": 15081,
+"title": "Salmo 75"
+},
+{
+"start": 15082,
+"end": 15093,
+"title": "Salmo 76"
+},
+{
+"start": 15094,
+"end": 15113,
+"title": "Salmo 77"
+},
+{
+"start": 15114,
+"end": 15185,
+"title": "Salmo 78"
+},
+{
+"start": 15186,
+"end": 15198,
+"title": "Salmo 79"
+},
+{
+"start": 15199,
+"end": 15217,
+"title": "Salmo 80"
+},
+{
+"start": 15218,
+"end": 15233,
+"title": "Salmo 81"
+},
+{
+"start": 15234,
+"end": 15241,
+"title": "Salmo 82"
+},
+{
+"start": 15242,
+"end": 15259,
+"title": "Salmo 83"
+},
+{
+"start": 15260,
+"end": 15271,
+"title": "Salmo 84"
+},
+{
+"start": 15272,
+"end": 15284,
+"title": "Salmo 85"
+},
+{
+"start": 15285,
+"end": 15301,
+"title": "Salmo 86"
+},
+{
+"start": 15302,
+"end": 15308,
+"title": "Salmo 87"
+},
+{
+"start": 15309,
+"end": 15326,
+"title": "Salmo 88"
+},
+{
+"start": 15327,
+"end": 15378,
+"title": "Salmo 89"
+},
+{
+"start": 15379,
+"end": 15395,
+"title": "Salmo 90"
+},
+{
+"start": 15396,
+"end": 15411,
+"title": "Salmo 91"
+},
+{
+"start": 15412,
+"end": 15426,
+"title": "Salmo 92"
+},
+{
+"start": 15427,
+"end": 15431,
+"title": "Salmo 93"
+},
+{
+"start": 15432,
+"end": 15454,
+"title": "Salmo 94"
+},
+{
+"start": 15455,
+"end": 15465,
+"title": "Salmo 95"
+},
+{
+"start": 15466,
+"end": 15478,
+"title": "Salmo 96"
+},
+{
+"start": 15479,
+"end": 15490,
+"title": "Salmo 97"
+},
+{
+"start": 15491,
+"end": 15499,
+"title": "Salmo 98"
+},
+{
+"start": 15500,
+"end": 15508,
+"title": "Salmo 99"
+},
+{
+"start": 15509,
+"end": 15513,
+"title": "Salmo 100"
+},
+{
+"start": 15514,
+"end": 15521,
+"title": "Salmo 101"
+},
+{
+"start": 15522,
+"end": 15549,
+"title": "Salmo 102"
+},
+{
+"start": 15550,
+"end": 15571,
+"title": "Salmo 103"
+},
+{
+"start": 15572,
+"end": 15606,
+"title": "Salmo 104"
+},
+{
+"start": 15607,
+"end": 15651,
+"title": "Salmo 105"
+},
+{
+"start": 15652,
+"end": 15699,
+"title": "Salmo 106"
+},
+{
+"start": 15700,
+"end": 15742,
+"title": "Salmo 107"
+},
+{
+"start": 15743,
+"end": 15755,
+"title": "Salmo 108"
+},
+{
+"start": 15756,
+"end": 15786,
+"title": "Salmo 109"
+},
+{
+"start": 15787,
+"end": 15793,
+"title": "Salmo 110"
+},
+{
+"start": 15794,
+"end": 15803,
+"title": "Salmo 111"
+},
+{
+"start": 15804,
+"end": 15813,
+"title": "Salmo 112"
+},
+{
+"start": 15814,
+"end": 15822,
+"title": "Salmo 113"
+},
+{
+"start": 15823,
+"end": 15830,
+"title": "Salmo 114"
+},
+{
+"start": 15831,
+"end": 15848,
+"title": "Salmo 115"
+},
+{
+"start": 15849,
+"end": 15867,
+"title": "Salmo 116"
+},
+{
+"start": 15868,
+"end": 15869,
+"title": "Salmo 117"
+},
+{
+"start": 15870,
+"end": 15898,
+"title": "Salmo 118"
+},
+{
+"start": 15899,
+"end": 15906,
+"title": "Salmo 119:1-8"
+},
+{
+"start": 15907,
+"end": 15914,
+"title": "Salmo 119:9-16"
+},
+{
+"start": 15915,
+"end": 15922,
+"title": "Salmo 119:17-24"
+},
+{
+"start": 15923,
+"end": 15930,
+"title": "Salmo 119:25-32"
+},
+{
+"start": 15931,
+"end": 15938,
+"title": "Salmo 119:33-40"
+},
+{
+"start": 15939,
+"end": 15946,
+"title": "Salmo 119:41-48"
+},
+{
+"start": 15947,
+"end": 15954,
+"title": "Salmo 119:49-56"
+},
+{
+"start": 15955,
+"end": 15962,
+"title": "Salmo 119:57-64"
+},
+{
+"start": 15963,
+"end": 15970,
+"title": "Salmo 119:65-72"
+},
+{
+"start": 15971,
+"end": 15978,
+"title": "Salmo 119:73-80"
+},
+{
+"start": 15979,
+"end": 15986,
+"title": "Salmo 119:81-88"
+},
+{
+"start": 15987,
+"end": 15994,
+"title": "Salmo 119:89-96"
+},
+{
+"start": 15995,
+"end": 16002,
+"title": "Salmo 119:97-104"
+},
+{
+"start": 16003,
+"end": 16010,
+"title": "Salmo 119:105-112"
+},
+{
+"start": 16011,
+"end": 16018,
+"title": "Salmo 119:113-120"
+},
+{
+"start": 16019,
+"end": 16026,
+"title": "Salmo 119:121-128"
+},
+{
+"start": 16027,
+"end": 16034,
+"title": "Salmo 119:129-136"
+},
+{
+"start": 16035,
+"end": 16042,
+"title": "Salmo 119:137-144"
+},
+{
+"start": 16043,
+"end": 16050,
+"title": "Salmo 119:145-152"
+},
+{
+"start": 16051,
+"end": 16058,
+"title": "Salmo 119:153-160"
+},
+{
+"start": 16059,
+"end": 16066,
+"title": "Salmo 119:161-168"
+},
+{
+"start": 16067,
+"end": 16074,
+"title": "Salmo 119:169-176"
+},
+{
+"start": 16075,
+"end": 16081,
+"title": "Salmo 120"
+},
+{
+"start": 16082,
+"end": 16089,
+"title": "Salmo 121"
+},
+{
+"start": 16090,
+"end": 16098,
+"title": "Salmo 122"
+},
+{
+"start": 16099,
+"end": 16102,
+"title": "Salmo 123"
+},
+{
+"start": 16103,
+"end": 16110,
+"title": "Salmo 124"
+},
+{
+"start": 16111,
+"end": 16115,
+"title": "Salmo 125"
+},
+{
+"start": 16116,
+"end": 16121,
+"title": "Salmo 126"
+},
+{
+"start": 16122,
+"end": 16126,
+"title": "Salmo 127"
+},
+{
+"start": 16127,
+"end": 16132,
+"title": "Salmo 128"
+},
+{
+"start": 16133,
+"end": 16140,
+"title": "Salmo 129"
+},
+{
+"start": 16141,
+"end": 16148,
+"title": "Salmo 130"
+},
+{
+"start": 16149,
+"end": 16151,
+"title": "Salmo 131"
+},
+{
+"start": 16152,
+"end": 16169,
+"title": "Salmo 132"
+},
+{
+"start": 16170,
+"end": 16172,
+"title": "Salmo 133"
+},
+{
+"start": 16173,
+"end": 16175,
+"title": "Salmo 134"
+},
+{
+"start": 16176,
+"end": 16196,
+"title": "Salmo 135"
+},
+{
+"start": 16197,
+"end": 16222,
+"title": "Salmo 136"
+},
+{
+"start": 16223,
+"end": 16231,
+"title": "Salmo 137"
+},
+{
+"start": 16232,
+"end": 16239,
+"title": "Salmo 138"
+},
+{
+"start": 16240,
+"end": 16263,
+"title": "Salmo 139"
+},
+{
+"start": 16264,
+"end": 16276,
+"title": "Salmo 140"
+},
+{
+"start": 16277,
+"end": 16286,
+"title": "Salmo 141"
+},
+{
+"start": 16287,
+"end": 16293,
+"title": "Salmo 142"
+},
+{
+"start": 16294,
+"end": 16305,
+"title": "Salmo 143"
+},
+{
+"start": 16306,
+"end": 16320,
+"title": "Salmo 144"
+},
+{
+"start": 16321,
+"end": 16341,
+"title": "Salmo 145"
+},
+{
+"start": 16342,
+"end": 16351,
+"title": "Salmo 146"
+},
+{
+"start": 16352,
+"end": 16371,
+"title": "Salmo 147"
+},
+{
+"start": 16372,
+"end": 16385,
+"title": "Salmo 148"
+},
+{
+"start": 16386,
+"end": 16394,
+"title": "Salmo 149"
+},
+{
+"start": 16395,
+"end": 16400,
+"title": "Salmo 150"
+},
+{
+"start": 16401,
+"end": 16407,
+"title": ""
+},
+{
+"start": 16408,
+"end": 16433,
+"title": "Clamor de la sabiduría"
+},
+{
+"start": 16434,
+"end": 16455,
+"title": "Absoluta excelencia de la sabiduría"
+},
+{
+"start": 16456,
+"end": 16490,
+"title": "Exhortación a la obediencia"
+},
+{
+"start": 16491,
+"end": 16517,
+"title": "Utilidad de la sabiduría"
+},
+{
+"start": 16518,
+"end": 16540,
+"title": "Oposición a la inmoralidad sexual"
+},
+{
+"start": 16541,
+"end": 16575,
+"title": "Oposición a ser fiador, a la pereza y al adulterio"
+},
+{
+"start": 16576,
+"end": 16602,
+"title": "Artimañas de la prostituta"
+},
+{
+"start": 16603,
+"end": 16638,
+"title": "Excelencia y eternidad de la sabiduría"
+},
+{
+"start": 16639,
+"end": 16656,
+"title": "La sabiduría y la mujer necia"
+},
+{
+"start": 16657,
+"end": 16840,
+"title": "Contrastes"
+},
+{
+"start": 16841,
+"end": 17113,
+"title": "Con respecto a la vida y a la conducta"
+},
+{
+"start": 17114,
+"end": 17196,
+"title": "Lecciones y comparaciones"
+},
+{
+"start": 17197,
+"end": 17251,
+"title": "Proverbios expresados en antítesis"
+},
+{
+"start": 17252,
+"end": 17284,
+"title": "Las palabras de Agur"
+},
+{
+"start": 17285,
+"end": 17293,
+"title": "Exhortación al rey"
+},
+{
+"start": 17294,
+"end": 17315,
+"title": "Elogio a la mujer virtuosa"
+},
+{
+"start": 17316,
+"end": 17333,
+"title": "Todo vanidad"
+},
+{
+"start": 17334,
+"end": 17359,
+"title": "Vanidad de los placeres temporales"
+},
+{
+"start": 17360,
+"end": 17381,
+"title": "Vanidad del hombre, el tiempo y la comida"
+},
+{
+"start": 17382,
+"end": 17397,
+"title": "Vanidad de las contrariedades entre humanos"
+},
+{
+"start": 17398,
+"end": 17417,
+"title": "Vanidad de la riqueza"
+},
+{
+"start": 17418,
+"end": 17429,
+"title": "Vanidad por la Incertidumbre de la vida"
+},
+{
+"start": 17430,
+"end": 17458,
+"title": "Lo mejor en esta vida de vanidad"
+},
+{
+"start": 17459,
+"end": 17475,
+"title": "La misteriosa obra de ʼElohim ante la vanidad"
+},
+{
+"start": 17476,
+"end": 17493,
+"title": "Elogio a la sabiduría"
+},
+{
+"start": 17494,
+"end": 17513,
+"title": "Ventajas del sabio sobre el necio a pesar de la vanidad"
+},
+{
+"start": 17514,
+"end": 17523,
+"title": "Ayuda para la vida diaria frente a la vanidad"
+},
+{
+"start": 17524,
+"end": 17531,
+"title": "Vanidad por la llegada de la muerte"
+},
+{
+"start": 17532,
+"end": 17537,
+"title": "Epílogo"
+},
+{
+"start": 17538,
+"end": 17538,
+"title": ""
+},
+{
+"start": 17539,
+"end": 17544,
+"title": "Ella"
+},
+{
+"start": 17545,
+"end": 17545,
+"title": "Coro"
+},
+{
+"start": 17546,
+"end": 17548,
+"title": "Él"
+},
+{
+"start": 17549,
+"end": 17551,
+"title": "Ella"
+},
+{
+"start": 17552,
+"end": 17552,
+"title": "Él"
+},
+{
+"start": 17553,
+"end": 17555,
+"title": "Ella"
+},
+{
+"start": 17556,
+"end": 17556,
+"title": "Él"
+},
+{
+"start": 17557,
+"end": 17564,
+"title": "Ella"
+},
+{
+"start": 17565,
+"end": 17569,
+"title": "Él"
+},
+{
+"start": 17570,
+"end": 17576,
+"title": "Ella"
+},
+{
+"start": 17577,
+"end": 17582,
+"title": "Coro"
+},
+{
+"start": 17583,
+"end": 17598,
+"title": "Él"
+},
+{
+"start": 17599,
+"end": 17599,
+"title": "Él"
+},
+{
+"start": 17600,
+"end": 17600,
+"title": "Ella"
+},
+{
+"start": 17601,
+"end": 17606,
+"title": "Ella"
+},
+{
+"start": 17607,
+"end": 17607,
+"title": "Coro"
+},
+{
+"start": 17608,
+"end": 17614,
+"title": "Ella"
+},
+{
+"start": 17615,
+"end": 17615,
+"title": "Coro"
+},
+{
+"start": 17616,
+"end": 17617,
+"title": "Ella"
+},
+{
+"start": 17618,
+"end": 17623,
+"title": "Él"
+},
+{
+"start": 17624,
+"end": 17624,
+"title": "Coro"
+},
+{
+"start": 17625,
+"end": 17626,
+"title": "Él"
+},
+{
+"start": 17627,
+"end": 17627,
+"title": "Coro"
+},
+{
+"start": 17628,
+"end": 17636,
+"title": "Él"
+},
+{
+"start": 17637,
+"end": 17644,
+"title": "Ella"
+},
+{
+"start": 17645,
+"end": 17645,
+"title": "Coro"
+},
+{
+"start": 17646,
+"end": 17647,
+"title": "Ella"
+},
+{
+"start": 17648,
+"end": 17649,
+"title": "Coro"
+},
+{
+"start": 17650,
+"end": 17652,
+"title": "Ella"
+},
+{
+"start": 17653,
+"end": 17653,
+"title": "Él"
+},
+{
+"start": 17654,
+"end": 17654,
+"title": "Ella"
+},
+{
+"start": 17655,
+"end": 17663,
+"title": "Visión con respecto a Judá y Jerusalén"
+},
+{
+"start": 17664,
+"end": 17674,
+"title": "Un llamado a cambiar"
+},
+{
+"start": 17675,
+"end": 17685,
+"title": "Amonestaciones y promesas"
+},
+{
+"start": 17686,
+"end": 17690,
+"title": "El reinado de Yavé en la Tierra"
+},
+{
+"start": 17691,
+"end": 17696,
+"title": "Denuncia contra la infidelidad de Israel"
+},
+{
+"start": 17697,
+"end": 17707,
+"title": "La venida de Yavé de las huestes"
+},
+{
+"start": 17708,
+"end": 17722,
+"title": "Desgracia de Judá y Jerusalén"
+},
+{
+"start": 17723,
+"end": 17731,
+"title": "Vergüenza para las hijas de Sion"
+},
+{
+"start": 17732,
+"end": 17734,
+"title": "Otras consecuencias desastrosas"
+},
+{
+"start": 17735,
+"end": 17739,
+"title": "La gloria de Jerusalén"
+},
+{
+"start": 17740,
+"end": 17746,
+"title": "La viña de Yavé"
+},
+{
+"start": 17747,
+"end": 17769,
+"title": "Seis ayes"
+},
+{
+"start": 17770,
+"end": 17782,
+"title": "Visión y comisión para Isaías"
+},
+{
+"start": 17783,
+"end": 17807,
+"title": "Un mensaje para el rey Acaz"
+},
+{
+"start": 17808,
+"end": 17829,
+"title": "El saqueo y el botín"
+},
+{
+"start": 17830,
+"end": 17836,
+"title": "Profecía con respecto al Mesías"
+},
+{
+"start": 17837,
+"end": 17854,
+"title": "La mano extendida de Yavé contra Israel"
+},
+{
+"start": 17855,
+"end": 17884,
+"title": "El destino de Asiria"
+},
+{
+"start": 17885,
+"end": 17900,
+"title": "Un Retoño brotará"
+},
+{
+"start": 17901,
+"end": 17906,
+"title": "La adoración en el reino de Yavé"
+},
+{
+"start": 17907,
+"end": 17928,
+"title": "Profecía contra Babilonia"
+},
+{
+"start": 17929,
+"end": 17951,
+"title": "Contra el rey de Babilonia"
+},
+{
+"start": 17952,
+"end": 17955,
+"title": "Contra Asiria"
+},
+{
+"start": 17956,
+"end": 17960,
+"title": "Contra Filistea"
+},
+{
+"start": 17961,
+"end": 17969,
+"title": "Profecía contra Moab"
+},
+{
+"start": 17970,
+"end": 17983,
+"title": "Las mujeres de Moab"
+},
+{
+"start": 17984,
+"end": 17986,
+"title": "Profecía contra Damasco"
+},
+{
+"start": 17987,
+"end": 17997,
+"title": "Profecía con respecto a Israel"
+},
+{
+"start": 17998,
+"end": 18004,
+"title": "Un Ay contra Etiopía"
+},
+{
+"start": 18005,
+"end": 18029,
+"title": "Profecía contra Egipto"
+},
+{
+"start": 18030,
+"end": 18035,
+"title": "Derrota de Egipto y Etiopía"
+},
+{
+"start": 18036,
+"end": 18045,
+"title": "Profecía contra el Desierto del Mar"
+},
+{
+"start": 18046,
+"end": 18047,
+"title": "Carga Sobre Duma"
+},
+{
+"start": 18048,
+"end": 18052,
+"title": "Carga sobre Arabia"
+},
+{
+"start": 18053,
+"end": 18066,
+"title": "El Valle de la Visión"
+},
+{
+"start": 18067,
+"end": 18071,
+"title": "Profetizada destitución del administrador Sebna"
+},
+{
+"start": 18072,
+"end": 18077,
+"title": "Profetizada exaltación sacerdotal de Eliaquim"
+},
+{
+"start": 18078,
+"end": 18095,
+"title": "Profecía contra Tiro y Sidón"
+},
+{
+"start": 18096,
+"end": 18130,
+"title": "Juicio contra toda la Tierra"
+},
+{
+"start": 18131,
+"end": 18151,
+"title": "El castigo de Yavé para los perversos"
+},
+{
+"start": 18152,
+"end": 18164,
+"title": "El regreso de Israel a su tierra"
+},
+{
+"start": 18165,
+"end": 18177,
+"title": "Profecía contra Efraín"
+},
+{
+"start": 18178,
+"end": 18193,
+"title": "Mensaje para los escarnecedores de Jerusalén"
+},
+{
+"start": 18194,
+"end": 18201,
+"title": "Lamento sobre Jerusalén"
+},
+{
+"start": 18202,
+"end": 18209,
+"title": "Ceguera de los profetas y videntes"
+},
+{
+"start": 18210,
+"end": 18217,
+"title": "Bendición para Israel"
+},
+{
+"start": 18218,
+"end": 18222,
+"title": "Advertencia con respecto a Egipto"
+},
+{
+"start": 18223,
+"end": 18243,
+"title": "Advertencia con respecto al Neguev"
+},
+{
+"start": 18244,
+"end": 18250,
+"title": "Profecía contra Asiria"
+},
+{
+"start": 18251,
+"end": 18259,
+"title": "Vanidad de la ayuda humana"
+},
+{
+"start": 18260,
+"end": 18279,
+"title": "La justicia de un verdadero Rey"
+},
+{
+"start": 18280,
+"end": 18303,
+"title": "La senda difícil hacia el reinado del verdadero Rey"
+},
+{
+"start": 18304,
+"end": 18320,
+"title": "Ira contra las naciones"
+},
+{
+"start": 18321,
+"end": 18330,
+"title": "Las bendiciones del reino de Yavé"
+},
+{
+"start": 18331,
+"end": 18352,
+"title": "Invasión de Senaquerib, rey de Asiria"
+},
+{
+"start": 18353,
+"end": 18390,
+"title": "Fracaso y muerte de Senaquerrib, rey de Asiria"
+},
+{
+"start": 18391,
+"end": 18412,
+"title": "Enfermedad del rey Ezequías"
+},
+{
+"start": 18413,
+"end": 18420,
+"title": "Mensajeros y presente de Babilonia para Ezequías"
+},
+{
+"start": 18421,
+"end": 18431,
+"title": "Una profecía completamente diferente"
+},
+{
+"start": 18432,
+"end": 18451,
+"title": "El ʼElohim formidable"
+},
+{
+"start": 18452,
+"end": 18471,
+"title": "El verdadero Socorro de Israel"
+},
+{
+"start": 18472,
+"end": 18480,
+"title": "La vanidad de los ídolos"
+},
+{
+"start": 18481,
+"end": 18489,
+"title": "El Esclavo de Yavé"
+},
+{
+"start": 18490,
+"end": 18492,
+"title": "Cántico de liberación"
+},
+{
+"start": 18493,
+"end": 18505,
+"title": "El castigo para Israel"
+},
+{
+"start": 18506,
+"end": 18533,
+"title": "El único Redentor"
+},
+{
+"start": 18534,
+"end": 18541,
+"title": "El único Yavé"
+},
+{
+"start": 18542,
+"end": 18553,
+"title": "La necedad de la idolatría"
+},
+{
+"start": 18554,
+"end": 18561,
+"title": "El Redentor de Israel"
+},
+{
+"start": 18562,
+"end": 18568,
+"title": "Profecía para Ciro, rey de Persia"
+},
+{
+"start": 18569,
+"end": 18580,
+"title": "El único Creador"
+},
+{
+"start": 18581,
+"end": 18599,
+"title": "Los ídolos de Babilonia"
+},
+{
+"start": 18600,
+"end": 18614,
+"title": "Juicio contra Babilonia"
+},
+{
+"start": 18615,
+"end": 18636,
+"title": "Infidelidad y restauración de Israel"
+},
+{
+"start": 18637,
+"end": 18643,
+"title": "El Esclavo de Yavé"
+},
+{
+"start": 18644,
+"end": 18662,
+"title": "Restauración de Sion"
+},
+{
+"start": 18663,
+"end": 18673,
+"title": "Humillación del Santo de Yavé"
+},
+{
+"start": 18674,
+"end": 18696,
+"title": "El consuelo para Sion"
+},
+{
+"start": 18697,
+"end": 18708,
+"title": "Promesa de Yavé para librar a Sion"
+},
+{
+"start": 18709,
+"end": 18723,
+"title": "Sufrimientos del Mesías, Esclavo de Yavé"
+},
+{
+"start": 18724,
+"end": 18740,
+"title": "El amor de Yavé hacia Israel"
+},
+{
+"start": 18741,
+"end": 18753,
+"title": "Salvación gratuita"
+},
+{
+"start": 18754,
+"end": 18765,
+"title": "Instrucciones morales"
+},
+{
+"start": 18766,
+"end": 18786,
+"title": "La idolatría de Israel"
+},
+{
+"start": 18787,
+"end": 18798,
+"title": "El verdadero ayuno"
+},
+{
+"start": 18799,
+"end": 18800,
+"title": "La delicia del Sábado"
+},
+{
+"start": 18801,
+"end": 18821,
+"title": "Acusación contra Israel y promesa de restauración"
+},
+{
+"start": 18822,
+"end": 18843,
+"title": "El resplandor de Sion"
+},
+{
+"start": 18844,
+"end": 18854,
+"title": "Las buenas noticias"
+},
+{
+"start": 18855,
+"end": 18866,
+"title": "Restauración de Israel"
+},
+{
+"start": 18867,
+"end": 18872,
+"title": "El día de la venganza"
+},
+{
+"start": 18873,
+"end": 18880,
+"title": "Bondad de Yavé"
+},
+{
+"start": 18881,
+"end": 18897,
+"title": "Reclamo del profeta Isaías"
+},
+{
+"start": 18898,
+"end": 18913,
+"title": "Un pueblo rebelde"
+},
+{
+"start": 18914,
+"end": 18922,
+"title": "Nuevos cielos y nueva tierra"
+},
+{
+"start": 18923,
+"end": 18946,
+"title": "Dolores de parto y llegada del Reino de Yavé"
+},
+{
+"start": 18947,
+"end": 18965,
+"title": "Llamamiento al profeta"
+},
+{
+"start": 18966,
+"end": 19007,
+"title": "Apostasía de Israel"
+},
+{
+"start": 19008,
+"end": 19031,
+"title": "Exhortación al arrepentimiento"
+},
+{
+"start": 19032,
+"end": 19058,
+"title": "Profecía con respecto a una invasión"
+},
+{
+"start": 19059,
+"end": 19089,
+"title": "La perversidad de Judá"
+},
+{
+"start": 19090,
+"end": 19119,
+"title": "Profecía sobre la invasión de Asiria"
+},
+{
+"start": 19120,
+"end": 19139,
+"title": "La obediencia superior a los sacrificios"
+},
+{
+"start": 19140,
+"end": 19170,
+"title": "La rebelión de Judá"
+},
+{
+"start": 19171,
+"end": 19186,
+"title": "Lamento de Jeremías"
+},
+{
+"start": 19187,
+"end": 19201,
+"title": "Profecía sobre la dispersión"
+},
+{
+"start": 19202,
+"end": 19217,
+"title": "Los ʼelohim de las naciones"
+},
+{
+"start": 19218,
+"end": 19226,
+"title": "Asolamiento de Judá"
+},
+{
+"start": 19227,
+"end": 19243,
+"title": "Violación del Pacto"
+},
+{
+"start": 19244,
+"end": 19249,
+"title": "Conspiración contra Jeremías"
+},
+{
+"start": 19250,
+"end": 19266,
+"title": "Queja de Jeremías ante Yavé"
+},
+{
+"start": 19267,
+"end": 19277,
+"title": "El cinturón podrido"
+},
+{
+"start": 19278,
+"end": 19280,
+"title": "Lección objetiva de los cántaros"
+},
+{
+"start": 19281,
+"end": 19293,
+"title": "Cautiverio de Judá"
+},
+{
+"start": 19294,
+"end": 19315,
+"title": "Una espantosa sequía"
+},
+{
+"start": 19316,
+"end": 19329,
+"title": "Una ira implacable"
+},
+{
+"start": 19330,
+"end": 19336,
+"title": "Conversación entre Yavé y Jeremías"
+},
+{
+"start": 19337,
+"end": 19357,
+"title": "La ruina de Israel"
+},
+{
+"start": 19358,
+"end": 19375,
+"title": "La gravedad del pecado de Judá"
+},
+{
+"start": 19376,
+"end": 19384,
+"title": "La observancia del sábado"
+},
+{
+"start": 19385,
+"end": 19401,
+"title": "La obra de Yavé como Alfarero"
+},
+{
+"start": 19402,
+"end": 19407,
+"title": "Otra oración de Jeremías"
+},
+{
+"start": 19408,
+"end": 19422,
+"title": "La vasija rota"
+},
+{
+"start": 19423,
+"end": 19428,
+"title": "Actuación perversa del sacerdote Pasur"
+},
+{
+"start": 19429,
+"end": 19440,
+"title": "Lamentación de Jeremías"
+},
+{
+"start": 19441,
+"end": 19454,
+"title": "Destrucción del reino de Judá"
+},
+{
+"start": 19455,
+"end": 19484,
+"title": "Palabra contra el rey de Judá"
+},
+{
+"start": 19485,
+"end": 19524,
+"title": "Los pastores perversos"
+},
+{
+"start": 19525,
+"end": 19534,
+"title": "La señal de los higos"
+},
+{
+"start": 19535,
+"end": 19548,
+"title": "Profetizada una esclavitud de 70 años"
+},
+{
+"start": 19549,
+"end": 19572,
+"title": "Profecía contra las naciones"
+},
+{
+"start": 19573,
+"end": 19596,
+"title": "Amenaza de muerte contra Jeremías"
+},
+{
+"start": 19597,
+"end": 19618,
+"title": "La señal de los yugos"
+},
+{
+"start": 19619,
+"end": 19635,
+"title": "Un falso profeta"
+},
+{
+"start": 19636,
+"end": 19667,
+"title": "Comunicación de Jeremías a los deportados"
+},
+{
+"start": 19668,
+"end": 19717,
+"title": "Promesa de restauración para los cautivos"
+},
+{
+"start": 19718,
+"end": 19731,
+"title": "El nuevo Pacto con Israel"
+},
+{
+"start": 19732,
+"end": 19775,
+"title": "La compra de una heredad"
+},
+{
+"start": 19776,
+"end": 19801,
+"title": "Repetición sobre el regreso de los cautivos"
+},
+{
+"start": 19802,
+"end": 19823,
+"title": "Profecía Contra el rey Sedequías"
+},
+{
+"start": 19824,
+"end": 19842,
+"title": "La fidelidad de los hijos de Jonadab"
+},
+{
+"start": 19843,
+"end": 19874,
+"title": "Quema del rollo de las profecías de Jeremías"
+},
+{
+"start": 19875,
+"end": 19895,
+"title": "El profeta Jeremías en la mazmorra"
+},
+{
+"start": 19896,
+"end": 19908,
+"title": "Castigo para Jeremías en una cisterna de lodo"
+},
+{
+"start": 19909,
+"end": 19923,
+"title": "Una consulta del rey a Jeremías"
+},
+{
+"start": 19924,
+"end": 19933,
+"title": "La caída de Jerusalén en manos de Nabucodonosor"
+},
+{
+"start": 19934,
+"end": 19941,
+"title": "Provisión para el profeta Jeremías"
+},
+{
+"start": 19942,
+"end": 19953,
+"title": "Diversas circunstancias del remanente"
+},
+{
+"start": 19954,
+"end": 19975,
+"title": "Conspiración contra Gedalías"
+},
+{
+"start": 19976,
+"end": 19997,
+"title": "Consulta al profeta Jeremías"
+},
+{
+"start": 19998,
+"end": 20004,
+"title": "Huida del remanente a Egipto"
+},
+{
+"start": 20005,
+"end": 20010,
+"title": "El profeta Jeremías en Egipto"
+},
+{
+"start": 20011,
+"end": 20040,
+"title": "El remanente huye a Egipto"
+},
+{
+"start": 20041,
+"end": 20045,
+"title": "Palabra de Yavé para el escriba Baruc"
+},
+{
+"start": 20046,
+"end": 20046,
+"title": "Profecía contra las naciones"
+},
+{
+"start": 20047,
+"end": 20073,
+"title": "Contra Egipto"
+},
+{
+"start": 20074,
+"end": 20080,
+"title": "Profecía contra Filistea"
+},
+{
+"start": 20081,
+"end": 20127,
+"title": "La sentencia profética contra Moab"
+},
+{
+"start": 20128,
+"end": 20133,
+"title": "Profecía contra Amón"
+},
+{
+"start": 20134,
+"end": 20149,
+"title": "Profecía contra Idumea"
+},
+{
+"start": 20150,
+"end": 20154,
+"title": "Profecía contra Damasco"
+},
+{
+"start": 20155,
+"end": 20160,
+"title": "Profecía contra Cedar y Hazor"
+},
+{
+"start": 20161,
+"end": 20166,
+"title": "Profecía contra Elam"
+},
+{
+"start": 20167,
+"end": 20212,
+"title": "Profecía sobre el destino final de Babilonia"
+},
+{
+"start": 20213,
+"end": 20276,
+"title": "Continuación de la profecía contra Babilonia"
+},
+{
+"start": 20277,
+"end": 20287,
+"title": "La caída de Jerusalén en mano de Nabucodonosor"
+},
+{
+"start": 20288,
+"end": 20306,
+"title": "La cautividad"
+},
+{
+"start": 20307,
+"end": 20310,
+"title": "Libertad de Joaquín"
+},
+{
+"start": 20311,
+"end": 20332,
+"title": "Angustias de Sion"
+},
+{
+"start": 20333,
+"end": 20354,
+"title": "Juicio de Yavé contra Sion"
+},
+{
+"start": 20355,
+"end": 20420,
+"title": "Lamento del afligido"
+},
+{
+"start": 20421,
+"end": 20442,
+"title": "Sufrimientos a causa del sitio"
+},
+{
+"start": 20443,
+"end": 20464,
+"title": "Plegaria de Jeremías por su pueblo"
+},
+{
+"start": 20465,
+"end": 20492,
+"title": "La visión de la gloria de Yavé"
+},
+{
+"start": 20493,
+"end": 20517,
+"title": "Encomienda al sacerdote Ezequiel"
+},
+{
+"start": 20518,
+"end": 20529,
+"title": "Designación de Ezequiel como centinela de Israel"
+},
+{
+"start": 20530,
+"end": 20546,
+"title": "Acciones simbólicas ordenadas por Yavé"
+},
+{
+"start": 20547,
+"end": 20563,
+"title": "La acción de los tres tercios del cabello"
+},
+{
+"start": 20564,
+"end": 20573,
+"title": "Profecía contra las montañas de Israel"
+},
+{
+"start": 20574,
+"end": 20577,
+"title": "Desolación sobre la tierra"
+},
+{
+"start": 20578,
+"end": 20604,
+"title": "La llegada del día de castigo"
+},
+{
+"start": 20605,
+"end": 20622,
+"title": "La contaminación de la Casa de Yavé"
+},
+{
+"start": 20623,
+"end": 20633,
+"title": "Mortandad en Jerusalén"
+},
+{
+"start": 20634,
+"end": 20655,
+"title": "Ascenso de la gloria de Yavé"
+},
+{
+"start": 20656,
+"end": 20680,
+"title": "El remanente"
+},
+{
+"start": 20681,
+"end": 20700,
+"title": "Al cautiverio"
+},
+{
+"start": 20701,
+"end": 20708,
+"title": "Dichos negativos y respuestas positivas"
+},
+{
+"start": 20709,
+"end": 20724,
+"title": "Profecías contra los falsos profetas"
+},
+{
+"start": 20725,
+"end": 20731,
+"title": "Profecía contra las hechiceras"
+},
+{
+"start": 20732,
+"end": 20754,
+"title": "Acusación contra los ancianos de Israel"
+},
+{
+"start": 20755,
+"end": 20762,
+"title": "Parábola de la madera de la vid"
+},
+{
+"start": 20763,
+"end": 20805,
+"title": "La prostitución de Jerusalén"
+},
+{
+"start": 20806,
+"end": 20814,
+"title": "Las dos hermanas"
+},
+{
+"start": 20815,
+"end": 20825,
+"title": "Restauración"
+},
+{
+"start": 20826,
+"end": 20849,
+"title": "Parábola de las dos águilas"
+},
+{
+"start": 20850,
+"end": 20881,
+"title": "Sentencia de muerte no heredada"
+},
+{
+"start": 20882,
+"end": 20890,
+"title": "Los magistrados de Israel"
+},
+{
+"start": 20891,
+"end": 20895,
+"title": "La vid trasplantada"
+},
+{
+"start": 20896,
+"end": 20927,
+"title": "Los delitos de Israel"
+},
+{
+"start": 20928,
+"end": 20944,
+"title": "Juicio futuro sobre Israel"
+},
+{
+"start": 20945,
+"end": 20951,
+"title": "El gemido a causa de la espada"
+},
+{
+"start": 20952,
+"end": 20961,
+"title": "Profecía para una espada"
+},
+{
+"start": 20962,
+"end": 20976,
+"title": "Los dos caminos para la espada"
+},
+{
+"start": 20977,
+"end": 21007,
+"title": "Las perversidades de Israel"
+},
+{
+"start": 21008,
+"end": 21056,
+"title": "Parábola de las hermanas prostituidas"
+},
+{
+"start": 21057,
+"end": 21070,
+"title": "Parábola de la olla oxidada"
+},
+{
+"start": 21071,
+"end": 21079,
+"title": "Muerte de la esposa de Ezequiel"
+},
+{
+"start": 21080,
+"end": 21083,
+"title": "El profeta mudo"
+},
+{
+"start": 21084,
+"end": 21090,
+"title": "Profecía contra Amón"
+},
+{
+"start": 21091,
+"end": 21094,
+"title": "Profecía contra Moab"
+},
+{
+"start": 21095,
+"end": 21097,
+"title": "Profecía contra Edom"
+},
+{
+"start": 21098,
+"end": 21100,
+"title": "Profecía contra Filistea"
+},
+{
+"start": 21101,
+"end": 21121,
+"title": "Profecía de juicio sobre Tiro"
+},
+{
+"start": 21122,
+"end": 21157,
+"title": "Lamentación sobre Tiro"
+},
+{
+"start": 21158,
+"end": 21167,
+"title": "Profecía contra el rey de Tiro"
+},
+{
+"start": 21168,
+"end": 21176,
+"title": "Lamentaciones sobre el rey de Tiro"
+},
+{
+"start": 21177,
+"end": 21183,
+"title": "Profecía contra Sidón"
+},
+{
+"start": 21184,
+"end": 21199,
+"title": "Profecía contra Egipto"
+},
+{
+"start": 21200,
+"end": 21204,
+"title": "La recompensa para Nabucodonosor"
+},
+{
+"start": 21205,
+"end": 21230,
+"title": "El castigo para Egipto"
+},
+{
+"start": 21231,
+"end": 21248,
+"title": "Alegoría del cedro"
+},
+{
+"start": 21249,
+"end": 21280,
+"title": "Lamentación por el rey de Egipto"
+},
+{
+"start": 21281,
+"end": 21300,
+"title": "El vigilante de Israel"
+},
+{
+"start": 21301,
+"end": 21302,
+"title": "Recuperación del habla del profeta"
+},
+{
+"start": 21303,
+"end": 21313,
+"title": "Aspiraciones de los perversos que quedaron en Jerusalén"
+},
+{
+"start": 21314,
+"end": 21344,
+"title": "Profecía contra los pastores de Israel"
+},
+{
+"start": 21345,
+"end": 21359,
+"title": "Profecía contra la montaña de Seír"
+},
+{
+"start": 21360,
+"end": 21382,
+"title": "Restauración de Israel"
+},
+{
+"start": 21383,
+"end": 21397,
+"title": "La purificación de Israel al regresar a su tierra"
+},
+{
+"start": 21398,
+"end": 21411,
+"title": "El valle de los huesos secos"
+},
+{
+"start": 21412,
+"end": 21425,
+"title": "Acción simbólica de dos varas"
+},
+{
+"start": 21426,
+"end": 21477,
+"title": "Profecía contra Gog y sus pueblos aliados"
+},
+{
+"start": 21478,
+"end": 21572,
+"title": "La nueva Casa de Yavé"
+},
+{
+"start": 21573,
+"end": 21630,
+"title": "El regreso de la gloria de Yavé"
+},
+{
+"start": 21631,
+"end": 21655,
+"title": "Distribución de la tierra de las herencias"
+},
+{
+"start": 21656,
+"end": 21679,
+"title": "La consagración del sábado y otras Ordenanzas"
+},
+{
+"start": 21680,
+"end": 21691,
+"title": "Un río que brota del Santuario"
+},
+{
+"start": 21692,
+"end": 21699,
+"title": "Los límites de la herencia de Israel"
+},
+{
+"start": 21700,
+"end": 21737,
+"title": "Repartición de la tierra prometida"
+},
+{
+"start": 21738,
+"end": 21758,
+"title": "En Babilonia"
+},
+{
+"start": 21759,
+"end": 21807,
+"title": "Un sueño de Nabucodonosor"
+},
+{
+"start": 21808,
+"end": 21837,
+"title": "La altivez de Nabucodonosor"
+},
+{
+"start": 21838,
+"end": 21840,
+"title": "Proclama real"
+},
+{
+"start": 21841,
+"end": 21855,
+"title": "El gran árbol"
+},
+{
+"start": 21856,
+"end": 21864,
+"title": "Interpretación"
+},
+{
+"start": 21865,
+"end": 21874,
+"title": "Cumplimiento"
+},
+{
+"start": 21875,
+"end": 21905,
+"title": "Belsasar"
+},
+{
+"start": 21906,
+"end": 21920,
+"title": "Darío"
+},
+{
+"start": 21921,
+"end": 21929,
+"title": "Fidelidad"
+},
+{
+"start": 21930,
+"end": 21933,
+"title": "Decreto de Darío"
+},
+{
+"start": 21934,
+"end": 21961,
+"title": "Las cuatro bestias"
+},
+{
+"start": 21962,
+"end": 21988,
+"title": "El carnero y el macho cabrío"
+},
+{
+"start": 21989,
+"end": 22007,
+"title": "Visión de las 70 semanas"
+},
+{
+"start": 22008,
+"end": 22015,
+"title": "Explicación de la visión"
+},
+{
+"start": 22016,
+"end": 22036,
+"title": "Semejanza de hombre"
+},
+{
+"start": 22037,
+"end": 22081,
+"title": "Guerras entre diversos pueblos"
+},
+{
+"start": 22082,
+"end": 22094,
+"title": "El tiempo del fin"
+},
+{
+"start": 22095,
+"end": 22105,
+"title": "Castigo y restauración de Israel"
+},
+{
+"start": 22106,
+"end": 22128,
+"title": "Adulterio espiritual"
+},
+{
+"start": 22129,
+"end": 22133,
+"title": "El amor imperecedero"
+},
+{
+"start": 22134,
+"end": 22152,
+"title": "Contra los sacerdotes"
+},
+{
+"start": 22153,
+"end": 22167,
+"title": "La sentencia"
+},
+{
+"start": 22168,
+"end": 22178,
+"title": "Una conversión auténtica"
+},
+{
+"start": 22179,
+"end": 22194,
+"title": "La respuesta divina"
+},
+{
+"start": 22195,
+"end": 22208,
+"title": "Razones para el castigo"
+},
+{
+"start": 22209,
+"end": 22225,
+"title": "El castigo inminente"
+},
+{
+"start": 22226,
+"end": 22240,
+"title": "Acusaciones y anuncios de juicios"
+},
+{
+"start": 22241,
+"end": 22252,
+"title": "El amor de ʼElohim hacia Israel"
+},
+{
+"start": 22253,
+"end": 22266,
+"title": "Promesa"
+},
+{
+"start": 22267,
+"end": 22282,
+"title": "Acusación y juicio"
+},
+{
+"start": 22283,
+"end": 22291,
+"title": "Restauración"
+},
+{
+"start": 22292,
+"end": 22304,
+"title": "Desolación de la tierra"
+},
+{
+"start": 22305,
+"end": 22311,
+"title": "Un llamado a clamar a Yavé"
+},
+{
+"start": 22312,
+"end": 22322,
+"title": "El día de Yavé"
+},
+{
+"start": 22323,
+"end": 22343,
+"title": "Arrepentimiento"
+},
+{
+"start": 22344,
+"end": 22351,
+"title": "Juicio y restauración"
+},
+{
+"start": 22352,
+"end": 22359,
+"title": "El valle de la Decisión"
+},
+{
+"start": 22360,
+"end": 22364,
+"title": "El reino"
+},
+{
+"start": 22365,
+"end": 22379,
+"title": "Juicio contra las naciones vecinas"
+},
+{
+"start": 22380,
+"end": 22395,
+"title": "Pecados de Moab, Judá e Israel"
+},
+{
+"start": 22396,
+"end": 22410,
+"title": "Gloria y tragedia de Israel"
+},
+{
+"start": 22411,
+"end": 22423,
+"title": "Dureza de Israel"
+},
+{
+"start": 22424,
+"end": 22450,
+"title": "Llamado al arrepentimiento"
+},
+{
+"start": 22451,
+"end": 22464,
+"title": "Destrucción para Israel"
+},
+{
+"start": 22465,
+"end": 22481,
+"title": "Langosta, fuego y plomada"
+},
+{
+"start": 22482,
+"end": 22495,
+"title": "La fruta de verano"
+},
+{
+"start": 22496,
+"end": 22505,
+"title": "Ruina y restauración de Israel"
+},
+{
+"start": 22506,
+"end": 22510,
+"title": "El reino"
+},
+{
+"start": 22511,
+"end": 22520,
+"title": "Humillación para Edom"
+},
+{
+"start": 22521,
+"end": 22524,
+"title": "Pecado de Edom"
+},
+{
+"start": 22525,
+"end": 22531,
+"title": "Edom el día de Yavé"
+},
+{
+"start": 22532,
+"end": 22548,
+"title": "El profeta rebelde"
+},
+{
+"start": 22549,
+"end": 22558,
+"title": "Oración de Jonás"
+},
+{
+"start": 22559,
+"end": 22568,
+"title": "Arrepentimiento de Nínive"
+},
+{
+"start": 22569,
+"end": 22579,
+"title": "La calabacera"
+},
+{
+"start": 22580,
+"end": 22580,
+"title": "La visión"
+},
+{
+"start": 22581,
+"end": 22595,
+"title": "Contra la Casa de Israel"
+},
+{
+"start": 22596,
+"end": 22608,
+"title": "Riquezas y opresión"
+},
+{
+"start": 22609,
+"end": 22620,
+"title": "La ruina de Israel"
+},
+{
+"start": 22621,
+"end": 22633,
+"title": "El reino del Mesías"
+},
+{
+"start": 22634,
+"end": 22648,
+"title": "El Rey de paz"
+},
+{
+"start": 22649,
+"end": 22653,
+"title": "Recordatorio"
+},
+{
+"start": 22654,
+"end": 22664,
+"title": "Lo que pide Yavé"
+},
+{
+"start": 22665,
+"end": 22670,
+"title": "Días finales"
+},
+{
+"start": 22671,
+"end": 22677,
+"title": "Fidelidad"
+},
+{
+"start": 22678,
+"end": 22684,
+"title": "Restauración"
+},
+{
+"start": 22685,
+"end": 22686,
+"title": ""
+},
+{
+"start": 22687,
+"end": 22698,
+"title": "La reserva para sus adversarios"
+},
+{
+"start": 22699,
+"end": 22699,
+"title": "Buenas noticias"
+},
+{
+"start": 22700,
+"end": 22712,
+"title": "Restauración"
+},
+{
+"start": 22713,
+"end": 22731,
+"title": "Absoluta derrota de Nínive"
+},
+{
+"start": 22732,
+"end": 22735,
+"title": ""
+},
+{
+"start": 22736,
+"end": 22742,
+"title": "Respuesta de Yavé"
+},
+{
+"start": 22743,
+"end": 22748,
+"title": "Contestación del profeta"
+},
+{
+"start": 22749,
+"end": 22749,
+"title": "Expectativa del profeta"
+},
+{
+"start": 22750,
+"end": 22768,
+"title": "Respuesta de Yavé"
+},
+{
+"start": 22769,
+"end": 22787,
+"title": "Salmo de conformidad con los planes de Yavé"
+},
+{
+"start": 22788,
+"end": 22788,
+"title": ""
+},
+{
+"start": 22789,
+"end": 22793,
+"title": "Destrucción"
+},
+{
+"start": 22794,
+"end": 22800,
+"title": "El banquete de Yavé"
+},
+{
+"start": 22801,
+"end": 22805,
+"title": "Terror ante Yavé"
+},
+{
+"start": 22806,
+"end": 22808,
+"title": "Exhortación urgente"
+},
+{
+"start": 22809,
+"end": 22812,
+"title": "Contra las provincias vecinas"
+},
+{
+"start": 22813,
+"end": 22820,
+"title": "Contra moabitas y amonitas"
+},
+{
+"start": 22821,
+"end": 22828,
+"title": "Juicio contra Jerusalén"
+},
+{
+"start": 22829,
+"end": 22833,
+"title": "Restauración"
+},
+{
+"start": 22834,
+"end": 22840,
+"title": "Regocijo"
+},
+{
+"start": 22841,
+"end": 22855,
+"title": "Exhortación"
+},
+{
+"start": 22856,
+"end": 22864,
+"title": "El nuevo templo"
+},
+{
+"start": 22865,
+"end": 22874,
+"title": "Recordatorio"
+},
+{
+"start": 22875,
+"end": 22878,
+"title": "Contra los gentiles"
+},
+{
+"start": 22879,
+"end": 22884,
+"title": "Primeras visiones"
+},
+{
+"start": 22885,
+"end": 22895,
+"title": "Restauración de Sion"
+},
+{
+"start": 22896,
+"end": 22899,
+"title": "Los cuatro cuernos"
+},
+{
+"start": 22900,
+"end": 22912,
+"title": "Tercera visión"
+},
+{
+"start": 22913,
+"end": 22922,
+"title": "Cuarta visión"
+},
+{
+"start": 22923,
+"end": 22936,
+"title": "Quinta visión"
+},
+{
+"start": 22937,
+"end": 22940,
+"title": "Sexta y séptima visiones"
+},
+{
+"start": 22941,
+"end": 22947,
+"title": "Una caja para medir 22 litros"
+},
+{
+"start": 22948,
+"end": 22955,
+"title": "Octava visión"
+},
+{
+"start": 22956,
+"end": 22962,
+"title": "Coronación de Josué"
+},
+{
+"start": 22963,
+"end": 22976,
+"title": "Consulta sobre el ayuno"
+},
+{
+"start": 22977,
+"end": 22999,
+"title": "Restauración de Jerusalén"
+},
+{
+"start": 23000,
+"end": 23007,
+"title": "Contra los pueblos"
+},
+{
+"start": 23008,
+"end": 23016,
+"title": "El Mesías"
+},
+{
+"start": 23017,
+"end": 23028,
+"title": "Restauración de Judá y Efraín"
+},
+{
+"start": 23029,
+"end": 23031,
+"title": "Alegoría sobre la infidelidad de los pastores"
+},
+{
+"start": 23032,
+"end": 23045,
+"title": "Los dos cayados"
+},
+{
+"start": 23046,
+"end": 23059,
+"title": "El día del Yavé"
+},
+{
+"start": 23060,
+"end": 23068,
+"title": "El Pastor herido"
+},
+{
+"start": 23069,
+"end": 23089,
+"title": "El tiempo del fin"
+},
+{
+"start": 23090,
+"end": 23103,
+"title": "Fuerte reclamo al pueblo de Israel"
+},
+{
+"start": 23104,
+"end": 23119,
+"title": "Contra los sacerdotes"
+},
+{
+"start": 23120,
+"end": 23120,
+"title": "El día del juicio"
+},
+{
+"start": 23121,
+"end": 23138,
+"title": "La venida del Amo de la Casa"
+},
+{
+"start": 23139,
+"end": 23144,
+"title": "El Heraldo"
+},
+{
+"start": 23145,
+"end": 23161,
+"title": ""
+},
+{
+"start": 23162,
+"end": 23169,
+"title": "Nacimiento de Jesucristo"
+},
+{
+"start": 23170,
+"end": 23181,
+"title": "Una estrella y unos magos"
+},
+{
+"start": 23182,
+"end": 23184,
+"title": "Huida a Egipto"
+},
+{
+"start": 23185,
+"end": 23187,
+"title": "Gran lamentación"
+},
+{
+"start": 23188,
+"end": 23192,
+"title": "Regreso de Egipto a Galilea"
+},
+{
+"start": 23193,
+"end": 23204,
+"title": "Juan el Bautista"
+},
+{
+"start": 23205,
+"end": 23209,
+"title": "Bautismo de Jesús"
+},
+{
+"start": 23210,
+"end": 23220,
+"title": "La tentación"
+},
+{
+"start": 23221,
+"end": 23226,
+"title": "Ministerio en Galilea"
+},
+{
+"start": 23227,
+"end": 23234,
+"title": "Primeros discípulos"
+},
+{
+"start": 23235,
+"end": 23246,
+"title": "Enseñanzas en una colina de Galilea"
+},
+{
+"start": 23247,
+"end": 23250,
+"title": "La sal y la luz"
+},
+{
+"start": 23251,
+"end": 23254,
+"title": "Con respecto a la Ley"
+},
+{
+"start": 23255,
+"end": 23260,
+"title": "Con respecto a la ira"
+},
+{
+"start": 23261,
+"end": 23264,
+"title": "Sobre el adulterio"
+},
+{
+"start": 23265,
+"end": 23266,
+"title": "Sobre el divorcio"
+},
+{
+"start": 23267,
+"end": 23271,
+"title": "Sobre los juramentos"
+},
+{
+"start": 23272,
+"end": 23276,
+"title": "Sobre la venganza"
+},
+{
+"start": 23277,
+"end": 23282,
+"title": "Con respecto a los enemigos"
+},
+{
+"start": 23283,
+"end": 23286,
+"title": "Ayuda a necesitados"
+},
+{
+"start": 23287,
+"end": 23297,
+"title": "Cómo hablar con Dios"
+},
+{
+"start": 23298,
+"end": 23300,
+"title": "Con respecto al ayuno"
+},
+{
+"start": 23301,
+"end": 23303,
+"title": "Dónde guardar tesoros"
+},
+{
+"start": 23304,
+"end": 23305,
+"title": "Ojo sano y ojo enfermo"
+},
+{
+"start": 23306,
+"end": 23316,
+"title": "El servicio a dos señores"
+},
+{
+"start": 23317,
+"end": 23322,
+"title": "Sobre el juicio humano"
+},
+{
+"start": 23323,
+"end": 23328,
+"title": "Pedir, buscar y llamar"
+},
+{
+"start": 23329,
+"end": 23330,
+"title": "La puerta estrecha y el camino angosto"
+},
+{
+"start": 23331,
+"end": 23336,
+"title": "Reconocimiento por los frutos"
+},
+{
+"start": 23337,
+"end": 23339,
+"title": "Condiciones para entrar en el reino celestial"
+},
+{
+"start": 23340,
+"end": 23343,
+"title": "Los dos cimientos"
+},
+{
+"start": 23344,
+"end": 23345,
+"title": "La autoridad de Jesús"
+},
+{
+"start": 23346,
+"end": 23349,
+"title": "Sanidad para un leproso"
+},
+{
+"start": 23350,
+"end": 23358,
+"title": "El esclavo de un centurión"
+},
+{
+"start": 23359,
+"end": 23362,
+"title": "Numerosas sanidades"
+},
+{
+"start": 23363,
+"end": 23367,
+"title": "Aspirantes a seguir al Maestro"
+},
+{
+"start": 23368,
+"end": 23372,
+"title": "Una tempestad"
+},
+{
+"start": 23373,
+"end": 23379,
+"title": "Dos endemoniados de Gadara"
+},
+{
+"start": 23380,
+"end": 23387,
+"title": "Sanidad de un paralítico"
+},
+{
+"start": 23388,
+"end": 23392,
+"title": "El llamamiento a Mateo"
+},
+{
+"start": 23393,
+"end": 23396,
+"title": "Pregunta sobre el ayuno"
+},
+{
+"start": 23397,
+"end": 23398,
+"title": "La hija de Jairo"
+},
+{
+"start": 23399,
+"end": 23401,
+"title": "Una mujer con flujo de sangre"
+},
+{
+"start": 23402,
+"end": 23405,
+"title": "Levantamiento de la hija de Jairo"
+},
+{
+"start": 23406,
+"end": 23410,
+"title": "Dos ciegos"
+},
+{
+"start": 23411,
+"end": 23413,
+"title": "Un mudo endemoniado"
+},
+{
+"start": 23414,
+"end": 23417,
+"title": "Movido a compasión"
+},
+{
+"start": 23418,
+"end": 23421,
+"title": "Autoridad para los apóstoles"
+},
+{
+"start": 23422,
+"end": 23432,
+"title": "Encomienda a los apóstoles"
+},
+{
+"start": 23433,
+"end": 23442,
+"title": "Dificultades en el ministerio"
+},
+{
+"start": 23443,
+"end": 23448,
+"title": "A quién temer"
+},
+{
+"start": 23449,
+"end": 23450,
+"title": "Obligación de confesar a Cristo"
+},
+{
+"start": 23451,
+"end": 23456,
+"title": "Misión no de paz sino de espada"
+},
+{
+"start": 23457,
+"end": 23460,
+"title": "Algunas recompensas"
+},
+{
+"start": 23461,
+"end": 23465,
+"title": "Mensajeros de Juan el Bautista"
+},
+{
+"start": 23466,
+"end": 23478,
+"title": "El heraldo de Cristo"
+},
+{
+"start": 23479,
+"end": 23483,
+"title": "Ayes contra algunas ciudades"
+},
+{
+"start": 23484,
+"end": 23489,
+"title": "Invitación a los agobiados"
+},
+{
+"start": 23490,
+"end": 23497,
+"title": "Señor del sábado"
+},
+{
+"start": 23498,
+"end": 23503,
+"title": "Una mano paralizada"
+},
+{
+"start": 23504,
+"end": 23510,
+"title": "El Esclavo de Dios"
+},
+{
+"start": 23511,
+"end": 23519,
+"title": "Beelzebul"
+},
+{
+"start": 23520,
+"end": 23521,
+"title": "Blasfemia contra el Espíritu"
+},
+{
+"start": 23522,
+"end": 23526,
+"title": "El hombre bueno y el malo"
+},
+{
+"start": 23527,
+"end": 23529,
+"title": "Petición de una señal"
+},
+{
+"start": 23530,
+"end": 23531,
+"title": "Condenación para la generación de Jesús"
+},
+{
+"start": 23532,
+"end": 23534,
+"title": "Regreso del espíritu impuro"
+},
+{
+"start": 23535,
+"end": 23539,
+"title": "La familia de Jesús"
+},
+{
+"start": 23540,
+"end": 23548,
+"title": "El sembrador"
+},
+{
+"start": 23549,
+"end": 23556,
+"title": "Propósito de las parábolas"
+},
+{
+"start": 23557,
+"end": 23562,
+"title": "Explicación de la parábola"
+},
+{
+"start": 23563,
+"end": 23569,
+"title": "Las cizañas"
+},
+{
+"start": 23570,
+"end": 23571,
+"title": "La semilla de mostaza"
+},
+{
+"start": 23572,
+"end": 23572,
+"title": "La levadura"
+},
+{
+"start": 23573,
+"end": 23574,
+"title": "La profecía y las parábolas"
+},
+{
+"start": 23575,
+"end": 23582,
+"title": "Explicación de la parábola de las cizañas"
+},
+{
+"start": 23583,
+"end": 23583,
+"title": "Un tesoro escondido"
+},
+{
+"start": 23584,
+"end": 23585,
+"title": "La perla muy preciosa"
+},
+{
+"start": 23586,
+"end": 23589,
+"title": "Una red"
+},
+{
+"start": 23590,
+"end": 23591,
+"title": "Cosas nuevas y viejas"
+},
+{
+"start": 23592,
+"end": 23597,
+"title": "Rechazo en Nazaret"
+},
+{
+"start": 23598,
+"end": 23609,
+"title": "Muerte de Juan el Bautista"
+},
+{
+"start": 23610,
+"end": 23618,
+"title": "Multiplicación de panes y peces"
+},
+{
+"start": 23619,
+"end": 23624,
+"title": "Caminata sobre el mar"
+},
+{
+"start": 23625,
+"end": 23630,
+"title": "Caminata de Pedro sobre las aguas"
+},
+{
+"start": 23631,
+"end": 23633,
+"title": "Sanidades en Genesaret"
+},
+{
+"start": 23634,
+"end": 23642,
+"title": "Tradición de los ancianos"
+},
+{
+"start": 23643,
+"end": 23647,
+"title": "Lo que contamina"
+},
+{
+"start": 23648,
+"end": 23653,
+"title": "Petición de Pedro"
+},
+{
+"start": 23654,
+"end": 23661,
+"title": "La fe de una extranjera"
+},
+{
+"start": 23662,
+"end": 23664,
+"title": "Muchas sanidades"
+},
+{
+"start": 23665,
+"end": 23672,
+"title": "Segunda multiplicación de panes y peces"
+},
+{
+"start": 23673,
+"end": 23676,
+"title": "Petición de una señal"
+},
+{
+"start": 23677,
+"end": 23684,
+"title": "Levadura de los fariseos y los saduceos"
+},
+{
+"start": 23685,
+"end": 23692,
+"title": "Confesión de Pedro"
+},
+{
+"start": 23693,
+"end": 23699,
+"title": "Primera predicción de su muerte y resurrección"
+},
+{
+"start": 23700,
+"end": 23713,
+"title": "Transfiguración de Jesús"
+},
+{
+"start": 23714,
+"end": 23721,
+"title": "Liberación de un lunático"
+},
+{
+"start": 23722,
+"end": 23723,
+"title": "Segunda predicción de su muerte y resurrección"
+},
+{
+"start": 23724,
+"end": 23727,
+"title": "El impuesto del Templo"
+},
+{
+"start": 23728,
+"end": 23733,
+"title": "¿Quién es mayor?"
+},
+{
+"start": 23734,
+"end": 23738,
+"title": "Ocasiones de tropiezo"
+},
+{
+"start": 23739,
+"end": 23741,
+"title": "La oveja extraviada"
+},
+{
+"start": 23742,
+"end": 23745,
+"title": "Si peca tu hermano"
+},
+{
+"start": 23746,
+"end": 23747,
+"title": "El acuerdo para hablar con Dios"
+},
+{
+"start": 23748,
+"end": 23762,
+"title": "Dos deudores"
+},
+{
+"start": 23763,
+"end": 23774,
+"title": "Con respecto al divorcio"
+},
+{
+"start": 23775,
+"end": 23777,
+"title": "Bendición a los niños"
+},
+{
+"start": 23778,
+"end": 23792,
+"title": "Un joven rico"
+},
+{
+"start": 23793,
+"end": 23808,
+"title": "Los obreros de la viña"
+},
+{
+"start": 23809,
+"end": 23811,
+"title": "Tercera predicción de su muerte y resurrección"
+},
+{
+"start": 23812,
+"end": 23816,
+"title": "Petición a favor de los hijos de Zebedeo"
+},
+{
+"start": 23817,
+"end": 23820,
+"title": "El que quiera ser grande"
+},
+{
+"start": 23821,
+"end": 23826,
+"title": "Los ciegos de Jericó"
+},
+{
+"start": 23827,
+"end": 23834,
+"title": "La entrada en Jerusalén"
+},
+{
+"start": 23835,
+"end": 23837,
+"title": "¡Hosanna en las alturas!"
+},
+{
+"start": 23838,
+"end": 23843,
+"title": "Visita al Templo"
+},
+{
+"start": 23844,
+"end": 23848,
+"title": "La higuera estéril"
+},
+{
+"start": 23849,
+"end": 23853,
+"title": "La autoridad de Jesús"
+},
+{
+"start": 23854,
+"end": 23858,
+"title": "Parábola de los dos hijos"
+},
+{
+"start": 23859,
+"end": 23872,
+"title": "Los labradores malvados"
+},
+{
+"start": 23873,
+"end": 23886,
+"title": "La fiesta de bodas"
+},
+{
+"start": 23887,
+"end": 23894,
+"title": "El tributo a César"
+},
+{
+"start": 23895,
+"end": 23905,
+"title": "Los saduceos y la resurrección"
+},
+{
+"start": 23906,
+"end": 23912,
+"title": "El gran Mandamiento"
+},
+{
+"start": 23913,
+"end": 23918,
+"title": "¿De quién es hijo el Cristo?"
+},
+{
+"start": 23919,
+"end": 23930,
+"title": "Contra escribas y fariseos"
+},
+{
+"start": 23931,
+"end": 23954,
+"title": "Ayes contra escribas y fariseos"
+},
+{
+"start": 23955,
+"end": 23957,
+"title": "Queja contra Jerusalén"
+},
+{
+"start": 23958,
+"end": 23959,
+"title": "Destrucción del Templo"
+},
+{
+"start": 23960,
+"end": 23985,
+"title": "Señales para antes del fin"
+},
+{
+"start": 23986,
+"end": 24008,
+"title": "La venida del Hijo del Hombre"
+},
+{
+"start": 24009,
+"end": 24021,
+"title": "Las diez vírgenes"
+},
+{
+"start": 24022,
+"end": 24038,
+"title": "Reparto de talentos"
+},
+{
+"start": 24039,
+"end": 24054,
+"title": "Juicio a las naciones"
+},
+{
+"start": 24055,
+"end": 24059,
+"title": "El complot"
+},
+{
+"start": 24060,
+"end": 24067,
+"title": "Unción en Betania"
+},
+{
+"start": 24068,
+"end": 24070,
+"title": "30 piezas de plata"
+},
+{
+"start": 24071,
+"end": 24084,
+"title": "Institución de la Cena del Señor"
+},
+{
+"start": 24085,
+"end": 24087,
+"title": "Predicha la conturbación de los discípulos"
+},
+{
+"start": 24088,
+"end": 24089,
+"title": "Predicha la negación de Pedro"
+},
+{
+"start": 24090,
+"end": 24100,
+"title": "Conversación con Dios en Getsemaní"
+},
+{
+"start": 24101,
+"end": 24110,
+"title": "El arresto del Señor Jesús"
+},
+{
+"start": 24111,
+"end": 24122,
+"title": "Ante el Tribunal Supremo"
+},
+{
+"start": 24123,
+"end": 24129,
+"title": "La negación de Pedro"
+},
+{
+"start": 24130,
+"end": 24131,
+"title": "Ante Pilato"
+},
+{
+"start": 24132,
+"end": 24139,
+"title": "Muerte de Judas"
+},
+{
+"start": 24140,
+"end": 24143,
+"title": "El Rey de los judíos"
+},
+{
+"start": 24144,
+"end": 24159,
+"title": "La sentencia"
+},
+{
+"start": 24160,
+"end": 24185,
+"title": "El Gólgota"
+},
+{
+"start": 24186,
+"end": 24190,
+"title": "La sepultura de Jesús"
+},
+{
+"start": 24191,
+"end": 24195,
+"title": "La guardia ante la tumba"
+},
+{
+"start": 24196,
+"end": 24205,
+"title": "Resurrección de Cristo"
+},
+{
+"start": 24206,
+"end": 24210,
+"title": "El informe de la guardia"
+},
+{
+"start": 24211,
+"end": 24215,
+"title": "La gran comisión"
+},
+{
+"start": 24216,
+"end": 24223,
+"title": "El precursor"
+},
+{
+"start": 24224,
+"end": 24226,
+"title": "Bautismo de Jesús"
+},
+{
+"start": 24227,
+"end": 24228,
+"title": "La tentación al Señor Jesús"
+},
+{
+"start": 24229,
+"end": 24230,
+"title": "Ministerio en Galilea"
+},
+{
+"start": 24231,
+"end": 24235,
+"title": "Primeros discípulos"
+},
+{
+"start": 24236,
+"end": 24243,
+"title": "En Cafarnaúm"
+},
+{
+"start": 24244,
+"end": 24246,
+"title": "La suegra de Pedro"
+},
+{
+"start": 24247,
+"end": 24249,
+"title": "Muchas sanidades"
+},
+{
+"start": 24250,
+"end": 24254,
+"title": "Viaje por Galilea"
+},
+{
+"start": 24255,
+"end": 24260,
+"title": "Un leproso"
+},
+{
+"start": 24261,
+"end": 24272,
+"title": "Autoridad para perdonar"
+},
+{
+"start": 24273,
+"end": 24277,
+"title": "El publicano Leví"
+},
+{
+"start": 24278,
+"end": 24282,
+"title": "Sobre el ayuno"
+},
+{
+"start": 24283,
+"end": 24288,
+"title": "El Señor del sábado"
+},
+{
+"start": 24289,
+"end": 24294,
+"title": "¿Es lícito hacer bien o mal?"
+},
+{
+"start": 24295,
+"end": 24300,
+"title": "Una multitud a la orilla del mar"
+},
+{
+"start": 24301,
+"end": 24307,
+"title": "Los 12 apóstoles"
+},
+{
+"start": 24308,
+"end": 24318,
+"title": "Lo imperdonable"
+},
+{
+"start": 24319,
+"end": 24323,
+"title": "La verdadera familia"
+},
+{
+"start": 24324,
+"end": 24332,
+"title": "El sembrador"
+},
+{
+"start": 24333,
+"end": 24335,
+"title": "El propósito de las parábolas"
+},
+{
+"start": 24336,
+"end": 24343,
+"title": "Significado de la parábola"
+},
+{
+"start": 24344,
+"end": 24348,
+"title": "Manifestación de lo oculto"
+},
+{
+"start": 24349,
+"end": 24352,
+"title": "Crecimiento de la semilla"
+},
+{
+"start": 24353,
+"end": 24355,
+"title": "La semilla de mostaza"
+},
+{
+"start": 24356,
+"end": 24357,
+"title": "Función de las parábolas"
+},
+{
+"start": 24358,
+"end": 24364,
+"title": "Una tempestad"
+},
+{
+"start": 24365,
+"end": 24384,
+"title": "Un endemoniado geraseno"
+},
+{
+"start": 24385,
+"end": 24388,
+"title": "La hija de Jairo"
+},
+{
+"start": 24389,
+"end": 24398,
+"title": "Una mujer con flujo de sangre"
+},
+{
+"start": 24399,
+"end": 24407,
+"title": "Sanidad de la hija de Jairo"
+},
+{
+"start": 24408,
+"end": 24413,
+"title": "Rechazado en Nazaret"
+},
+{
+"start": 24414,
+"end": 24420,
+"title": "Misión de los 12 apóstoles"
+},
+{
+"start": 24421,
+"end": 24436,
+"title": "Preocupación de Herodes"
+},
+{
+"start": 24437,
+"end": 24451,
+"title": "Multiplicación de panes y peces"
+},
+{
+"start": 24452,
+"end": 24459,
+"title": "Sobre el mar"
+},
+{
+"start": 24460,
+"end": 24463,
+"title": "Sanidades en Genesaret"
+},
+{
+"start": 24464,
+"end": 24476,
+"title": "Tradición de los ancianos"
+},
+{
+"start": 24477,
+"end": 24486,
+"title": "Lo que contamina"
+},
+{
+"start": 24487,
+"end": 24493,
+"title": "Fe de una extranjera"
+},
+{
+"start": 24494,
+"end": 24500,
+"title": "Sanidad a un sordomudo"
+},
+{
+"start": 24501,
+"end": 24510,
+"title": "Segunda multiplicación de panes y peces"
+},
+{
+"start": 24511,
+"end": 24513,
+"title": "Petición de una señal"
+},
+{
+"start": 24514,
+"end": 24521,
+"title": "La levadura"
+},
+{
+"start": 24522,
+"end": 24526,
+"title": "Una sanidad fuera de Betsaida"
+},
+{
+"start": 24527,
+"end": 24530,
+"title": "Confesión de Pedro"
+},
+{
+"start": 24531,
+"end": 24538,
+"title": "Predicción de su muerte y resurrección"
+},
+{
+"start": 24539,
+"end": 24546,
+"title": "La transfiguración"
+},
+{
+"start": 24547,
+"end": 24551,
+"title": "Juan el Bautista como representante de Elías"
+},
+{
+"start": 24552,
+"end": 24567,
+"title": "Liberación para un endemoniado"
+},
+{
+"start": 24568,
+"end": 24570,
+"title": "Segunda predicción de su muerte y resurrección"
+},
+{
+"start": 24571,
+"end": 24575,
+"title": "¿Quién es el mayor?"
+},
+{
+"start": 24576,
+"end": 24579,
+"title": "Con Él o contra Él"
+},
+{
+"start": 24580,
+"end": 24588,
+"title": "Ocasiones de tropezar"
+},
+{
+"start": 24589,
+"end": 24600,
+"title": "Sobre el divorcio"
+},
+{
+"start": 24601,
+"end": 24604,
+"title": "Bendición a los niños"
+},
+{
+"start": 24605,
+"end": 24610,
+"title": "El joven rico"
+},
+{
+"start": 24611,
+"end": 24619,
+"title": "Peligro de las riquezas"
+},
+{
+"start": 24620,
+"end": 24622,
+"title": "Tercera predicción de su muerte y resurrección"
+},
+{
+"start": 24623,
+"end": 24633,
+"title": "Petición de Jacobo y Juan"
+},
+{
+"start": 24634,
+"end": 24640,
+"title": "Salida de Jericó"
+},
+{
+"start": 24641,
+"end": 24650,
+"title": "Cristo en Jerusalén"
+},
+{
+"start": 24651,
+"end": 24651,
+"title": "Entrada de Jesús al Santuario"
+},
+{
+"start": 24652,
+"end": 24654,
+"title": "Una higuera estéril"
+},
+{
+"start": 24655,
+"end": 24659,
+"title": "Purificación del Templo"
+},
+{
+"start": 24660,
+"end": 24666,
+"title": "La higuera seca"
+},
+{
+"start": 24667,
+"end": 24673,
+"title": "¿Con qué autoridad?"
+},
+{
+"start": 24674,
+"end": 24685,
+"title": "Los labradores perversos"
+},
+{
+"start": 24686,
+"end": 24690,
+"title": "Lo de Dios y lo de César"
+},
+{
+"start": 24691,
+"end": 24700,
+"title": "Sobre la resurrección"
+},
+{
+"start": 24701,
+"end": 24707,
+"title": "El Mandamiento supremo"
+},
+{
+"start": 24708,
+"end": 24710,
+"title": "¿Quién es el Cristo?"
+},
+{
+"start": 24711,
+"end": 24713,
+"title": "Contra los líderes"
+},
+{
+"start": 24714,
+"end": 24717,
+"title": "Ofrenda de una viuda"
+},
+{
+"start": 24718,
+"end": 24719,
+"title": "Decreto sobre la destrucción del Templo"
+},
+{
+"start": 24720,
+"end": 24740,
+"title": "Señales para antes del fin"
+},
+{
+"start": 24741,
+"end": 24754,
+"title": "Segunda venida del Hijo del Hombre"
+},
+{
+"start": 24755,
+"end": 24756,
+"title": "El complot"
+},
+{
+"start": 24757,
+"end": 24763,
+"title": "La unción en Betania"
+},
+{
+"start": 24764,
+"end": 24765,
+"title": "La traición"
+},
+{
+"start": 24766,
+"end": 24775,
+"title": "La Pascua"
+},
+{
+"start": 24776,
+"end": 24780,
+"title": "La cena del Señor"
+},
+{
+"start": 24781,
+"end": 24785,
+"title": "Anuncio de la negación de Pedro"
+},
+{
+"start": 24786,
+"end": 24796,
+"title": "Entrada en Getsemaní"
+},
+{
+"start": 24797,
+"end": 24806,
+"title": "El arresto del Señor Jesús"
+},
+{
+"start": 24807,
+"end": 24819,
+"title": "Ante el Tribunal Supremo de los judíos"
+},
+{
+"start": 24820,
+"end": 24826,
+"title": "La negación de Pedro"
+},
+{
+"start": 24827,
+"end": 24831,
+"title": "Jesús ante Pilato"
+},
+{
+"start": 24832,
+"end": 24841,
+"title": "Barrabás"
+},
+{
+"start": 24842,
+"end": 24847,
+"title": "El escarnio"
+},
+{
+"start": 24848,
+"end": 24858,
+"title": "La crucifixión"
+},
+{
+"start": 24859,
+"end": 24867,
+"title": "Muerte del Señor Jesús"
+},
+{
+"start": 24868,
+"end": 24873,
+"title": "El sepulcro"
+},
+{
+"start": 24874,
+"end": 24893,
+"title": "La resurrección del Señor Jesús"
+},
+{
+"start": 24894,
+"end": 24897,
+"title": "Introducción"
+},
+{
+"start": 24898,
+"end": 24918,
+"title": "Anuncio del nacimiento de Juan el Bautista"
+},
+{
+"start": 24919,
+"end": 24931,
+"title": "Anuncio del nacimiento de Jesús"
+},
+{
+"start": 24932,
+"end": 24949,
+"title": "El misterio de la piedad"
+},
+{
+"start": 24950,
+"end": 24973,
+"title": "Nacimiento de Juan el Bautista"
+},
+{
+"start": 24974,
+"end": 24980,
+"title": "La Natividad"
+},
+{
+"start": 24981,
+"end": 24994,
+"title": "Visto por los ángeles"
+},
+{
+"start": 24995,
+"end": 24997,
+"title": "La presentación"
+},
+{
+"start": 24998,
+"end": 25008,
+"title": "Simeón"
+},
+{
+"start": 25009,
+"end": 25011,
+"title": "Ana"
+},
+{
+"start": 25012,
+"end": 25025,
+"title": "Regreso a Nazaret"
+},
+{
+"start": 25026,
+"end": 25045,
+"title": "Ministerio de Juan el Bautista"
+},
+{
+"start": 25046,
+"end": 25047,
+"title": "El bautismo"
+},
+{
+"start": 25048,
+"end": 25063,
+"title": "La genealogía"
+},
+{
+"start": 25064,
+"end": 25076,
+"title": "La tentación"
+},
+{
+"start": 25077,
+"end": 25078,
+"title": "El regreso a Galilea"
+},
+{
+"start": 25079,
+"end": 25093,
+"title": "En Nazaret"
+},
+{
+"start": 25094,
+"end": 25100,
+"title": "En Cafarnaúm"
+},
+{
+"start": 25101,
+"end": 25102,
+"title": "La suegra de Pedro"
+},
+{
+"start": 25103,
+"end": 25107,
+"title": "Sanidades al ocultarse el sol"
+},
+{
+"start": 25108,
+"end": 25118,
+"title": "La pesca milagrosa"
+},
+{
+"start": 25119,
+"end": 25123,
+"title": "Sanidad de un leproso"
+},
+{
+"start": 25124,
+"end": 25133,
+"title": "Sanidad de un paralítico"
+},
+{
+"start": 25134,
+"end": 25139,
+"title": "El publicano Leví"
+},
+{
+"start": 25140,
+"end": 25146,
+"title": "Vino añejo y vino nuevo"
+},
+{
+"start": 25147,
+"end": 25151,
+"title": "Señor del sábado"
+},
+{
+"start": 25152,
+"end": 25157,
+"title": "Restauración de una mano paralizada"
+},
+{
+"start": 25158,
+"end": 25162,
+"title": "12 apóstoles"
+},
+{
+"start": 25163,
+"end": 25165,
+"title": "Enseñanzas y sanidades"
+},
+{
+"start": 25166,
+"end": 25169,
+"title": "Los inmensamente felices"
+},
+{
+"start": 25170,
+"end": 25172,
+"title": "Ayes"
+},
+{
+"start": 25173,
+"end": 25177,
+"title": "La regla de oro"
+},
+{
+"start": 25178,
+"end": 25182,
+"title": "El amor verdadero"
+},
+{
+"start": 25183,
+"end": 25188,
+"title": "La inconveniencia de juzgar"
+},
+{
+"start": 25189,
+"end": 25191,
+"title": "Reconocimiento por el fruto"
+},
+{
+"start": 25192,
+"end": 25195,
+"title": "Los dos cimientos"
+},
+{
+"start": 25196,
+"end": 25205,
+"title": "El esclavo de un centurión"
+},
+{
+"start": 25206,
+"end": 25212,
+"title": "Una viuda de Naín"
+},
+{
+"start": 25213,
+"end": 25218,
+"title": "Pregunta de Juan el Bautista"
+},
+{
+"start": 25219,
+"end": 25230,
+"title": "El profeta más grande"
+},
+{
+"start": 25231,
+"end": 25245,
+"title": "Un fariseo y una pecadora"
+},
+{
+"start": 25246,
+"end": 25248,
+"title": "Unas siervas del Señor"
+},
+{
+"start": 25249,
+"end": 25260,
+"title": "Parábola del sembrador"
+},
+{
+"start": 25261,
+"end": 25263,
+"title": "La imposibilidad de ocultar cosas"
+},
+{
+"start": 25264,
+"end": 25266,
+"title": "La verdadera familia de Jesús"
+},
+{
+"start": 25267,
+"end": 25270,
+"title": "Una tempestad"
+},
+{
+"start": 25271,
+"end": 25284,
+"title": "Un endemoniado geraseno"
+},
+{
+"start": 25285,
+"end": 25287,
+"title": "La hija de Jairo"
+},
+{
+"start": 25288,
+"end": 25301,
+"title": "Una mujer con flujo de sangre"
+},
+{
+"start": 25302,
+"end": 25307,
+"title": "Ministerio de los apóstoles"
+},
+{
+"start": 25308,
+"end": 25310,
+"title": "Confusión de Herodes"
+},
+{
+"start": 25311,
+"end": 25318,
+"title": "Una multiplicación de panes y peces"
+},
+{
+"start": 25319,
+"end": 25321,
+"title": "Confesión de Pedro"
+},
+{
+"start": 25322,
+"end": 25327,
+"title": "Un anuncio de su muerte y resurrección"
+},
+{
+"start": 25328,
+"end": 25337,
+"title": "Transfiguración"
+},
+{
+"start": 25338,
+"end": 25344,
+"title": "Liberación de un endemoniado"
+},
+{
+"start": 25345,
+"end": 25346,
+"title": "Otro anuncio de su muerte"
+},
+{
+"start": 25347,
+"end": 25349,
+"title": "El más grande"
+},
+{
+"start": 25350,
+"end": 25351,
+"title": "Otro que echaba fuera demonios"
+},
+{
+"start": 25352,
+"end": 25363,
+"title": "El paso por Samaria"
+},
+{
+"start": 25364,
+"end": 25375,
+"title": "70 enviados"
+},
+{
+"start": 25376,
+"end": 25379,
+"title": "Maldiciones para Corazín, Betsaida y Cafarnaúm"
+},
+{
+"start": 25380,
+"end": 25383,
+"title": "Regreso de los 70"
+},
+{
+"start": 25384,
+"end": 25387,
+"title": "Alabanza por los niños"
+},
+{
+"start": 25388,
+"end": 25400,
+"title": "Relato sobre el buen samaritano"
+},
+{
+"start": 25401,
+"end": 25405,
+"title": "En casa de Marta y María"
+},
+{
+"start": 25406,
+"end": 25418,
+"title": "Cómo hablar con Dios"
+},
+{
+"start": 25419,
+"end": 25428,
+"title": "La casa dividida"
+},
+{
+"start": 25429,
+"end": 25431,
+"title": "Lo que hace el espíritu impuro"
+},
+{
+"start": 25432,
+"end": 25433,
+"title": "Quiénes son inmensamente felices"
+},
+{
+"start": 25434,
+"end": 25437,
+"title": "Demanda de una señal"
+},
+{
+"start": 25438,
+"end": 25441,
+"title": "Ojo bueno y ojo malo"
+},
+{
+"start": 25442,
+"end": 25459,
+"title": "Censura a escribas y fariseos"
+},
+{
+"start": 25460,
+"end": 25462,
+"title": "La hipocresía de los fariseos"
+},
+{
+"start": 25463,
+"end": 25466,
+"title": "Un verdadero temor"
+},
+{
+"start": 25467,
+"end": 25471,
+"title": "La blasfemia contra el Espíritu Santo"
+},
+{
+"start": 25472,
+"end": 25474,
+"title": "Jesús, Juez o Partidor"
+},
+{
+"start": 25475,
+"end": 25480,
+"title": "Parábola del insensato"
+},
+{
+"start": 25481,
+"end": 25493,
+"title": "Contra la preocupación por la vida"
+},
+{
+"start": 25494,
+"end": 25507,
+"title": "Inmensa felicidad para el que vela"
+},
+{
+"start": 25508,
+"end": 25512,
+"title": "Un objetivo de la primera venida de Cristo: la división"
+},
+{
+"start": 25513,
+"end": 25515,
+"title": "Reconocimiento del tiempo"
+},
+{
+"start": 25516,
+"end": 25518,
+"title": "Reconciliación con el adversario"
+},
+{
+"start": 25519,
+"end": 25523,
+"title": "El cambio de mente"
+},
+{
+"start": 25524,
+"end": 25527,
+"title": "Una higuera estéril"
+},
+{
+"start": 25528,
+"end": 25535,
+"title": "Sanidad en un sábado"
+},
+{
+"start": 25536,
+"end": 25537,
+"title": "Como un grano de mostaza"
+},
+{
+"start": 25538,
+"end": 25539,
+"title": "La levadura"
+},
+{
+"start": 25540,
+"end": 25548,
+"title": "Puerta angosta"
+},
+{
+"start": 25549,
+"end": 25553,
+"title": "Queja contra Jerusalén"
+},
+{
+"start": 25554,
+"end": 25559,
+"title": "Sanidad en sábado"
+},
+{
+"start": 25560,
+"end": 25564,
+"title": "Los primeros puestos"
+},
+{
+"start": 25565,
+"end": 25567,
+"title": "A quiénes se debe invitar"
+},
+{
+"start": 25568,
+"end": 25577,
+"title": "Una gran cena"
+},
+{
+"start": 25578,
+"end": 25586,
+"title": "Condiciones para ser discípulo de Cristo"
+},
+{
+"start": 25587,
+"end": 25588,
+"title": "Una comparación con la sal"
+},
+{
+"start": 25589,
+"end": 25595,
+"title": "La oveja perdida"
+},
+{
+"start": 25596,
+"end": 25598,
+"title": "Una dracma perdida"
+},
+{
+"start": 25599,
+"end": 25609,
+"title": "Un hijo menor perdido"
+},
+{
+"start": 25610,
+"end": 25612,
+"title": "Celebración del rescate de un hijo"
+},
+{
+"start": 25613,
+"end": 25620,
+"title": "Un hijo mayor perdido"
+},
+{
+"start": 25621,
+"end": 25627,
+"title": "El mayordomo de la injusticia"
+},
+{
+"start": 25628,
+"end": 25632,
+"title": "La riqueza de la injusticia"
+},
+{
+"start": 25633,
+"end": 25635,
+"title": "Dios y la riqueza injusta"
+},
+{
+"start": 25636,
+"end": 25637,
+"title": "La Ley y el reino"
+},
+{
+"start": 25638,
+"end": 25638,
+"title": "Repudio y adulterio"
+},
+{
+"start": 25639,
+"end": 25651,
+"title": "Un rico y un mendigo"
+},
+{
+"start": 25652,
+"end": 25655,
+"title": "Las conturbaciones"
+},
+{
+"start": 25656,
+"end": 25657,
+"title": "La dimensión de la fe"
+},
+{
+"start": 25658,
+"end": 25661,
+"title": "Esclavos inútiles"
+},
+{
+"start": 25662,
+"end": 25670,
+"title": "Diez leprosos"
+},
+{
+"start": 25671,
+"end": 25672,
+"title": "La venida del reino"
+},
+{
+"start": 25673,
+"end": 25676,
+"title": "Como el relámpago"
+},
+{
+"start": 25677,
+"end": 25684,
+"title": "Como en los días de Noé y de Lot"
+},
+{
+"start": 25685,
+"end": 25688,
+"title": "Uno tomado y otro dejado"
+},
+{
+"start": 25689,
+"end": 25696,
+"title": "Un juez injusto y una viuda"
+},
+{
+"start": 25697,
+"end": 25702,
+"title": "Un fariseo y un publicano"
+},
+{
+"start": 25703,
+"end": 25705,
+"title": "Presentación de los niños"
+},
+{
+"start": 25706,
+"end": 25718,
+"title": "Dificultad de los ricos"
+},
+{
+"start": 25719,
+"end": 25722,
+"title": "Tercera predicción de su muerte y resurrección"
+},
+{
+"start": 25723,
+"end": 25731,
+"title": "Un ciego cerca de Jericó"
+},
+{
+"start": 25732,
+"end": 25741,
+"title": "El publicano Zaqueo"
+},
+{
+"start": 25742,
+"end": 25759,
+"title": "Parábola de las diez minas"
+},
+{
+"start": 25760,
+"end": 25775,
+"title": "Llegada a Jerusalén"
+},
+{
+"start": 25776,
+"end": 25779,
+"title": "Entrada al Templo"
+},
+{
+"start": 25780,
+"end": 25787,
+"title": "Su autoridad"
+},
+{
+"start": 25788,
+"end": 25797,
+"title": "Unos labradores perversos"
+},
+{
+"start": 25798,
+"end": 25805,
+"title": "Lo de Dios y lo de César"
+},
+{
+"start": 25806,
+"end": 25819,
+"title": "Pregunta de los saduceos"
+},
+{
+"start": 25820,
+"end": 25823,
+"title": "¿De quién es Hijo?"
+},
+{
+"start": 25824,
+"end": 25827,
+"title": "Cuidado con los escribas"
+},
+{
+"start": 25828,
+"end": 25830,
+"title": "La ofrenda de una viuda"
+},
+{
+"start": 25831,
+"end": 25832,
+"title": "Decreto sobre el Templo"
+},
+{
+"start": 25833,
+"end": 25837,
+"title": "Señales"
+},
+{
+"start": 25838,
+"end": 25845,
+"title": "Persecuciones"
+},
+{
+"start": 25846,
+"end": 25850,
+"title": "La destrucción de Jerusalén"
+},
+{
+"start": 25851,
+"end": 25864,
+"title": "La venida del Hijo del Hombre"
+},
+{
+"start": 25865,
+"end": 25870,
+"title": "Una confabulación"
+},
+{
+"start": 25871,
+"end": 25882,
+"title": "Celebración de la Pascua"
+},
+{
+"start": 25883,
+"end": 25887,
+"title": "Origen de la Cena del Señor"
+},
+{
+"start": 25888,
+"end": 25894,
+"title": "El mayor"
+},
+{
+"start": 25895,
+"end": 25898,
+"title": "Anuncio sobre la negación de Pedro"
+},
+{
+"start": 25899,
+"end": 25902,
+"title": "Las armas"
+},
+{
+"start": 25903,
+"end": 25910,
+"title": "Conversación con Dios en Getsemaní"
+},
+{
+"start": 25911,
+"end": 25917,
+"title": "El arresto del Señor Jesús"
+},
+{
+"start": 25918,
+"end": 25926,
+"title": "La negación de Pedro"
+},
+{
+"start": 25927,
+"end": 25929,
+"title": "Jesús ridiculizado y golpeado"
+},
+{
+"start": 25930,
+"end": 25935,
+"title": "Presentado al Tribunal Supremo de los judíos"
+},
+{
+"start": 25936,
+"end": 25940,
+"title": "El Señor Jesús ante Pilato"
+},
+{
+"start": 25941,
+"end": 25947,
+"title": "Llevado ante Herodes"
+},
+{
+"start": 25948,
+"end": 25960,
+"title": "El juicio y la sentencia"
+},
+{
+"start": 25961,
+"end": 25973,
+"title": "La crucifixión"
+},
+{
+"start": 25974,
+"end": 25978,
+"title": "Los dos malhechores"
+},
+{
+"start": 25979,
+"end": 25984,
+"title": "Muerte del Señor Jesús"
+},
+{
+"start": 25985,
+"end": 25991,
+"title": "Sepultura del Señor Jesús"
+},
+{
+"start": 25992,
+"end": 26003,
+"title": "Resurrección del Señor Jesús"
+},
+{
+"start": 26004,
+"end": 26026,
+"title": "Una caminata hacia Emaús"
+},
+{
+"start": 26027,
+"end": 26040,
+"title": "Aparición de Jesús"
+},
+{
+"start": 26041,
+"end": 26044,
+"title": "Ascensión de nuestro Señor"
+},
+{
+"start": 26045,
+"end": 26062,
+"title": "El Verbo"
+},
+{
+"start": 26063,
+"end": 26072,
+"title": "Testimonio de Juan el Bautista"
+},
+{
+"start": 26073,
+"end": 26078,
+"title": "El Cordero de Dios"
+},
+{
+"start": 26079,
+"end": 26086,
+"title": "En busca de discípulos"
+},
+{
+"start": 26087,
+"end": 26095,
+"title": "Felipe y Natanael"
+},
+{
+"start": 26096,
+"end": 26107,
+"title": "Una boda en Caná de Galilea"
+},
+{
+"start": 26108,
+"end": 26120,
+"title": "Limpieza del Templo"
+},
+{
+"start": 26121,
+"end": 26135,
+"title": "Nicodemo"
+},
+{
+"start": 26136,
+"end": 26141,
+"title": "El amor de Dios"
+},
+{
+"start": 26142,
+"end": 26162,
+"title": "El ministerio de bautizar"
+},
+{
+"start": 26163,
+"end": 26198,
+"title": "Jesús y una samaritana"
+},
+{
+"start": 26199,
+"end": 26210,
+"title": "Sanidad para un niño"
+},
+{
+"start": 26211,
+"end": 26228,
+"title": "Sanidad de un paralítico en Betzata"
+},
+{
+"start": 26229,
+"end": 26235,
+"title": "Igualdad del Hijo con el Padre"
+},
+{
+"start": 26236,
+"end": 26257,
+"title": "Vida del Padre y del Hijo"
+},
+{
+"start": 26258,
+"end": 26272,
+"title": "Alimentación para una multitud"
+},
+{
+"start": 26273,
+"end": 26278,
+"title": "Caminata sobre el mar de Galilea"
+},
+{
+"start": 26279,
+"end": 26281,
+"title": "En busca de Jesús"
+},
+{
+"start": 26282,
+"end": 26316,
+"title": "Pan de Vida"
+},
+{
+"start": 26317,
+"end": 26328,
+"title": "Palabras de Vida eterna"
+},
+{
+"start": 26329,
+"end": 26337,
+"title": "Incredulidad de los hermanos de Jesús"
+},
+{
+"start": 26338,
+"end": 26364,
+"title": "La fiesta del Tabernáculo"
+},
+{
+"start": 26365,
+"end": 26367,
+"title": "Abundante agua viva"
+},
+{
+"start": 26368,
+"end": 26370,
+"title": "División entre la multitud"
+},
+{
+"start": 26371,
+"end": 26381,
+"title": "Incapacidad de los alguaciles"
+},
+{
+"start": 26382,
+"end": 26401,
+"title": "La Luz del mundo"
+},
+{
+"start": 26402,
+"end": 26411,
+"title": "Relación del pecado con la muerte"
+},
+{
+"start": 26412,
+"end": 26419,
+"title": "La libertad"
+},
+{
+"start": 26420,
+"end": 26428,
+"title": "Hijos del diablo"
+},
+{
+"start": 26429,
+"end": 26440,
+"title": "Preexistencia de Cristo"
+},
+{
+"start": 26441,
+"end": 26447,
+"title": "Un ciego de nacimiento"
+},
+{
+"start": 26448,
+"end": 26474,
+"title": "División entre judíos"
+},
+{
+"start": 26475,
+"end": 26481,
+"title": "Ciegos espirituales"
+},
+{
+"start": 26482,
+"end": 26487,
+"title": "Alegoría sobre el redil"
+},
+{
+"start": 26488,
+"end": 26491,
+"title": "La única Puerta de las ovejas"
+},
+{
+"start": 26492,
+"end": 26499,
+"title": "El excelente Pastor"
+},
+{
+"start": 26500,
+"end": 26502,
+"title": "Otra división entre los judíos"
+},
+{
+"start": 26503,
+"end": 26524,
+"title": "La fiesta de La Dedicación"
+},
+{
+"start": 26525,
+"end": 26539,
+"title": "Muerte de Lázaro"
+},
+{
+"start": 26540,
+"end": 26550,
+"title": "Jesús, la Resurrección y la Vida"
+},
+{
+"start": 26551,
+"end": 26560,
+"title": "Lágrimas del Señor Jesús"
+},
+{
+"start": 26561,
+"end": 26568,
+"title": "Resurrección de Lázaro"
+},
+{
+"start": 26569,
+"end": 26580,
+"title": "Complot para matar a Jesús"
+},
+{
+"start": 26581,
+"end": 26589,
+"title": "Unción en Betania"
+},
+{
+"start": 26590,
+"end": 26591,
+"title": "Complot para matar a Lázaro"
+},
+{
+"start": 26592,
+"end": 26599,
+"title": "Entrada a Jerusalén"
+},
+{
+"start": 26600,
+"end": 26606,
+"title": "Consulta de unos griegos"
+},
+{
+"start": 26607,
+"end": 26616,
+"title": "Anuncio de la muerte de Jesús"
+},
+{
+"start": 26617,
+"end": 26623,
+"title": "Incredulidad de los oyentes"
+},
+{
+"start": 26624,
+"end": 26630,
+"title": "Quién juzga"
+},
+{
+"start": 26631,
+"end": 26650,
+"title": "Lavamiento de pies"
+},
+{
+"start": 26651,
+"end": 26660,
+"title": "Anuncio de la traición de Judas"
+},
+{
+"start": 26661,
+"end": 26665,
+"title": "Un Mandamiento nuevo"
+},
+{
+"start": 26666,
+"end": 26668,
+"title": "Advertencia sobre la negación de Pedro"
+},
+{
+"start": 26669,
+"end": 26682,
+"title": "Camino, Verdad y Vida"
+},
+{
+"start": 26683,
+"end": 26699,
+"title": "Otro Intercesor"
+},
+{
+"start": 26700,
+"end": 26716,
+"title": "La Vid y las ramas"
+},
+{
+"start": 26717,
+"end": 26724,
+"title": "El aborrecimiento del mundo"
+},
+{
+"start": 26725,
+"end": 26741,
+"title": "El trabajo del Espíritu Santo"
+},
+{
+"start": 26742,
+"end": 26750,
+"title": "De la tristeza al gozo"
+},
+{
+"start": 26751,
+"end": 26759,
+"title": "El Triunfador"
+},
+{
+"start": 26760,
+"end": 26785,
+"title": "Intercesión del Señor Jesús"
+},
+{
+"start": 26786,
+"end": 26796,
+"title": "Arresto del Señor Jesús"
+},
+{
+"start": 26797,
+"end": 26803,
+"title": "Ante el sumo sacerdote"
+},
+{
+"start": 26804,
+"end": 26809,
+"title": "Preguntas de Anás"
+},
+{
+"start": 26810,
+"end": 26812,
+"title": "Segunda negación de Pedro"
+},
+{
+"start": 26813,
+"end": 26825,
+"title": "Acusación ante Pilato"
+},
+{
+"start": 26826,
+"end": 26840,
+"title": "Despreciado y desechado"
+},
+{
+"start": 26841,
+"end": 26852,
+"title": "Crucifixión"
+},
+{
+"start": 26853,
+"end": 26855,
+"title": "Muerte del Señor Jesús"
+},
+{
+"start": 26856,
+"end": 26862,
+"title": "Sangre y agua"
+},
+{
+"start": 26863,
+"end": 26867,
+"title": "Sepultura del cuerpo de Jesús"
+},
+{
+"start": 26868,
+"end": 26877,
+"title": "¡Resurrección!"
+},
+{
+"start": 26878,
+"end": 26885,
+"title": "Sorpresa para María"
+},
+{
+"start": 26886,
+"end": 26890,
+"title": "Aparición de Jesús a los discípulos"
+},
+{
+"start": 26891,
+"end": 26896,
+"title": "Ausencia de Tomás"
+},
+{
+"start": 26897,
+"end": 26898,
+"title": "Propósito del libro"
+},
+{
+"start": 26899,
+"end": 26912,
+"title": "Una gran pesca"
+},
+{
+"start": 26913,
+"end": 26917,
+"title": "Conversación con Pedro"
+},
+{
+"start": 26918,
+"end": 26923,
+"title": "Destino del discípulo amado"
+},
+{
+"start": 26924,
+"end": 26928,
+"title": "La promesa del Padre"
+},
+{
+"start": 26929,
+"end": 26934,
+"title": "Ascensión del Señor Jesús"
+},
+{
+"start": 26935,
+"end": 26949,
+"title": "Supuesto sucesor de Judas"
+},
+{
+"start": 26950,
+"end": 26962,
+"title": "Día de Pentecostés"
+},
+{
+"start": 26963,
+"end": 26985,
+"title": "Primer mensaje de Pedro"
+},
+{
+"start": 26986,
+"end": 26996,
+"title": "Los primeros convertidos"
+},
+{
+"start": 26997,
+"end": 27006,
+"title": "Curación para un cojo"
+},
+{
+"start": 27007,
+"end": 27022,
+"title": "Segundo mensaje de Pedro"
+},
+{
+"start": 27023,
+"end": 27044,
+"title": "Pedro y Juan ante el Tribunal Supremo"
+},
+{
+"start": 27045,
+"end": 27053,
+"title": "El poder de la conversación con Dios"
+},
+{
+"start": 27054,
+"end": 27057,
+"title": "Prácticas de los primeros creyentes"
+},
+{
+"start": 27058,
+"end": 27059,
+"title": "Bernabé"
+},
+{
+"start": 27060,
+"end": 27070,
+"title": "Ananías y Safira"
+},
+{
+"start": 27071,
+"end": 27075,
+"title": "Milagros y prodigios"
+},
+{
+"start": 27076,
+"end": 27092,
+"title": "Oposición contra Pedro y Juan"
+},
+{
+"start": 27093,
+"end": 27101,
+"title": "Intervención de Gamaliel"
+},
+{
+"start": 27102,
+"end": 27108,
+"title": "Primeros diáconos"
+},
+{
+"start": 27109,
+"end": 27116,
+"title": "Ministerio de Esteban"
+},
+{
+"start": 27117,
+"end": 27169,
+"title": "Declaración de Esteban"
+},
+{
+"start": 27170,
+"end": 27176,
+"title": "El martirio del diácono Esteban"
+},
+{
+"start": 27177,
+"end": 27180,
+"title": "Persecución de Saulo"
+},
+{
+"start": 27181,
+"end": 27184,
+"title": "Llegada de las Buenas Noticias a Samaria"
+},
+{
+"start": 27185,
+"end": 27201,
+"title": "Simón el mago"
+},
+{
+"start": 27202,
+"end": 27216,
+"title": "El tesorero de la reina de Etiopía"
+},
+{
+"start": 27217,
+"end": 27235,
+"title": "Conversión del perseguidor"
+},
+{
+"start": 27236,
+"end": 27238,
+"title": "De perseguidor a defensor"
+},
+{
+"start": 27239,
+"end": 27241,
+"title": "De perseguidor a perseguido"
+},
+{
+"start": 27242,
+"end": 27246,
+"title": "Saulo con los discípulos en Jerusalén"
+},
+{
+"start": 27247,
+"end": 27247,
+"title": "Multiplicación de la iglesia"
+},
+{
+"start": 27248,
+"end": 27251,
+"title": "Sanidad de Eneas"
+},
+{
+"start": 27252,
+"end": 27259,
+"title": "Resurrección de la discípula Tabita"
+},
+{
+"start": 27260,
+"end": 27267,
+"title": "Cornelio"
+},
+{
+"start": 27268,
+"end": 27275,
+"title": "Asombrosa visión de Pedro"
+},
+{
+"start": 27276,
+"end": 27282,
+"title": "Propósito de la visión"
+},
+{
+"start": 27283,
+"end": 27307,
+"title": "Visita a Cornelio"
+},
+{
+"start": 27308,
+"end": 27325,
+"title": "Informe para Jerusalén"
+},
+{
+"start": 27326,
+"end": 27328,
+"title": "Gran iglesia en Antioquía de Siria"
+},
+{
+"start": 27329,
+"end": 27333,
+"title": "Envío de Bernabé a Antioquía"
+},
+{
+"start": 27334,
+"end": 27337,
+"title": "Ayuda a Jerusalén"
+},
+{
+"start": 27338,
+"end": 27339,
+"title": "Asesinato de Jacobo"
+},
+{
+"start": 27340,
+"end": 27356,
+"title": "Arresto de Pedro"
+},
+{
+"start": 27357,
+"end": 27362,
+"title": "El fin de Herodes"
+},
+{
+"start": 27363,
+"end": 27375,
+"title": "Inicio de la obra misionera"
+},
+{
+"start": 27376,
+"end": 27414,
+"title": "Predicación en Antioquía de Pisidia"
+},
+{
+"start": 27415,
+"end": 27421,
+"title": "Sucesos en Iconio"
+},
+{
+"start": 27422,
+"end": 27437,
+"title": "En Listra y Derbe"
+},
+{
+"start": 27438,
+"end": 27442,
+"title": "Regreso del primer viaje misionero"
+},
+{
+"start": 27443,
+"end": 27448,
+"title": "Concilio en Jerusalén"
+},
+{
+"start": 27449,
+"end": 27454,
+"title": "Pedro ante el concilio"
+},
+{
+"start": 27455,
+"end": 27463,
+"title": "Jacobo ante el Concilio"
+},
+{
+"start": 27464,
+"end": 27477,
+"title": "Misiva del Concilio a las iglesias"
+},
+{
+"start": 27478,
+"end": 27483,
+"title": "Desacuerdo entre Pablo y Bernabé"
+},
+{
+"start": 27484,
+"end": 27491,
+"title": "Timoteo en el ministerio"
+},
+{
+"start": 27492,
+"end": 27493,
+"title": "Visión para Pablo en Troas"
+},
+{
+"start": 27494,
+"end": 27498,
+"title": "Las Buenas Noticias en Europa"
+},
+{
+"start": 27499,
+"end": 27505,
+"title": "Pablo y Silas en la cárcel"
+},
+{
+"start": 27506,
+"end": 27523,
+"title": "En la cárcel de Filipos"
+},
+{
+"start": 27524,
+"end": 27532,
+"title": "Alboroto en Tesalónica"
+},
+{
+"start": 27533,
+"end": 27539,
+"title": "Las Buenas Noticias en Berea"
+},
+{
+"start": 27540,
+"end": 27557,
+"title": "Predicación en Atenas"
+},
+{
+"start": 27558,
+"end": 27568,
+"title": "La iglesia de Corinto"
+},
+{
+"start": 27569,
+"end": 27574,
+"title": "El procónsul Galión"
+},
+{
+"start": 27575,
+"end": 27580,
+"title": "Fin del segundo viaje misionero"
+},
+{
+"start": 27581,
+"end": 27585,
+"title": "Ministerio de Apolos"
+},
+{
+"start": 27586,
+"end": 27607,
+"title": "Las Buenas Noticias a Éfeso"
+},
+{
+"start": 27608,
+"end": 27626,
+"title": "Alboroto en Éfeso"
+},
+{
+"start": 27627,
+"end": 27632,
+"title": "Viaje a Macedonia y Grecia"
+},
+{
+"start": 27633,
+"end": 27638,
+"title": "La caída de Eutico"
+},
+{
+"start": 27639,
+"end": 27642,
+"title": "De Éfeso a Asón y a Mitilene"
+},
+{
+"start": 27643,
+"end": 27665,
+"title": "La despedida en Mileto"
+},
+{
+"start": 27666,
+"end": 27680,
+"title": "Hacia Jerusalén"
+},
+{
+"start": 27681,
+"end": 27690,
+"title": "Encuentro de Pablo con Jacobo"
+},
+{
+"start": 27691,
+"end": 27704,
+"title": "Arresto de Pablo"
+},
+{
+"start": 27705,
+"end": 27709,
+"title": "Discurso de Pablo"
+},
+{
+"start": 27710,
+"end": 27720,
+"title": "Conversión de Pablo"
+},
+{
+"start": 27721,
+"end": 27728,
+"title": "Ministerio para los gentiles"
+},
+{
+"start": 27729,
+"end": 27733,
+"title": "El ciudadano romano"
+},
+{
+"start": 27734,
+"end": 27745,
+"title": "Ante el Tribunal Supremo"
+},
+{
+"start": 27746,
+"end": 27756,
+"title": "Un complot contra Pablo"
+},
+{
+"start": 27757,
+"end": 27769,
+"title": "Traslado a Cesarea"
+},
+{
+"start": 27770,
+"end": 27778,
+"title": "Acusación contra Pablo"
+},
+{
+"start": 27779,
+"end": 27790,
+"title": "Defensa de Pablo ante Félix"
+},
+{
+"start": 27791,
+"end": 27796,
+"title": "Prisionero en Cesarea"
+},
+{
+"start": 27797,
+"end": 27808,
+"title": "Apelación de Pablo a César"
+},
+{
+"start": 27809,
+"end": 27823,
+"title": "Pablo ante el rey Agripa"
+},
+{
+"start": 27824,
+"end": 27846,
+"title": "Pablo ante Agripa"
+},
+{
+"start": 27847,
+"end": 27855,
+"title": "Mensaje dirigido a Agripa"
+},
+{
+"start": 27856,
+"end": 27863,
+"title": "Rumbo a Roma"
+},
+{
+"start": 27864,
+"end": 27867,
+"title": "Advertencia de Pablo"
+},
+{
+"start": 27868,
+"end": 27893,
+"title": "Horrible tempestad"
+},
+{
+"start": 27894,
+"end": 27899,
+"title": "Fin del naufragio"
+},
+{
+"start": 27900,
+"end": 27909,
+"title": "En la isla de Malta"
+},
+{
+"start": 27910,
+"end": 27915,
+"title": "De Malta a Roma"
+},
+{
+"start": 27916,
+"end": 27928,
+"title": "Pablo con los judíos de Roma"
+},
+{
+"start": 27929,
+"end": 27930,
+"title": "Epílogo"
+},
+{
+"start": 27931,
+"end": 27937,
+"title": "Saludo"
+},
+{
+"start": 27938,
+"end": 27945,
+"title": "Anhelo de Pablo"
+},
+{
+"start": 27946,
+"end": 27947,
+"title": "Las Buenas Noticias como poder de Dios"
+},
+{
+"start": 27948,
+"end": 27962,
+"title": "Depravación de los humanos"
+},
+{
+"start": 27963,
+"end": 27973,
+"title": "El juicio justo de Dios"
+},
+{
+"start": 27974,
+"end": 27978,
+"title": "Oidores y hacedores"
+},
+{
+"start": 27979,
+"end": 27999,
+"title": "Transgresores de la Ley mosaica"
+},
+{
+"start": 28000,
+"end": 28011,
+"title": "Delito y condenación"
+},
+{
+"start": 28012,
+"end": 28019,
+"title": "La justicia de Dios"
+},
+{
+"start": 28020,
+"end": 28022,
+"title": "El Dios de judíos y gentiles"
+},
+{
+"start": 28023,
+"end": 28030,
+"title": "Ejemplo de fe"
+},
+{
+"start": 28031,
+"end": 28034,
+"title": "La inmensa felicidad"
+},
+{
+"start": 28035,
+"end": 28047,
+"title": "Anticipación de la fe"
+},
+{
+"start": 28048,
+"end": 28058,
+"title": "La justificación del creyente"
+},
+{
+"start": 28059,
+"end": 28068,
+"title": "Superabundancia de la gracia"
+},
+{
+"start": 28069,
+"end": 28082,
+"title": "Muerte y resurrección con Cristo"
+},
+{
+"start": 28083,
+"end": 28091,
+"title": "De quién somos esclavos"
+},
+{
+"start": 28092,
+"end": 28097,
+"title": "Nuestra liberación de la Ley"
+},
+{
+"start": 28098,
+"end": 28116,
+"title": "Función de la Ley"
+},
+{
+"start": 28117,
+"end": 28133,
+"title": "Los verdaderos hijos de Dios"
+},
+{
+"start": 28134,
+"end": 28143,
+"title": "La gloria que se manifestará"
+},
+{
+"start": 28144,
+"end": 28146,
+"title": "Un plan perfecto de salvación"
+},
+{
+"start": 28147,
+"end": 28155,
+"title": "Victoria completa"
+},
+{
+"start": 28156,
+"end": 28160,
+"title": "Lo relacionado con Israel"
+},
+{
+"start": 28161,
+"end": 28168,
+"title": "Fidelidad de Dios hacia los patriarcas"
+},
+{
+"start": 28169,
+"end": 28184,
+"title": "La soberanía de Dios"
+},
+{
+"start": 28185,
+"end": 28201,
+"title": "Dos clases de justicia"
+},
+{
+"start": 28202,
+"end": 28209,
+"title": "Un pueblo que no es pueblo"
+},
+{
+"start": 28210,
+"end": 28219,
+"title": "Un remanente"
+},
+{
+"start": 28220,
+"end": 28241,
+"title": "La riqueza de los gentiles"
+},
+{
+"start": 28242,
+"end": 28245,
+"title": "La sabiduría de Dios"
+},
+{
+"start": 28246,
+"end": 28247,
+"title": "Renovación de la mente"
+},
+{
+"start": 28248,
+"end": 28253,
+"title": "Dones del Espíritu"
+},
+{
+"start": 28254,
+"end": 28266,
+"title": "Distintivos del cristiano"
+},
+{
+"start": 28267,
+"end": 28280,
+"title": "El cristiano frente al gobierno"
+},
+{
+"start": 28281,
+"end": 28309,
+"title": "El cuidado para los débiles"
+},
+{
+"start": 28310,
+"end": 28325,
+"title": "Cristo y los gentiles"
+},
+{
+"start": 28326,
+"end": 28336,
+"title": "Proyecto para Roma y España"
+},
+{
+"start": 28337,
+"end": 28352,
+"title": "Saludos y despedida"
+},
+{
+"start": 28353,
+"end": 28356,
+"title": "Instrucciones finales"
+},
+{
+"start": 28357,
+"end": 28360,
+"title": "Posdata"
+},
+{
+"start": 28361,
+"end": 28363,
+"title": "Doxología"
+},
+{
+"start": 28364,
+"end": 28366,
+"title": "Saludo"
+},
+{
+"start": 28367,
+"end": 28372,
+"title": "Gratitud de Pablo"
+},
+{
+"start": 28373,
+"end": 28380,
+"title": "Divisiones"
+},
+{
+"start": 28381,
+"end": 28394,
+"title": "Poder y sabiduría de Dios"
+},
+{
+"start": 28395,
+"end": 28399,
+"title": "Proclamación del Cristo crucificado"
+},
+{
+"start": 28400,
+"end": 28410,
+"title": "La sabiduría de Dios"
+},
+{
+"start": 28411,
+"end": 28433,
+"title": "Las obras del creyente"
+},
+{
+"start": 28434,
+"end": 28454,
+"title": "El sufrimiento del apóstol"
+},
+{
+"start": 28455,
+"end": 28467,
+"title": "Un caso de inmoralidad"
+},
+{
+"start": 28468,
+"end": 28478,
+"title": "Denuncias ante los impíos"
+},
+{
+"start": 28479,
+"end": 28487,
+"title": "El santuario del Espíritu Santo"
+},
+{
+"start": 28488,
+"end": 28527,
+"title": "Dificultades matrimoniales"
+},
+{
+"start": 28528,
+"end": 28540,
+"title": "Lo sacrificado a ídolos"
+},
+{
+"start": 28541,
+"end": 28567,
+"title": "Derechos del apóstol Pablo"
+},
+{
+"start": 28568,
+"end": 28580,
+"title": "El ejemplo de Israel"
+},
+{
+"start": 28581,
+"end": 28589,
+"title": "La mesa del Señor y la mesa de los demonios"
+},
+{
+"start": 28590,
+"end": 28601,
+"title": "Lo ilícito y lo provechoso"
+},
+{
+"start": 28602,
+"end": 28616,
+"title": "Uso del velo"
+},
+{
+"start": 28617,
+"end": 28626,
+"title": "Abusos en la Cena del Señor"
+},
+{
+"start": 28627,
+"end": 28634,
+"title": "Indignidad para la Cena del Señor"
+},
+{
+"start": 28635,
+"end": 28645,
+"title": "Los dones espirituales"
+},
+{
+"start": 28646,
+"end": 28665,
+"title": "Comparación con el cuerpo humano"
+},
+{
+"start": 28666,
+"end": 28678,
+"title": "La excelencia del amor"
+},
+{
+"start": 28679,
+"end": 28718,
+"title": "Todo para edificación"
+},
+{
+"start": 28719,
+"end": 28776,
+"title": "La resurrección"
+},
+{
+"start": 28777,
+"end": 28780,
+"title": "Las ofrendas del creyente"
+},
+{
+"start": 28781,
+"end": 28788,
+"title": "Proyecto de viaje"
+},
+{
+"start": 28789,
+"end": 28800,
+"title": "Despedida y recomendaciones"
+},
+{
+"start": 28801,
+"end": 28802,
+"title": ""
+},
+{
+"start": 28803,
+"end": 28811,
+"title": "Consolación de Dios"
+},
+{
+"start": 28812,
+"end": 28828,
+"title": "Viaje pospuesto"
+},
+{
+"start": 28829,
+"end": 28835,
+"title": "Perdón para el disciplinado"
+},
+{
+"start": 28836,
+"end": 28841,
+"title": "El conocimiento de Cristo"
+},
+{
+"start": 28842,
+"end": 28865,
+"title": "El Nuevo Pacto"
+},
+{
+"start": 28866,
+"end": 28877,
+"title": "Un peso eterno de gloria"
+},
+{
+"start": 28878,
+"end": 28887,
+"title": "Cuerpo espiritual eterno"
+},
+{
+"start": 28888,
+"end": 28911,
+"title": "La nueva criatura"
+},
+{
+"start": 28912,
+"end": 28917,
+"title": "El yugo desigual"
+},
+{
+"start": 28918,
+"end": 28932,
+"title": "Gozo por el arrepentimiento"
+},
+{
+"start": 28933,
+"end": 28971,
+"title": "La ofrenda para los pobres"
+},
+{
+"start": 28972,
+"end": 28989,
+"title": "Defensa de Pablo"
+},
+{
+"start": 28990,
+"end": 29004,
+"title": "Los falsos apóstoles"
+},
+{
+"start": 29005,
+"end": 29022,
+"title": "Sufrimientos de Pablo"
+},
+{
+"start": 29023,
+"end": 29035,
+"title": "Un mensajero de Satanás"
+},
+{
+"start": 29036,
+"end": 29053,
+"title": "Tercera visita"
+},
+{
+"start": 29054,
+"end": 29057,
+"title": "Despedida"
+},
+{
+"start": 29058,
+"end": 29062,
+"title": "Saludo"
+},
+{
+"start": 29063,
+"end": 29091,
+"title": "Las únicas Buenas Noticias"
+},
+{
+"start": 29092,
+"end": 29095,
+"title": "Un enfrentamiento entre apóstoles"
+},
+{
+"start": 29096,
+"end": 29102,
+"title": "Las Buenas Noticias encomendadas a Pablo"
+},
+{
+"start": 29103,
+"end": 29120,
+"title": "La recepción del Espíritu por la fe"
+},
+{
+"start": 29121,
+"end": 29124,
+"title": "Finalidad de la Ley"
+},
+{
+"start": 29125,
+"end": 29138,
+"title": "Nuestro tutor"
+},
+{
+"start": 29139,
+"end": 29142,
+"title": "Asombro de Pablo"
+},
+{
+"start": 29143,
+"end": 29151,
+"title": "Recuerdo de la primera visita"
+},
+{
+"start": 29152,
+"end": 29162,
+"title": "Simbolismo de Sara y Agar"
+},
+{
+"start": 29163,
+"end": 29177,
+"title": "Libertados para la libertad"
+},
+{
+"start": 29178,
+"end": 29188,
+"title": "Obras humanas y fruto del espíritu"
+},
+{
+"start": 29189,
+"end": 29198,
+"title": "Práctica de la vida cristiana"
+},
+{
+"start": 29199,
+"end": 29205,
+"title": "Exaltación en la cruz de Cristo"
+},
+{
+"start": 29206,
+"end": 29206,
+"title": "Bendición"
+},
+{
+"start": 29207,
+"end": 29208,
+"title": "Saludo"
+},
+{
+"start": 29209,
+"end": 29209,
+"title": "El múltiple seguro de vida eterna"
+},
+{
+"start": 29210,
+"end": 29210,
+"title": "Primera garantía: nos escogió"
+},
+{
+"start": 29211,
+"end": 29212,
+"title": "Segunda garantía: nos predestinó"
+},
+{
+"start": 29213,
+"end": 29218,
+"title": "Tercera garantía: nos redimió"
+},
+{
+"start": 29219,
+"end": 29219,
+"title": "Cuarta garantía: nos selló"
+},
+{
+"start": 29220,
+"end": 29220,
+"title": "Quinta garantía: nos declaró herederos"
+},
+{
+"start": 29221,
+"end": 29229,
+"title": "Oración de Pablo"
+},
+{
+"start": 29230,
+"end": 29239,
+"title": "Salvación gratuita"
+},
+{
+"start": 29240,
+"end": 29251,
+"title": "Cristo, la paz de Dios"
+},
+{
+"start": 29252,
+"end": 29264,
+"title": "El enviado a los gentiles"
+},
+{
+"start": 29265,
+"end": 29272,
+"title": "Dimensiones del amor de Cristo"
+},
+{
+"start": 29273,
+"end": 29288,
+"title": "Un solo cuerpo"
+},
+{
+"start": 29289,
+"end": 29304,
+"title": "Vida nueva"
+},
+{
+"start": 29305,
+"end": 29324,
+"title": "Vida maravillosa"
+},
+{
+"start": 29325,
+"end": 29337,
+"title": "Sometimiento matrimonial"
+},
+{
+"start": 29338,
+"end": 29341,
+"title": "Sometimiento entre progenitores e hijos"
+},
+{
+"start": 29342,
+"end": 29346,
+"title": "Sometimiento entre amos y esclavos"
+},
+{
+"start": 29347,
+"end": 29357,
+"title": "Necesidad de tomar la armadura"
+},
+{
+"start": 29358,
+"end": 29361,
+"title": "Despedida"
+},
+{
+"start": 29362,
+"end": 29363,
+"title": "Saludo"
+},
+{
+"start": 29364,
+"end": 29372,
+"title": "Oración"
+},
+{
+"start": 29373,
+"end": 29387,
+"title": "Anhelos de Pablo"
+},
+{
+"start": 29388,
+"end": 29391,
+"title": "Conducta del cristiano"
+},
+{
+"start": 29392,
+"end": 29402,
+"title": "Unidad en Cristo"
+},
+{
+"start": 29403,
+"end": 29409,
+"title": "El gozo de Pablo"
+},
+{
+"start": 29410,
+"end": 29421,
+"title": "Estrellas ejemplares"
+},
+{
+"start": 29422,
+"end": 29432,
+"title": "Las ganancias de Pablo"
+},
+{
+"start": 29433,
+"end": 29442,
+"title": "La meta"
+},
+{
+"start": 29443,
+"end": 29449,
+"title": "Regocijo y paz"
+},
+{
+"start": 29450,
+"end": 29451,
+"title": "Lo que uno debe proponerse"
+},
+{
+"start": 29452,
+"end": 29462,
+"title": "La oportunidad de las ofrendas"
+},
+{
+"start": 29463,
+"end": 29465,
+"title": "Despedida"
+},
+{
+"start": 29466,
+"end": 29467,
+"title": "Saludo"
+},
+{
+"start": 29468,
+"end": 29473,
+"title": "Gratitud"
+},
+{
+"start": 29474,
+"end": 29479,
+"title": "Conversación con Dios"
+},
+{
+"start": 29480,
+"end": 29488,
+"title": "Grandeza de Cristo"
+},
+{
+"start": 29489,
+"end": 29494,
+"title": "Cristo, la esperanza de gloria"
+},
+{
+"start": 29495,
+"end": 29501,
+"title": "El misterio de Dios"
+},
+{
+"start": 29502,
+"end": 29509,
+"title": "La plenitud de la Deidad"
+},
+{
+"start": 29510,
+"end": 29517,
+"title": "Contra enseñanzas falsas"
+},
+{
+"start": 29518,
+"end": 29525,
+"title": "Compromiso del cristiano con Cristo"
+},
+{
+"start": 29526,
+"end": 29534,
+"title": "La vestidura del cristiano"
+},
+{
+"start": 29535,
+"end": 29548,
+"title": "Consejos para la familia"
+},
+{
+"start": 29549,
+"end": 29560,
+"title": "Despedida"
+},
+{
+"start": 29561,
+"end": 29561,
+"title": "Saludo"
+},
+{
+"start": 29562,
+"end": 29570,
+"title": "Cristianos ejemplares"
+},
+{
+"start": 29571,
+"end": 29586,
+"title": "El ministerio en Tesalónica"
+},
+{
+"start": 29587,
+"end": 29590,
+"title": "Anhelo de ver a los tesalonicenses"
+},
+{
+"start": 29591,
+"end": 29603,
+"title": "El viaje de Timoteo"
+},
+{
+"start": 29604,
+"end": 29615,
+"title": "Una clase de vida que agrada a Dios"
+},
+{
+"start": 29616,
+"end": 29621,
+"title": "El traslado de la Iglesia"
+},
+{
+"start": 29622,
+"end": 29632,
+"title": "Como ladrón de noche"
+},
+{
+"start": 29633,
+"end": 29645,
+"title": "Últimas exhortaciones"
+},
+{
+"start": 29646,
+"end": 29649,
+"title": "Despedida"
+},
+{
+"start": 29650,
+"end": 29651,
+"title": "Saludo"
+},
+{
+"start": 29652,
+"end": 29661,
+"title": "Una justa retribución"
+},
+{
+"start": 29662,
+"end": 29673,
+"title": "La manifestación del Anticristo"
+},
+{
+"start": 29674,
+"end": 29678,
+"title": "Escogidos para salvación"
+},
+{
+"start": 29679,
+"end": 29683,
+"title": "Petición especial de Pablo"
+},
+{
+"start": 29684,
+"end": 29693,
+"title": "Contra el desorden"
+},
+{
+"start": 29694,
+"end": 29696,
+"title": "Despedida"
+},
+{
+"start": 29697,
+"end": 29698,
+"title": "Saludo"
+},
+{
+"start": 29699,
+"end": 29703,
+"title": "Falsos maestros"
+},
+{
+"start": 29704,
+"end": 29707,
+"title": "Propósito de la Ley"
+},
+{
+"start": 29708,
+"end": 29716,
+"title": "Vocación de Pablo"
+},
+{
+"start": 29717,
+"end": 29724,
+"title": "Respaldo a la conversación con Dios"
+},
+{
+"start": 29725,
+"end": 29731,
+"title": "Comportamiento de las mujeres"
+},
+{
+"start": 29732,
+"end": 29738,
+"title": "Para los que anhelan ministerio"
+},
+{
+"start": 29739,
+"end": 29746,
+"title": "Para los diáconos"
+},
+{
+"start": 29747,
+"end": 29747,
+"title": "Gran misterio"
+},
+{
+"start": 29748,
+"end": 29752,
+"title": "El tiempo del fin"
+},
+{
+"start": 29753,
+"end": 29763,
+"title": "El buen ministro de Cristo"
+},
+{
+"start": 29764,
+"end": 29790,
+"title": "Exhortaciones"
+},
+{
+"start": 29791,
+"end": 29798,
+"title": "Oposición a los falsos maestros"
+},
+{
+"start": 29799,
+"end": 29804,
+"title": "Exhortación al hombre de Dios"
+},
+{
+"start": 29805,
+"end": 29807,
+"title": "La verdadera riqueza"
+},
+{
+"start": 29808,
+"end": 29809,
+"title": "Exhortaciones finales"
+},
+{
+"start": 29810,
+"end": 29811,
+"title": "Saludo"
+},
+{
+"start": 29812,
+"end": 29822,
+"title": "Oposición a las falsas doctrinas"
+},
+{
+"start": 29823,
+"end": 29827,
+"title": "Un depósito importante"
+},
+{
+"start": 29828,
+"end": 29840,
+"title": "El buen soldado de Jesucristo"
+},
+{
+"start": 29841,
+"end": 29853,
+"title": "El obrero aprobado"
+},
+{
+"start": 29854,
+"end": 29862,
+"title": "Los últimos tiempos"
+},
+{
+"start": 29863,
+"end": 29870,
+"title": "Encargo de Pablo a Timoteo"
+},
+{
+"start": 29871,
+"end": 29878,
+"title": "La sagrada encomienda"
+},
+{
+"start": 29879,
+"end": 29888,
+"title": "Recomendaciones personales"
+},
+{
+"start": 29889,
+"end": 29892,
+"title": "Despedida"
+},
+{
+"start": 29893,
+"end": 29896,
+"title": "Saludo"
+},
+{
+"start": 29897,
+"end": 29897,
+"title": "Tito en Creta"
+},
+{
+"start": 29898,
+"end": 29908,
+"title": "Requisitos para los ancianos"
+},
+{
+"start": 29909,
+"end": 29923,
+"title": "Sana doctrina"
+},
+{
+"start": 29924,
+"end": 29934,
+"title": "Salvación gratuita"
+},
+{
+"start": 29935,
+"end": 29938,
+"title": "Recomendaciones y despedida"
+},
+{
+"start": 29939,
+"end": 29941,
+"title": "Saludo"
+},
+{
+"start": 29942,
+"end": 29945,
+"title": "Gracias a Dios por Filemón"
+},
+{
+"start": 29946,
+"end": 29960,
+"title": "Un inútil convertido en útil"
+},
+{
+"start": 29961,
+"end": 29963,
+"title": "Despedida"
+},
+{
+"start": 29964,
+"end": 29964,
+"title": ""
+},
+{
+"start": 29965,
+"end": 29967,
+"title": "Comunicación a través del Hijo"
+},
+{
+"start": 29968,
+"end": 29977,
+"title": "El Hijo superior a los ángeles"
+},
+{
+"start": 29978,
+"end": 29981,
+"title": "La gran salvación"
+},
+{
+"start": 29982,
+"end": 29995,
+"title": "El camino de nuestro Salvador"
+},
+{
+"start": 29996,
+"end": 30001,
+"title": "Cristo superior a Moisés"
+},
+{
+"start": 30002,
+"end": 30027,
+"title": "Una generación endurecida"
+},
+{
+"start": 30028,
+"end": 30040,
+"title": "Extraordinario Sumo Sacerdote"
+},
+{
+"start": 30041,
+"end": 30064,
+"title": "Exhortación a los inexpertos"
+},
+{
+"start": 30065,
+"end": 30092,
+"title": "Superioridad del sacerdocio de Cristo"
+},
+{
+"start": 30093,
+"end": 30097,
+"title": "Nuestro Sumo Sacerdote"
+},
+{
+"start": 30098,
+"end": 30127,
+"title": "Un mejor Pacto"
+},
+{
+"start": 30128,
+"end": 30151,
+"title": "El único sacrificio de Cristo"
+},
+{
+"start": 30152,
+"end": 30158,
+"title": "Exhortación a la perseverancia"
+},
+{
+"start": 30159,
+"end": 30172,
+"title": "Pecado voluntario"
+},
+{
+"start": 30173,
+"end": 30179,
+"title": "La fe"
+},
+{
+"start": 30180,
+"end": 30212,
+"title": "Modelo de fe"
+},
+{
+"start": 30213,
+"end": 30214,
+"title": "El Fundador de la fe"
+},
+{
+"start": 30215,
+"end": 30225,
+"title": "La disciplina del Señor"
+},
+{
+"start": 30226,
+"end": 30241,
+"title": "Exhortaciones"
+},
+{
+"start": 30242,
+"end": 30260,
+"title": "Últimas exhortaciones"
+},
+{
+"start": 30261,
+"end": 30262,
+"title": "Doxología"
+},
+{
+"start": 30263,
+"end": 30266,
+"title": "Epílogo"
+},
+{
+"start": 30267,
+"end": 30267,
+"title": "Saludo"
+},
+{
+"start": 30268,
+"end": 30277,
+"title": "La prueba de la fe"
+},
+{
+"start": 30278,
+"end": 30284,
+"title": "Prueba y tentación"
+},
+{
+"start": 30285,
+"end": 30293,
+"title": "Hacedores"
+},
+{
+"start": 30294,
+"end": 30306,
+"title": "Contra la acepción de personas"
+},
+{
+"start": 30307,
+"end": 30319,
+"title": "Fe y obras"
+},
+{
+"start": 30320,
+"end": 30331,
+"title": "La lengua"
+},
+{
+"start": 30332,
+"end": 30337,
+"title": "La sabiduría"
+},
+{
+"start": 30338,
+"end": 30347,
+"title": "Lo santo y lo profano"
+},
+{
+"start": 30348,
+"end": 30349,
+"title": "Un solo Legislador y Juez"
+},
+{
+"start": 30350,
+"end": 30354,
+"title": "La vida como una neblina"
+},
+{
+"start": 30355,
+"end": 30360,
+"title": "Miseria de los ricos"
+},
+{
+"start": 30361,
+"end": 30365,
+"title": "Un Dios compasivo y misericordioso"
+},
+{
+"start": 30366,
+"end": 30374,
+"title": "El juramento"
+},
+{
+"start": 30375,
+"end": 30376,
+"title": "Saludo"
+},
+{
+"start": 30377,
+"end": 30383,
+"title": "La herencia incorruptible"
+},
+{
+"start": 30384,
+"end": 30386,
+"title": "Las profecías y las Buenas Noticias"
+},
+{
+"start": 30387,
+"end": 30399,
+"title": "El precio del rescate"
+},
+{
+"start": 30400,
+"end": 30407,
+"title": "Piedra escogida"
+},
+{
+"start": 30408,
+"end": 30409,
+"title": "Linaje especial"
+},
+{
+"start": 30410,
+"end": 30424,
+"title": "Necesidad de una vida digna"
+},
+{
+"start": 30425,
+"end": 30431,
+"title": "Consejos para los cónyuges"
+},
+{
+"start": 30432,
+"end": 30441,
+"title": "Vida santa"
+},
+{
+"start": 30442,
+"end": 30446,
+"title": "A la mano derecha de Dios"
+},
+{
+"start": 30447,
+"end": 30457,
+"title": "Multiforme gracia de Dios"
+},
+{
+"start": 30458,
+"end": 30465,
+"title": "Prueba de fuego"
+},
+{
+"start": 30466,
+"end": 30476,
+"title": "Asesoramiento pastoral"
+},
+{
+"start": 30477,
+"end": 30479,
+"title": "Posdata"
+},
+{
+"start": 30480,
+"end": 30481,
+"title": "Saludo"
+},
+{
+"start": 30482,
+"end": 30490,
+"title": "Participantes de la naturaleza divina"
+},
+{
+"start": 30491,
+"end": 30494,
+"title": "Propósito de la Epístola"
+},
+{
+"start": 30495,
+"end": 30500,
+"title": "Testigos oculares de la majestad de Cristo"
+},
+{
+"start": 30501,
+"end": 30522,
+"title": "Falsos profetas"
+},
+{
+"start": 30523,
+"end": 30540,
+"title": "Esperanza del día de Dios"
+},
+{
+"start": 30541,
+"end": 30544,
+"title": "La verdadera vida"
+},
+{
+"start": 30545,
+"end": 30550,
+"title": "Necesidad de andar en la Luz"
+},
+{
+"start": 30551,
+"end": 30556,
+"title": "El Intercesor"
+},
+{
+"start": 30557,
+"end": 30567,
+"title": "Un Mandamiento antiguo y nuevo"
+},
+{
+"start": 30568,
+"end": 30579,
+"title": "Unción permanente"
+},
+{
+"start": 30580,
+"end": 30603,
+"title": "Hijos de Dios"
+},
+{
+"start": 30604,
+"end": 30609,
+"title": "Falsos profetas"
+},
+{
+"start": 30610,
+"end": 30624,
+"title": "Perfecto amor"
+},
+{
+"start": 30625,
+"end": 30629,
+"title": "Triunfo de la fe"
+},
+{
+"start": 30630,
+"end": 30636,
+"title": "Por medio de agua y sangre"
+},
+{
+"start": 30637,
+"end": 30645,
+"title": "Recapitulación"
+},
+{
+"start": 30646,
+"end": 30648,
+"title": "Saludo"
+},
+{
+"start": 30649,
+"end": 30656,
+"title": "Permanencia en la doctrina de Cristo"
+},
+{
+"start": 30657,
+"end": 30658,
+"title": "Epílogo"
+},
+{
+"start": 30659,
+"end": 30662,
+"title": "Saludo"
+},
+{
+"start": 30663,
+"end": 30666,
+"title": "Cooperación con la verdad"
+},
+{
+"start": 30667,
+"end": 30668,
+"title": "Oposición de Diótrefes"
+},
+{
+"start": 30669,
+"end": 30670,
+"title": "Recomendación a Demetrio"
+},
+{
+"start": 30671,
+"end": 30672,
+"title": "Epílogo"
+},
+{
+"start": 30673,
+"end": 30674,
+"title": "Saludo"
+},
+{
+"start": 30675,
+"end": 30688,
+"title": "Contra falsas enseñanzas"
+},
+{
+"start": 30689,
+"end": 30695,
+"title": "Consejos finales"
+},
+{
+"start": 30696,
+"end": 30697,
+"title": "Alabanza a Dios"
+},
+{
+"start": 30698,
+"end": 30700,
+"title": "Presentación"
+},
+{
+"start": 30701,
+"end": 30705,
+"title": "Cartas a siete iglesias"
+},
+{
+"start": 30706,
+"end": 30717,
+"title": "La visión de Juan"
+},
+{
+"start": 30718,
+"end": 30724,
+"title": "A Éfeso"
+},
+{
+"start": 30725,
+"end": 30728,
+"title": "A Esmirna"
+},
+{
+"start": 30729,
+"end": 30734,
+"title": "A Pérgamo"
+},
+{
+"start": 30735,
+"end": 30746,
+"title": "A Tiatira"
+},
+{
+"start": 30747,
+"end": 30752,
+"title": "A Sardis"
+},
+{
+"start": 30753,
+"end": 30759,
+"title": "A Filadelfia"
+},
+{
+"start": 30760,
+"end": 30768,
+"title": "A Laodicea"
+},
+{
+"start": 30769,
+"end": 30779,
+"title": "Una puerta abierta en el cielo"
+},
+{
+"start": 30780,
+"end": 30793,
+"title": "Un rollo con siete sellos"
+},
+{
+"start": 30794,
+"end": 30818,
+"title": "Los siete sellos"
+},
+{
+"start": 30819,
+"end": 30827,
+"title": "Una gran multitud"
+},
+{
+"start": 30828,
+"end": 30828,
+"title": "El séptimo sello"
+},
+{
+"start": 30829,
+"end": 30833,
+"title": "Siete trompetas"
+},
+{
+"start": 30834,
+"end": 30834,
+"title": "Primera trompeta"
+},
+{
+"start": 30835,
+"end": 30836,
+"title": "Segunda trompeta"
+},
+{
+"start": 30837,
+"end": 30838,
+"title": "Tercera trompeta"
+},
+{
+"start": 30839,
+"end": 30840,
+"title": "Cuarta trompeta"
+},
+{
+"start": 30841,
+"end": 30852,
+"title": "Quinta trompeta"
+},
+{
+"start": 30853,
+"end": 30861,
+"title": "Sexta trompeta"
+},
+{
+"start": 30862,
+"end": 30872,
+"title": "Un rollo pequeño"
+},
+{
+"start": 30873,
+"end": 30886,
+"title": "Dos olivos"
+},
+{
+"start": 30887,
+"end": 30889,
+"title": "Séptima trompeta"
+},
+{
+"start": 30890,
+"end": 30891,
+"title": "La ira de Dios"
+},
+{
+"start": 30892,
+"end": 30908,
+"title": "Una mujer, un dragón y un Hijo varón"
+},
+{
+"start": 30909,
+"end": 30926,
+"title": "El dragón y dos bestias"
+},
+{
+"start": 30927,
+"end": 30931,
+"title": "Cántico nuevo"
+},
+{
+"start": 30932,
+"end": 30939,
+"title": "Tres ángeles"
+},
+{
+"start": 30940,
+"end": 30946,
+"title": "Un gran lagar"
+},
+{
+"start": 30947,
+"end": 30954,
+"title": "Siete plagas"
+},
+{
+"start": 30955,
+"end": 30965,
+"title": "Siete copas de ira"
+},
+{
+"start": 30966,
+"end": 30975,
+"title": "La batalla de Armagedón"
+},
+{
+"start": 30976,
+"end": 30993,
+"title": "Juicio contra Babilonia"
+},
+{
+"start": 30994,
+"end": 31017,
+"title": "Destrucción de Babilonia"
+},
+{
+"start": 31018,
+"end": 31025,
+"title": "El Rey asume el reino"
+},
+{
+"start": 31026,
+"end": 31027,
+"title": "Fiesta de boda"
+},
+{
+"start": 31028,
+"end": 31038,
+"title": "Rey de reyes y Señor de señores"
+},
+{
+"start": 31039,
+"end": 31048,
+"title": "Un reinado de 1.000 años"
+},
+{
+"start": 31049,
+"end": 31053,
+"title": "Juicio final"
+},
+{
+"start": 31054,
+"end": 31085,
+"title": "Nuestra morada eterna"
+},
+{
+"start": 31086,
+"end": 31101,
+"title": "Conclusión"
+}
+]
