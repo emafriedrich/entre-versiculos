@@ -19,7 +19,6 @@
   </header>
 
   <section class="intro">
-    <p class="over">ATLAS BÍBLICO INTERACTIVO</p>
     <h1>La Biblia, <em>conectada.</em></h1>
     <p>Seguí los arcos y leé juntos los pasajes que se iluminan entre sí.</p>
   </section>
@@ -42,10 +41,7 @@
 
     <div class="map">
       <div class="maphead">
-        <div>
-          <p class="over" id="mode">VISTA GENERAL</p>
-          <h2 id="maptitle">Referencias a lo largo de la Biblia</h2>
-        </div>
+        <h2 id="maptitle">Referencias a lo largo de la Biblia</h2>
         <button id="reset" type="button" hidden>Ver toda la Biblia</button>
       </div>
       <canvas id="arcs" aria-label="Mapa visual de las referencias" role="img"></canvas>
@@ -57,40 +53,39 @@
     </div>
 
     <section id="reader" hidden aria-label="Pasajes conectados">
-      <div class="toolbar">
+      <div class="readHead">
         <h2>Leé los pasajes juntos</h2>
-        <div class="controls">
-          <label>Versión <select id="version"></select></label>
-          <label>Mostrar
-            <select id="filter">
-              <option value="all">Todos los pasajes</option>
-              <option value="at">Antiguo Testamento</option>
-              <option value="nt">Nuevo Testamento</option>
-              <option value="across">Cruces entre Testamentos</option>
-            </select>
-          </label>
-        </div>
+        <label class="version">Versión <select id="version"></select></label>
       </div>
-      <div class="compare">
-        <article>
-          <p class="over">PASAJE DE ORIGEN</p>
+      <div class="reading">
+        <article class="origin" aria-labelledby="origin">
           <h3 id="origin"></h3>
           <p id="otext" class="verse"></p>
           <div class="nav">
-            <button id="prev" type="button">Anterior</button>
-            <button id="next" type="button">Siguiente</button>
+            <button id="prev" type="button"></button>
+            <button id="next" type="button"></button>
           </div>
         </article>
-        <article>
-          <p class="over">REFERENCIA CRUZADA</p>
-          <h3 id="target"></h3>
-          <p id="ttext" class="verse"></p>
-          <button id="follow" type="button">Explorar este pasaje</button>
-        </article>
+        <div class="related">
+          <h3 class="listTitle">Pasajes relacionados <span id="nrefs"></span></h3>
+          <div class="filters">
+            <div class="segmented" role="group" aria-label="Filtrar por Testamento" id="filter">
+              <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+              <button type="button" data-filter="at" aria-pressed="false">Antiguo T.</button>
+              <button type="button" data-filter="nt" aria-pressed="false">Nuevo T.</button>
+              <button type="button" data-filter="across" aria-pressed="false" title="Referencias que cruzan de un Testamento al otro">Entre Testamentos</button>
+            </div>
+            <select id="book" aria-label="Filtrar por libro"><option value="-1">Todos los libros</option></select>
+          </div>
+          <ol id="refs"></ol>
+          <p id="norefs" class="empty" hidden>Ningún pasaje coincide con estos filtros. <button type="button" id="clear">Quitar filtros</button></p>
+          <nav id="pager" aria-label="Páginas de referencias" hidden>
+            <button id="pgprev" type="button">Anteriores</button>
+            <span id="pginfo" role="status"></span>
+            <button id="pgnext" type="button">Siguientes</button>
+          </nav>
+        </div>
       </div>
-      <h3 class="listTitle">Pasajes relacionados <span id="nrefs"></span></h3>
-      <div id="refs"></div>
-      <button id="more" type="button" hidden>Ver más referencias</button>
     </section>
   </section>
 

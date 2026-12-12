@@ -8,8 +8,7 @@ const $ = id => document.getElementById(id);
 const canvas = $('arcs');
 const ctx = canvas.getContext('2d');
 
-const PAGE = 18;          // referencias visibles al elegir un pasaje
-const PAGE_MORE = 30;     // cuántas más agrega "Ver más"
+const PAGE = 10;          // referencias por página en la lista
 const MAX_ARCS = 48;      // arcos dibujados para el pasaje activo
 const NT = 39;            // índice de Mateo
 const COLORS = ['#5ce0c0', '#62bcea', '#9289fa', '#ce94ee', '#ffa1bf', '#ffd288'];
@@ -28,7 +27,8 @@ const state = {
   active: -1,
   chosen: null,
   filter: 'all',
-  limit: PAGE,
+  book: -1,        // libro elegido en el filtro (-1 = todos)
+  page: 0,
   hit: [],
   generation: 0,
 };
@@ -162,6 +162,13 @@ function getRefs() {
   return [...result.values()].sort((x, y) => y.score - x.score || x.b - y.b || x.e - y.e);
 }
 
+const bookOf = n => state.refs[n][0];
+
+// Referencias que pasan todos los filtros (testamento y libro)
+function visibleRefs(all = getRefs()) {
+  return state.book < 0 ? all : all.filter(r => bookOf(r.b) === state.book);
+}
+
 // ─── Dibujo ────────────────────────────────────────────────────────────────
 
 const total = () => state.starts[66];
@@ -216,7 +223,7 @@ function paint() {
 
   // Pasaje activo: sus referencias más votadas, y la elegida encima
   const { active, chosen } = state;
-  const refs = getRefs().slice(0, MAX_ARCS).filter(r => r.key !== chosen?.key);
+  const refs = visibleRefs().slice(0, MAX_ARCS).filter(r => r.key !== chosen?.key);
   if (chosen) refs.push(chosen);
   for (const ref of refs) {
     const x1 = xOf(active, w), x2 = xOf(ref.b, w);
@@ -256,48 +263,105 @@ function showError(msg) {
 
 function idleCount() {
   $('count').textContent = state.active >= 0
-    ? count(getRefs().length) + ' referencias para ' + label(state.active)
+    ? count(visibleRefs().length) + ' referencias para ' + label(state.active)
     : count(state.map.total) + ' referencias para explorar';
 }
 
-function compare(ref) {
+// Elige una referencia: se despliega en la lista (cambiando de página si hace falta)
+// y su arco se resalta en el mapa.
+function compare(ref, { reveal = false } = {}) {
   state.chosen = ref;
-  $('target').textContent = ref ? rangeLabel(ref) : 'Sin coincidencias';
-  $('ttext').textContent = ref ? verseText(ref.b, ref.e) : 'Probá otro filtro o buscá un pasaje distinto.';
-  $('follow').hidden = !ref;
-  for (const btn of $('refs').children) btn.setAttribute('aria-pressed', String(btn.dataset.key === ref?.key));
+  if (ref) {
+    const at = visibleRefs().findIndex(r => r.key === ref.key);
+    if (at >= 0 && Math.floor(at / PAGE) !== state.page) {
+      state.page = Math.floor(at / PAGE);
+      return drawReader(ref.key, { reveal });
+    }
+  }
+  for (const li of $('refs').children) {
+    const on = li.dataset.key === ref?.key;
+    li.classList.toggle('open', on);
+    li.querySelector('.ref').setAttribute('aria-expanded', String(on));
+  }
   paint();
+  if (reveal) $('refs').querySelector('.open')?.scrollIntoView({ block: 'nearest', behavior: motion() });
 }
 
-function drawReader(preferred = null) {
-  const { active, limit } = state;
-  const refs = getRefs();
+const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+
+// Opciones del filtro de libros: solo los que tienen referencias, con su cantidad
+function drawBooks(all) {
+  const perBook = new Map();
+  for (const r of all) perBook.set(bookOf(r.b), (perBook.get(bookOf(r.b)) || 0) + 1);
+  if (state.book >= 0 && !perBook.has(state.book)) state.book = -1;
+  const options = [...perBook.keys()].sort((a, b) => a - b)
+    .map(b => new Option(state.map.names[b] + ' (' + count(perBook.get(b)) + ')', b));
+  $('book').replaceChildren(new Option('Todos los libros (' + count(all.length) + ')', -1), ...options);
+  $('book').value = String(state.book);
+}
+
+function refItem(r) {
+  const li = document.createElement('li');
+  li.dataset.key = r.key;
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'ref';
+  const title = document.createElement('strong');
+  title.textContent = rangeLabel(r);
+  const text = document.createElement('span');
+  text.textContent = verseText(r.b, r.e);
+  b.append(title, text);
+  b.addEventListener('click', () => compare(r));
+  const go = document.createElement('button');
+  go.type = 'button';
+  go.className = 'go';
+  go.textContent = 'Explorar ' + rangeLabel(r) + ' →';
+  go.addEventListener('click', () => focus(r.b, { scroll: true }));
+  li.append(b, go);
+  return li;
+}
+
+function drawReader(preferred = null, { reveal = false } = {}) {
+  const { active } = state;
+  const all = getRefs();
+  drawBooks(all);
+  const refs = visibleRefs(all);
+  const pages = Math.max(1, Math.ceil(refs.length / PAGE));
+  state.page = Math.min(state.page, pages - 1);
+  const shown = refs.slice(state.page * PAGE, (state.page + 1) * PAGE);
   $('origin').textContent = label(active);
   $('otext').textContent = verseText(active);
+  const last = state.refs.length - 1;
   $('prev').disabled = active === 0;
-  $('next').disabled = active === state.refs.length - 1;
+  $('next').disabled = active === last;
+  $('prev').textContent = '← ' + label(Math.max(0, active - 1));
+  $('next').textContent = label(Math.min(last, active + 1)) + ' →';
   $('nrefs').textContent = '(' + count(refs.length) + ')';
-  $('refs').replaceChildren(...refs.slice(0, limit).map(r => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.textContent = rangeLabel(r);
-    b.dataset.key = r.key;
-    b.addEventListener('click', () => compare(r));
-    return b;
-  }));
-  $('more').hidden = refs.length <= limit;
+  $('refs').start = state.page * PAGE + 1;
+  $('refs').replaceChildren(...shown.map(refItem));
+  $('norefs').hidden = refs.length > 0;
+  $('pager').hidden = pages < 2;
+  $('pginfo').textContent = count(state.page * PAGE + 1) + '–' + count(state.page * PAGE + shown.length) + ' de ' + count(refs.length);
+  $('pgprev').disabled = state.page === 0;
+  $('pgnext').disabled = state.page >= pages - 1;
   idleCount();
-  compare(refs.find(r => r.key === preferred) || refs[0] || null);
+  compare(shown.find(r => r.key === preferred) || shown[0] || null, { reveal });
+}
+
+function goPage(delta) {
+  state.page += delta;
+  drawReader();
+  $('refs').querySelector('.ref')?.focus({ preventScroll: true });
+  $('reader').querySelector('.listTitle').scrollIntoView({ block: 'start', behavior: motion() });
 }
 
 function focus(n, { scroll = false } = {}) {
   if (!state.refs[n]) return;
-  Object.assign(state, { active: n, filter: 'all', limit: PAGE });
-  $('filter').value = 'all';
+  Object.assign(state, { active: n, filter: 'all', book: -1, page: 0 });
+  setFilterButtons();
   $('q').value = label(n);
   $('reader').hidden = false;
   $('reset').hidden = false;
-  $('mode').textContent = 'PASAJE SELECCIONADO';
   $('maptitle').textContent = label(n);
   showError('');
   history.replaceState(null, '', '#' + encodeURIComponent(label(n)));
@@ -310,7 +374,6 @@ function reset() {
   Object.assign(state, { active: -1, chosen: null, hit: [] });
   $('reader').hidden = true;
   $('reset').hidden = true;
-  $('mode').textContent = 'VISTA GENERAL';
   $('maptitle').textContent = 'Referencias a lo largo de la Biblia';
   $('q').value = '';
   showError('');
@@ -372,8 +435,7 @@ async function changeVersion(id) {
     const text = await loadText(id);
     if (ticket !== state.generation) return;
     state.text = text;
-    $('otext').textContent = verseText(state.active);
-    compare(state.chosen);
+    drawReader(state.chosen?.key);
   } catch {
     showError('No se pudo cargar esa versión. Volvé a intentarlo.');
   }
@@ -385,26 +447,34 @@ $('search').addEventListener('submit', e => { e.preventDefault(); search($('q').
 for (const b of document.querySelectorAll('[data-ref]')) b.addEventListener('click', () => search(b.dataset.ref));
 $('reset').addEventListener('click', reset);
 $('version').addEventListener('change', e => changeVersion(e.target.value));
-$('filter').addEventListener('change', e => {
-  Object.assign(state, { filter: e.target.value, limit: PAGE });
-  drawReader(state.chosen?.key);
+function setFilterButtons() {
+  for (const b of $('filter').children) b.setAttribute('aria-pressed', String(b.dataset.filter === state.filter));
+}
+for (const b of $('filter').children) b.addEventListener('click', () => {
+  Object.assign(state, { filter: b.dataset.filter, page: 0 });
+  setFilterButtons();
+  drawReader();
 });
-$('more').addEventListener('click', () => {
-  const old = state.limit;
-  state.limit += PAGE_MORE;
-  drawReader(state.chosen?.key);
-  $('refs').children[old]?.focus();
+$('clear').addEventListener('click', () => {
+  Object.assign(state, { filter: 'all', book: -1, page: 0 });
+  setFilterButtons();
+  drawReader();
 });
+$('book').addEventListener('change', e => {
+  Object.assign(state, { book: Number(e.target.value), page: 0 });
+  drawReader();
+});
+$('pgprev').addEventListener('click', () => goPage(-1));
+$('pgnext').addEventListener('click', () => goPage(1));
 $('prev').addEventListener('click', () => focus(state.active - 1));
 $('next').addEventListener('click', () => focus(state.active + 1));
-$('follow').addEventListener('click', () => { if (state.chosen) focus(state.chosen.b); });
 
 canvas.addEventListener('click', e => {
   if (!state.map) return;
   const rect = canvas.getBoundingClientRect();
   const x = e.clientX - rect.left, y = e.clientY - rect.top;
   const ref = state.active >= 0 && arcAt(x, y);
-  if (ref) return compare(ref);
+  if (ref) return compare(ref, { reveal: true });
   if (y < rect.height - 38) return;   // solo la franja del eje elige un versículo
   const n = Math.round((x - 10) / (rect.width - 20) * (state.refs.length - 1));
   withData(() => focus(Math.max(0, Math.min(state.refs.length - 1, n))));
