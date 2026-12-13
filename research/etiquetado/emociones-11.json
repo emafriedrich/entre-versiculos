@@ -1,0 +1,233 @@
+[
+ {
+  "inicio": 0,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25,
+  "etiquetas": []
+ },
+ {
+  "inicio": 35,
+  "etiquetas": []
+ },
+ {
+  "inicio": 51,
+  "etiquetas": []
+ },
+ {
+  "inicio": 56,
+  "etiquetas": []
+ },
+ {
+  "inicio": 80,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "4:5",
+     "4:6",
+     "4:7"
+    ],
+    "motivo": "Dios confronta a Caín enojado y le pide dominar el impulso antes de que lo domine.",
+    "nota": "Termina en fratricidio; leer la advertencia, no solo el desenlace."
+   }
+  ]
+ },
+ {
+  "inicio": 104,
+  "etiquetas": []
+ },
+ {
+  "inicio": 106,
+  "etiquetas": []
+ },
+ {
+  "inicio": 138,
+  "etiquetas": []
+ },
+ {
+  "inicio": 146,
+  "etiquetas": []
+ },
+ {
+  "inicio": 151,
+  "etiquetas": []
+ },
+ {
+  "inicio": 160,
+  "etiquetas": []
+ },
+ {
+  "inicio": 184,
+  "etiquetas": []
+ },
+ {
+  "inicio": 206,
+  "etiquetas": []
+ },
+ {
+  "inicio": 223,
+  "etiquetas": []
+ },
+ {
+  "inicio": 235,
+  "etiquetas": []
+ },
+ {
+  "inicio": 267,
+  "etiquetas": []
+ },
+ {
+  "inicio": 276,
+  "etiquetas": []
+ },
+ {
+  "inicio": 293,
+  "etiquetas": []
+ },
+ {
+  "inicio": 299,
+  "etiquetas": []
+ },
+ {
+  "inicio": 307,
+  "etiquetas": []
+ },
+ {
+  "inicio": 319,
+  "etiquetas": []
+ },
+ {
+  "inicio": 337,
+  "etiquetas": []
+ },
+ {
+  "inicio": 353,
+  "etiquetas": []
+ },
+ {
+  "inicio": 361,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "15:2",
+     "15:3",
+     "15:5"
+    ],
+    "motivo": "Abram le reclama a Dios una promesa que no ve cumplida, y Dios le responde.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 382,
+  "etiquetas": []
+ },
+ {
+  "inicio": 398,
+  "etiquetas": []
+ },
+ {
+  "inicio": 412,
+  "etiquetas": []
+ },
+ {
+  "inicio": 425,
+  "etiquetas": []
+ },
+ {
+  "inicio": 458,
+  "etiquetas": []
+ },
+ {
+  "inicio": 487,
+  "etiquetas": []
+ },
+ {
+  "inicio": 496,
+  "etiquetas": []
+ },
+ {
+  "inicio": 514,
+  "etiquetas": []
+ },
+ {
+  "inicio": 522,
+  "etiquetas": []
+ },
+ {
+  "inicio": 535,
+  "etiquetas": []
+ },
+ {
+  "inicio": 548,
+  "etiquetas": []
+ },
+ {
+  "inicio": 567,
+  "etiquetas": []
+ },
+ {
+  "inicio": 572,
+  "etiquetas": []
+ },
+ {
+  "inicio": 581,
+  "etiquetas": []
+ },
+ {
+  "inicio": 592,
+  "etiquetas": []
+ },
+ {
+  "inicio": 659,
+  "etiquetas": []
+ },
+ {
+  "inicio": 665,
+  "etiquetas": []
+ },
+ {
+  "inicio": 670,
+  "etiquetas": []
+ },
+ {
+  "inicio": 677,
+  "etiquetas": []
+ },
+ {
+  "inicio": 687,
+  "etiquetas": []
+ },
+ {
+  "inicio": 693,
+  "etiquetas": []
+ },
+ {
+  "inicio": 704,
+  "etiquetas": []
+ },
+ {
+  "inicio": 728,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "27:34",
+     "27:36",
+     "27:38"
+    ],
+    "motivo": "Esaú llora ante su padre al quedarse sin la bendición que esperaba recibir.",
+    "nota": ""
+   }
+  ]
+ }
+]

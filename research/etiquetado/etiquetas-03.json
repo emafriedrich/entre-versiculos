@@ -77,6 +77,17 @@
         ],
         "motivo": "Agradecimiento por la bondad constante de Dios y por haber respondido.",
         "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "118:8",
+          "118:9"
+        ],
+        "motivo": "Mejor confiar en Dios que en personas o poderosos que pueden fallar.",
+        "nota": ""
       }
     ]
   },
@@ -116,6 +127,17 @@
           "119:28"
         ],
         "motivo": "Alma abatida y consumida de tristeza que pide a Dios nuevas fuerzas.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:25",
+          "119:28"
+        ],
+        "motivo": "Alma por el suelo y sin fuerzas pide a Dios que lo vuelva a levantar.",
         "nota": ""
       }
     ]
@@ -229,6 +251,17 @@
           "119:87"
         ],
         "motivo": "Perseguido injustamente, casi destruido, sigue aferrado a Dios y pide ayuda.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "119:81",
+          "119:82"
+        ],
+        "motivo": "Cansado de esperar consuelo que no llega, sigue aferrado a la esperanza.",
         "nota": ""
       }
     ]
@@ -557,6 +590,17 @@
         ],
         "motivo": "Risa y alegría al ver lo que Dios hizo.",
         "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "126:5",
+          "126:6"
+        ],
+        "motivo": "Seguir sembrando aunque sea llorando tiene fruto: la cosecha llega con alegría.",
+        "nota": ""
       }
     ]
   },
@@ -709,6 +753,17 @@
         ],
         "motivo": "Llanto de desterrados que no pueden cantar lejos de su hogar.",
         "nota": "137:8-9 desea violencia contra niños enemigos; no leerlo como consuelo."
+      },
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "137:1",
+          "137:3"
+        ],
+        "motivo": "Exiliados humillados por sus captores; el salmo da voz a la ira contenida de los heridos.",
+        "nota": "Los versículos 8-9 son imprecaciones violentas; no usarlos como consuelo ni modelo."
       }
     ]
   },
@@ -778,6 +833,18 @@
         ],
         "motivo": "Alguien conoce a fondo a la persona y la rodea siempre.",
         "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "139:21",
+          "139:23",
+          "139:24"
+        ],
+        "motivo": "Lleva ante Dios su odio hacia los malvados y le pide que examine su corazón.",
+        "nota": "El versículo 19 pide la muerte de los pecadores; no usarlo como clave."
       }
     ]
   },
@@ -865,6 +932,17 @@
         ],
         "motivo": "Pide a Dios que le muestre el camino y le enseñe a hacer su voluntad.",
         "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "143:4",
+          "143:7"
+        ],
+        "motivo": "Espíritu abatido y sin fuerzas que clama a Dios por una respuesta pronta.",
+        "nota": ""
       }
     ]
   },
@@ -896,6 +974,16 @@
         ],
         "motivo": "Dios sostiene a los abatidos y está cerca de quien lo busca sinceramente.",
         "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "145:14"
+        ],
+        "motivo": "Dios sostiene a los que se caen y levanta a los que ya no pueden más.",
+        "nota": ""
       }
     ]
   },
@@ -922,6 +1010,17 @@
           "146:9"
         ],
         "motivo": "Dios defiende a oprimidos, extranjeros, viudas y huérfanos.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "146:3",
+          "146:5"
+        ],
+        "motivo": "Las personas no pueden salvar; la esperanza firme está en Dios, que es fiel.",
         "nota": ""
       }
     ]
@@ -1069,6 +1168,30 @@
         ],
         "motivo": "Los amigos le fallaron justo cuando más los necesitaba.",
         "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "6:15",
+          "6:20",
+          "6:21"
+        ],
+        "motivo": "Job compara a sus amigos con arroyos secos: esperaba apoyo y lo dejaron solo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "6:11",
+          "6:12",
+          "6:13"
+        ],
+        "motivo": "Job se pregunta si le quedan fuerzas para seguir esperando.",
+        "nota": "En 6:8-9 Job desea morir; leer con cuidado."
       }
     ]
   },
@@ -1129,6 +1252,18 @@
         ],
         "motivo": "Siente que Dios lo hiere sin motivo y que no hay quién medie.",
         "nota": "9:21-23 dice no querer vivir y acusa a Dios de burlarse del inocente; es queja, no enseñanza."
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "9:27",
+          "9:28",
+          "9:29"
+        ],
+        "motivo": "Intenta animarse pero no puede; se pregunta para qué esforzarse.",
+        "nota": "Incluye 9:21-23, donde Job no desea vivir y acusa a Dios; es queja, no enseñanza."
       }
     ]
   },
@@ -1157,6 +1292,18 @@
         ],
         "motivo": "Cansado de vivir, pide un respiro de alegría.",
         "nota": "10:18-19 desea no haber nacido; mostrar recurso de ayuda."
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "10:3",
+          "10:8",
+          "10:12"
+        ],
+        "motivo": "Job se siente defraudado por Dios: lo cuidó y ahora parece haberse vuelto contra él.",
+        "nota": "10:18-19 expresa deseo de no haber nacido."
       }
     ]
   },
@@ -1203,6 +1350,18 @@
           "13:24"
         ],
         "motivo": "Pregunta por qué Dios le esconde el rostro.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "13:4",
+          "13:5",
+          "13:12"
+        ],
+        "motivo": "Los amigos que debían consolar solo dan respuestas vacías e injustas.",
         "nota": ""
       }
     ]

@@ -1,107 +1,1482 @@
 [
-{"inicio": 25380, "etiquetas": [{"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["10:20"], "motivo": "La alegría verdadera es saber que el propio nombre está guardado en el cielo.", "nota": ""}]},
-{"inicio": 25384, "etiquetas": []},
-{"inicio": 25388, "etiquetas": []},
-{"inicio": 25401, "etiquetas": [{"tema": "1.2", "rol": "exhorta", "fuerza": 3, "clave": ["10:41", "10:42"], "motivo": "Jesús nombra con ternura la preocupación de Marta y la invita a lo único necesario.", "nota": ""}]},
-{"inicio": 25406, "etiquetas": [{"tema": "3.5", "rol": "exhorta", "fuerza": 3, "clave": ["11:8", "11:9", "11:13"], "motivo": "Invita a insistir en la oración confiando en un Padre que da cosas buenas.", "nota": ""}, {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["11:4"], "motivo": "Pedir perdón a Dios va unido a perdonar a quienes nos deben.", "nota": ""}]},
-{"inicio": 25419, "etiquetas": []},
-{"inicio": 25429, "etiquetas": []},
-{"inicio": 25432, "etiquetas": []},
-{"inicio": 25434, "etiquetas": []},
-{"inicio": 25438, "etiquetas": []},
-{"inicio": 25442, "etiquetas": []},
-{"inicio": 25460, "etiquetas": []},
-{"inicio": 25463, "etiquetas": [{"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["12:6", "12:7"], "motivo": "Dios no olvida ni a un pajarito; quien tiene miedo está cuidado hasta el detalle.", "nota": "12:5 habla de temer al que puede echar al infierno; puede asustar a quien teme la condenación."}, {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["12:7"], "motivo": "Cada persona vale para Dios, que conoce hasta sus cabellos.", "nota": ""}]},
-{"inicio": 25467, "etiquetas": [{"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["12:11", "12:12"], "motivo": "Ante acusaciones por la fe, el Espíritu dará las palabras; no hace falta angustiarse.", "nota": "12:10 sobre el pecado que no se perdona puede angustiar a quien teme haberlo cometido."}]},
-{"inicio": 25472, "etiquetas": []},
-{"inicio": 25475, "etiquetas": []},
-{"inicio": 25481, "etiquetas": [{"tema": "1.2", "rol": "consuela", "fuerza": 3, "clave": ["12:22", "12:24", "12:30"], "motivo": "El Padre sabe lo que necesitamos; preocuparse no agrega nada a la vida.", "nota": ""}, {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["12:32"], "motivo": "El pequeño rebaño no tiene que temer: al Padre le agrada darle el reino.", "nota": ""}]},
-{"inicio": 25494, "etiquetas": []},
-{"inicio": 25508, "etiquetas": [{"tema": "4.7", "rol": "acompaña", "fuerza": 2, "clave": ["12:52", "12:53"], "motivo": "Reconoce que seguir a Jesús puede dividir a una familia entre padres e hijos.", "nota": "Habla de división por causa de la fe, no de divorcio ni de toda familia rota."}]},
-{"inicio": 25513, "etiquetas": []},
-{"inicio": 25516, "etiquetas": []},
-{"inicio": 25519, "etiquetas": [{"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["13:3", "13:5"], "motivo": "Las desgracias no prueban culpa ajena; el llamado es a que cada uno cambie.", "nota": "El 'perecerán' es una advertencia fuerte; no debe leerse como que las víctimas de tragedias fueron castigadas."}]},
-{"inicio": 25524, "etiquetas": [{"tema": "2.10", "rol": "consuela", "fuerza": 2, "clave": ["13:8"], "motivo": "El viñador pide otro año y cuida a la higuera: hay segunda oportunidad.", "nota": "13:9 menciona cortarla si no da fruto."}]},
-{"inicio": 25528, "etiquetas": [{"tema": "4.4", "rol": "consuela", "fuerza": 3, "clave": ["13:12", "13:13", "13:16"], "motivo": "Jesús ve a la mujer encorvada dieciocho años, la llama y la libera.", "nota": ""}]},
-{"inicio": 25536, "etiquetas": []},
-{"inicio": 25538, "etiquetas": []},
-{"inicio": 25540, "etiquetas": []},
-{"inicio": 25549, "etiquetas": [{"tema": "2.10", "rol": "consuela", "fuerza": 2, "clave": ["13:34"], "motivo": "Jesús anhela reunir a los suyos como una gallina a sus pollitos.", "nota": "13:35 anuncia la casa desierta; mezcla anhelo con juicio."}]},
-{"inicio": 25554, "etiquetas": [{"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["14:4"], "motivo": "Jesús toma al enfermo y lo sana aunque lo vigilen.", "nota": ""}]},
-{"inicio": 25560, "etiquetas": []},
-{"inicio": 25565, "etiquetas": []},
-{"inicio": 25568, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["14:21", "14:23"], "motivo": "La invitación al banquete se abre a pobres y excluidos; hay lugar para entrar.", "nota": ""}]},
-{"inicio": 25578, "etiquetas": []},
-{"inicio": 25587, "etiquetas": []},
-{"inicio": 25589, "etiquetas": [{"tema": "2.10", "rol": "consuela", "fuerza": 3, "clave": ["15:4", "15:5"], "motivo": "El pastor sale a buscar a la que se perdió hasta encontrarla y la carga.", "nota": ""}, {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["15:5", "15:7"], "motivo": "El cielo se alegra por un pecador que vuelve; Dios busca con alegría.", "nota": ""}]},
-{"inicio": 25596, "etiquetas": [{"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["15:8", "15:10"], "motivo": "Dios busca con cuidado lo perdido y se alegra al encontrarlo.", "nota": ""}]},
-{"inicio": 25599, "etiquetas": [{"tema": "2.10", "rol": "consuela", "fuerza": 3, "clave": ["15:17", "15:18", "15:20"], "motivo": "El hijo que se fue lejos decide volver y el padre corre a abrazarlo.", "nota": ""}, {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["15:18", "15:21"], "motivo": "Muestra el camino de reconocer el pecado y decirlo al padre.", "nota": ""}, {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["15:20"], "motivo": "El padre lo ve de lejos, se compadece y lo besa antes de oír la confesión.", "nota": ""}, {"tema": "2.2", "rol": "acompaña", "fuerza": 2, "clave": ["15:19", "15:20"], "motivo": "El hijo se siente indigno de ser hijo, y el padre lo recibe igual.", "nota": ""}]},
-{"inicio": 25610, "etiquetas": [{"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["15:22", "15:24"], "motivo": "El padre restituye al hijo con honra y fiesta; el perdón es completo.", "nota": ""}, {"tema": "2.2", "rol": "consuela", "fuerza": 2, "clave": ["15:22"], "motivo": "Ropa, anillo y sandalias cubren la vergüenza y devuelven dignidad de hijo.", "nota": ""}]},
-{"inicio": 25613, "etiquetas": [{"tema": "1.6", "rol": "acompaña", "fuerza": 3, "clave": ["15:28", "15:29", "15:31"], "motivo": "El hermano mayor, enojado y resentido, es buscado por el padre con ternura.", "nota": ""}, {"tema": "1.9", "rol": "acompaña", "fuerza": 2, "clave": ["15:29", "15:30", "15:31"], "motivo": "Pone en palabras los celos por lo que recibe otro y la respuesta del padre.", "nota": ""}]},
-{"inicio": 25621, "etiquetas": []},
-{"inicio": 25628, "etiquetas": []},
-{"inicio": 25633, "etiquetas": []},
-{"inicio": 25636, "etiquetas": []},
-{"inicio": 25638, "etiquetas": []},
-{"inicio": 25639, "etiquetas": [{"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["16:22", "16:25"], "motivo": "El pobre ignorado y enfermo es llevado por ángeles y consolado al final.", "nota": "El relato describe tormento del rico; no consuela a quien teme la condenación."}]},
-{"inicio": 25652, "etiquetas": [{"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["17:3", "17:4"], "motivo": "Invita a confrontar al que ofende y a perdonarlo cada vez que se arrepiente.", "nota": "Perdonar no exige callar el daño: el texto también manda reprender."}]},
-{"inicio": 25656, "etiquetas": [{"tema": "3.4", "rol": "acompaña", "fuerza": 2, "clave": ["17:5", "17:6"], "motivo": "Los discípulos piden más fe; Jesús muestra que una fe pequeña basta.", "nota": ""}]},
-{"inicio": 25658, "etiquetas": []},
-{"inicio": 25662, "etiquetas": [{"tema": "6.1", "rol": "exhorta", "fuerza": 3, "clave": ["17:15", "17:16", "17:18"], "motivo": "Uno solo vuelve a agradecer, y Jesús valora ese regreso agradecido.", "nota": ""}, {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["17:13", "17:14"], "motivo": "Enfermos excluidos claman misericordia y Jesús los sana.", "nota": ""}]},
-{"inicio": 25671, "etiquetas": []},
-{"inicio": 25673, "etiquetas": []},
-{"inicio": 25677, "etiquetas": []},
-{"inicio": 25685, "etiquetas": []},
-{"inicio": 25689, "etiquetas": [{"tema": "3.5", "rol": "exhorta", "fuerza": 3, "clave": ["18:1", "18:7"], "motivo": "Enseña a orar siempre sin desanimarse aunque la respuesta parezca tardar.", "nota": ""}, {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["18:3", "18:7", "18:8"], "motivo": "La viuda que pide justicia es figura de quien sufre injusticia; Dios hará justicia.", "nota": ""}]},
-{"inicio": 25697, "etiquetas": [{"tema": "2.5", "rol": "consuela", "fuerza": 3, "clave": ["18:13", "18:14"], "motivo": "El que se reconoce pecador y pide misericordia vuelve a casa justificado.", "nota": ""}, {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["18:13"], "motivo": "Modelo de confesión humilde y breve ante Dios.", "nota": ""}, {"tema": "2.2", "rol": "acompaña", "fuerza": 2, "clave": ["18:13"], "motivo": "No se atreve a levantar los ojos; su vergüenza es recibida por Dios.", "nota": ""}]},
-{"inicio": 25703, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["18:16", "18:17"], "motivo": "El reino se recibe como un niño, sin méritos, y Jesús llama a acercarse.", "nota": ""}]},
-{"inicio": 25706, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["18:26", "18:27"], "motivo": "La salvación imposible para el hombre es posible para Dios.", "nota": ""}]},
-{"inicio": 25719, "etiquetas": []},
-{"inicio": 25723, "etiquetas": [{"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["18:41", "18:42"], "motivo": "Jesús se detiene ante el ciego, le pregunta qué quiere y lo sana.", "nota": ""}, {"tema": "3.5", "rol": "exhorta", "fuerza": 2, "clave": ["18:39", "18:40"], "motivo": "Aunque lo mandan callar, sigue clamando, y Jesús se detiene por él.", "nota": ""}]},
-{"inicio": 25732, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["19:9", "19:10"], "motivo": "Jesús busca al despreciado y le trae salvación a su casa.", "nota": ""}, {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["19:8"], "motivo": "El encuentro con Jesús lleva a Zaqueo a reparar el daño que hizo.", "nota": ""}]},
-{"inicio": 25742, "etiquetas": []},
-{"inicio": 25760, "etiquetas": []},
-{"inicio": 25776, "etiquetas": []},
-{"inicio": 25780, "etiquetas": []},
-{"inicio": 25788, "etiquetas": []},
-{"inicio": 25798, "etiquetas": []},
-{"inicio": 25806, "etiquetas": [{"tema": "4.1", "rol": "consuela", "fuerza": 2, "clave": ["20:36", "20:38"], "motivo": "Los muertos en Dios viven para él y resucitarán sin volver a morir.", "nota": ""}, {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["20:36", "20:38"], "motivo": "Afirma la resurrección: Dios es Dios de vivos y la muerte no es el final.", "nota": ""}]},
-{"inicio": 25820, "etiquetas": []},
-{"inicio": 25824, "etiquetas": []},
-{"inicio": 25828, "etiquetas": [{"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["21:3", "21:4"], "motivo": "Jesús ve y valora lo pequeño que da una viuda pobre más que lo de los ricos.", "nota": ""}]},
-{"inicio": 25831, "etiquetas": []},
-{"inicio": 25833, "etiquetas": [{"tema": "1.3", "rol": "exhorta", "fuerza": 2, "clave": ["21:9"], "motivo": "Ante noticias de guerras y desastres, Jesús pide no alarmarse.", "nota": ""}]},
-{"inicio": 25838, "etiquetas": [{"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["21:15", "21:18", "21:19"], "motivo": "En la persecución Jesús promete palabras, cuidado y vida por la perseverancia.", "nota": ""}, {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["21:16", "21:17"], "motivo": "Anticipa la traición de familiares y amigos por causa de la fe.", "nota": ""}]},
-{"inicio": 25846, "etiquetas": []},
-{"inicio": 25851, "etiquetas": [{"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["21:28", "21:33"], "motivo": "En medio del caos, levantar la cabeza: la redención se acerca y su palabra permanece.", "nota": "El pasaje describe angustia y juicio cósmico; puede inquietar a una persona ansiosa."}]},
-{"inicio": 25865, "etiquetas": []},
-{"inicio": 25871, "etiquetas": []},
-{"inicio": 25883, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["22:19", "22:20"], "motivo": "Jesús entrega su cuerpo y su sangre por los suyos en un nuevo pacto.", "nota": ""}, {"tema": "4.6", "rol": "acompaña", "fuerza": 2, "clave": ["22:21"], "motivo": "Jesús comparte la mesa sabiendo que un amigo lo traiciona.", "nota": ""}]},
-{"inicio": 25888, "etiquetas": []},
-{"inicio": 25895, "etiquetas": [{"tema": "3.4", "rol": "consuela", "fuerza": 3, "clave": ["22:31", "22:32"], "motivo": "Jesús ora para que la fe de Pedro no falte aunque sea zarandeado.", "nota": ""}, {"tema": "2.10", "rol": "consuela", "fuerza": 2, "clave": ["22:32"], "motivo": "Jesús ya cuenta con que Pedro vuelva después de caer.", "nota": ""}]},
-{"inicio": 25899, "etiquetas": []},
-{"inicio": 25903, "etiquetas": [{"tema": "1.2", "rol": "acompaña", "fuerza": 3, "clave": ["22:42", "22:44"], "motivo": "Jesús mismo vive una angustia extrema y la lleva a la oración.", "nota": ""}, {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["22:45"], "motivo": "Los discípulos quedan rendidos por la tristeza.", "nota": ""}]},
-{"inicio": 25911, "etiquetas": [{"tema": "4.6", "rol": "acompaña", "fuerza": 3, "clave": ["22:47", "22:48"], "motivo": "Jesús es entregado por un amigo con un beso; la traición es nombrada.", "nota": ""}]},
-{"inicio": 25918, "etiquetas": [{"tema": "2.3", "rol": "acompaña", "fuerza": 3, "clave": ["22:61", "22:62"], "motivo": "Pedro, mirado por Jesús, recuerda lo que hizo y llora amargamente.", "nota": ""}, {"tema": "2.1", "rol": "acompaña", "fuerza": 2, "clave": ["22:57", "22:61"], "motivo": "Muestra el peso de haber negado a quien se ama.", "nota": "El relato termina en el llanto; el perdón de Pedro llega en otros pasajes."}]},
-{"inicio": 25927, "etiquetas": [{"tema": "4.8", "rol": "acompaña", "fuerza": 2, "clave": ["22:63", "22:64"], "motivo": "Jesús sufre golpes, burla y humillación con los ojos vendados: la víctima es vista.", "nota": "Relato de violencia sin consuelo dentro del pasaje; no condena explícitamente a los agresores. Conviene mostrarlo junto a la resurrección."}, {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["22:63", "22:65"], "motivo": "El inocente es maltratado e insultado sin causa.", "nota": ""}]},
-{"inicio": 25930, "etiquetas": []},
-{"inicio": 25936, "etiquetas": []},
-{"inicio": 25941, "etiquetas": []},
-{"inicio": 25948, "etiquetas": [{"tema": "4.9", "rol": "acompaña", "fuerza": 3, "clave": ["23:14", "23:22", "23:23"], "motivo": "Declarado sin culpa, Jesús igual es condenado por la presión de los gritos.", "nota": ""}]},
-{"inicio": 25961, "etiquetas": [{"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["23:34"], "motivo": "En plena cruz Jesús pide perdón para quienes lo matan.", "nota": "23:29 dice 'dichosas las estériles' en contexto de desgracia; puede doler a quien no puede tener hijos."}, {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["23:34"], "motivo": "El perdón de Jesús alcanza aun a sus verdugos.", "nota": ""}]},
-{"inicio": 25974, "etiquetas": [{"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["23:42", "23:43"], "motivo": "Un condenado pide ser recordado y recibe promesa de paraíso ese mismo día.", "nota": ""}, {"tema": "2.5", "rol": "consuela", "fuerza": 2, "clave": ["23:41", "23:43"], "motivo": "Quien admite merecer su condena es recibido por Jesús igual.", "nota": ""}, {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["23:43"], "motivo": "A las puertas de la muerte, promesa de estar con Jesús hoy.", "nota": ""}]},
-{"inicio": 25979, "etiquetas": [{"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["23:46"], "motivo": "Jesús muere entregando su espíritu en manos del Padre: modelo para morir confiando.", "nota": ""}, {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["23:48", "23:49"], "motivo": "Amigos y mujeres miran de lejos la muerte del que amaban.", "nota": ""}]},
-{"inicio": 25985, "etiquetas": [{"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["23:53", "23:55", "23:56"], "motivo": "Muestra los gestos de cuidado y duelo de quienes entierran a un ser amado.", "nota": ""}]},
-{"inicio": 25992, "etiquetas": [{"tema": "4.1", "rol": "consuela", "fuerza": 3, "clave": ["24:5", "24:6"], "motivo": "Las que fueron a llorar al sepulcro escuchan que él vive.", "nota": ""}, {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["24:6", "24:7"], "motivo": "La resurrección muestra que la muerte no tiene la última palabra.", "nota": ""}]},
-{"inicio": 26004, "etiquetas": [{"tema": "1.1", "rol": "consuela", "fuerza": 3, "clave": ["24:15", "24:17", "24:32"], "motivo": "Jesús camina junto a los tristes, les pregunta por su dolor y les enciende el corazón.", "nota": ""}, {"tema": "4.1", "rol": "consuela", "fuerza": 2, "clave": ["24:17", "24:21", "24:31"], "motivo": "Dos amigos en duelo descubren que el que lloraban está vivo y con ellos.", "nota": ""}, {"tema": "3.4", "rol": "acompaña", "fuerza": 2, "clave": ["24:21", "24:27"], "motivo": "Pone en palabras la esperanza perdida y cómo Jesús reconstruye la fe.", "nota": "24:25 trae un reproche que puede sonar duro a quien duda."}]},
-{"inicio": 26027, "etiquetas": [{"tema": "3.4", "rol": "consuela", "fuerza": 3, "clave": ["24:38", "24:39"], "motivo": "Jesús no rechaza las dudas: se deja ver y tocar para que crean.", "nota": ""}, {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["24:36", "24:38"], "motivo": "Ante discípulos espantados, Jesús llega dando paz.", "nota": ""}]},
-{"inicio": 26041, "etiquetas": [{"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["24:52", "24:53"], "motivo": "Los discípulos vuelven con gran gozo y alaban a Dios.", "nota": ""}]},
-{"inicio": 28364, "etiquetas": []},
-{"inicio": 28367, "etiquetas": [{"tema": "3.2", "rol": "consuela", "fuerza": 3, "clave": ["1:8", "1:9"], "motivo": "Dios es fiel y mantendrá firmes a los suyos hasta el final.", "nota": ""}, {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["1:4", "1:5"], "motivo": "Pablo agradece la gracia que Dios dio a otros.", "nota": ""}]},
-{"inicio": 28373, "etiquetas": []},
-{"inicio": 28381, "etiquetas": [{"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["1:26", "1:27", "1:28"], "motivo": "Dios elige a los débiles y despreciados, a los que no cuentan.", "nota": ""}, {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["1:18", "1:30"], "motivo": "La cruz es poder de Dios que salva y da justicia y redención en Cristo.", "nota": ""}]},
-{"inicio": 28395, "etiquetas": [{"tema": "1.3", "rol": "acompaña", "fuerza": 2, "clave": ["2:3", "2:5"], "motivo": "Pablo cuenta su miedo y temblor, y que Dios obró igual por su poder.", "nota": ""}]},
-{"inicio": 28400, "etiquetas": [{"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["2:9"], "motivo": "Dios prepara para los que lo aman algo que nadie imaginó.", "nota": ""}]},
-{"inicio": 28411, "etiquetas": [{"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["3:3", "3:7"], "motivo": "Señala los celos y comparaciones como inmadurez; todo crecimiento viene de Dios.", "nota": ""}]},
-{"inicio": 28434, "etiquetas": [{"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["4:11", "4:12", "4:13"], "motivo": "Pablo describe ser despreciado, golpeado y difamado por Cristo, respondiendo con bien.", "nota": ""}]}
+  {
+    "inicio": 25380,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "10:20"
+        ],
+        "motivo": "La alegría verdadera es saber que el propio nombre está guardado en el cielo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25384,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25388,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25401,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "10:41",
+          "10:42"
+        ],
+        "motivo": "Jesús nombra con ternura la preocupación de Marta y la invita a lo único necesario.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25406,
+    "etiquetas": [
+      {
+        "tema": "3.5",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "11:8",
+          "11:9",
+          "11:13"
+        ],
+        "motivo": "Invita a insistir en la oración confiando en un Padre que da cosas buenas.",
+        "nota": ""
+      },
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "11:4"
+        ],
+        "motivo": "Pedir perdón a Dios va unido a perdonar a quienes nos deben.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25419,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25429,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25432,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25434,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25438,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25442,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25460,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25463,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:6",
+          "12:7"
+        ],
+        "motivo": "Dios no olvida ni a un pajarito; quien tiene miedo está cuidado hasta el detalle.",
+        "nota": "12:5 habla de temer al que puede echar al infierno; puede asustar a quien teme la condenación."
+      },
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:7"
+        ],
+        "motivo": "Cada persona vale para Dios, que conoce hasta sus cabellos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25467,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:11",
+          "12:12"
+        ],
+        "motivo": "Ante acusaciones por la fe, el Espíritu dará las palabras; no hace falta angustiarse.",
+        "nota": "12:10 sobre el pecado que no se perdona puede angustiar a quien teme haberlo cometido."
+      }
+    ]
+  },
+  {
+    "inicio": 25472,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25475,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25481,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:22",
+          "12:24",
+          "12:30"
+        ],
+        "motivo": "El Padre sabe lo que necesitamos; preocuparse no agrega nada a la vida.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:32"
+        ],
+        "motivo": "El pequeño rebaño no tiene que temer: al Padre le agrada darle el reino.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25494,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25508,
+    "etiquetas": [
+      {
+        "tema": "4.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:52",
+          "12:53"
+        ],
+        "motivo": "Reconoce que seguir a Jesús puede dividir a una familia entre padres e hijos.",
+        "nota": "Habla de división por causa de la fe, no de divorcio ni de toda familia rota."
+      }
+    ]
+  },
+  {
+    "inicio": 25513,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25516,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25519,
+    "etiquetas": [
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "13:3",
+          "13:5"
+        ],
+        "motivo": "Las desgracias no prueban culpa ajena; el llamado es a que cada uno cambie.",
+        "nota": "El 'perecerán' es una advertencia fuerte; no debe leerse como que las víctimas de tragedias fueron castigadas."
+      }
+    ]
+  },
+  {
+    "inicio": 25524,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "13:8"
+        ],
+        "motivo": "El viñador pide otro año y cuida a la higuera: hay segunda oportunidad.",
+        "nota": "13:9 menciona cortarla si no da fruto."
+      }
+    ]
+  },
+  {
+    "inicio": 25528,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "13:12",
+          "13:13",
+          "13:16"
+        ],
+        "motivo": "Jesús ve a la mujer encorvada dieciocho años, la llama y la libera.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25536,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25538,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25540,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25549,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "13:34"
+        ],
+        "motivo": "Jesús anhela reunir a los suyos como una gallina a sus pollitos.",
+        "nota": "13:35 anuncia la casa desierta; mezcla anhelo con juicio."
+      }
+    ]
+  },
+  {
+    "inicio": 25554,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "14:4"
+        ],
+        "motivo": "Jesús toma al enfermo y lo sana aunque lo vigilen.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25560,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25565,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25568,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "14:21",
+          "14:23"
+        ],
+        "motivo": "La invitación al banquete se abre a pobres y excluidos; hay lugar para entrar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25578,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25587,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25589,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:4",
+          "15:5"
+        ],
+        "motivo": "El pastor sale a buscar a la que se perdió hasta encontrarla y la carga.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:5",
+          "15:7"
+        ],
+        "motivo": "El cielo se alegra por un pecador que vuelve; Dios busca con alegría.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25596,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "15:8",
+          "15:10"
+        ],
+        "motivo": "Dios busca con cuidado lo perdido y se alegra al encontrarlo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25599,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:17",
+          "15:18",
+          "15:20"
+        ],
+        "motivo": "El hijo que se fue lejos decide volver y el padre corre a abrazarlo.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "15:18",
+          "15:21"
+        ],
+        "motivo": "Muestra el camino de reconocer el pecado y decirlo al padre.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:20"
+        ],
+        "motivo": "El padre lo ve de lejos, se compadece y lo besa antes de oír la confesión.",
+        "nota": ""
+      },
+      {
+        "tema": "2.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "15:19",
+          "15:20"
+        ],
+        "motivo": "El hijo se siente indigno de ser hijo, y el padre lo recibe igual.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25610,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:22",
+          "15:24"
+        ],
+        "motivo": "El padre restituye al hijo con honra y fiesta; el perdón es completo.",
+        "nota": ""
+      },
+      {
+        "tema": "2.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "15:22"
+        ],
+        "motivo": "Ropa, anillo y sandalias cubren la vergüenza y devuelven dignidad de hijo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25613,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "15:29",
+          "15:30",
+          "15:31"
+        ],
+        "motivo": "Pone en palabras los celos por lo que recibe otro y la respuesta del padre.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "15:28",
+          "15:31"
+        ],
+        "motivo": "El hijo mayor se enoja y el padre sale a buscarlo y le habla con ternura.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "15:29",
+          "15:30"
+        ],
+        "motivo": "Siente que años de fidelidad no fueron reconocidos; expectativa de reconocimiento rota.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25621,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25628,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25633,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25636,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25638,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25639,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "16:22",
+          "16:25"
+        ],
+        "motivo": "El pobre ignorado y enfermo es llevado por ángeles y consolado al final.",
+        "nota": "El relato describe tormento del rico; no consuela a quien teme la condenación."
+      }
+    ]
+  },
+  {
+    "inicio": 25652,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "17:3",
+          "17:4"
+        ],
+        "motivo": "Invita a confrontar al que ofende y a perdonarlo cada vez que se arrepiente.",
+        "nota": "Perdonar no exige callar el daño: el texto también manda reprender."
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "17:3",
+          "17:4"
+        ],
+        "motivo": "Encarar la ofensa y perdonar una y otra vez, sin dejar que se acumule.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25656,
+    "etiquetas": [
+      {
+        "tema": "3.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "17:5",
+          "17:6"
+        ],
+        "motivo": "Los discípulos piden más fe; Jesús muestra que una fe pequeña basta.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25658,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25662,
+    "etiquetas": [
+      {
+        "tema": "6.1",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "17:15",
+          "17:16",
+          "17:18"
+        ],
+        "motivo": "Uno solo vuelve a agradecer, y Jesús valora ese regreso agradecido.",
+        "nota": ""
+      },
+      {
+        "tema": "4.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "17:13",
+          "17:14"
+        ],
+        "motivo": "Enfermos excluidos claman misericordia y Jesús los sana.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25671,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25673,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25677,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25685,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25689,
+    "etiquetas": [
+      {
+        "tema": "3.5",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "18:1",
+          "18:7"
+        ],
+        "motivo": "Enseña a orar siempre sin desanimarse aunque la respuesta parezca tardar.",
+        "nota": ""
+      },
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "18:3",
+          "18:7",
+          "18:8"
+        ],
+        "motivo": "La viuda que pide justicia es figura de quien sufre injusticia; Dios hará justicia.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "18:1",
+          "18:7"
+        ],
+        "motivo": "Jesús enseña a seguir pidiendo sin bajar los brazos aunque la respuesta tarde.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25697,
+    "etiquetas": [
+      {
+        "tema": "2.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "18:13",
+          "18:14"
+        ],
+        "motivo": "El que se reconoce pecador y pide misericordia vuelve a casa justificado.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "18:13"
+        ],
+        "motivo": "Modelo de confesión humilde y breve ante Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "2.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "18:13"
+        ],
+        "motivo": "No se atreve a levantar los ojos; su vergüenza es recibida por Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25703,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "18:16",
+          "18:17"
+        ],
+        "motivo": "El reino se recibe como un niño, sin méritos, y Jesús llama a acercarse.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25706,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "18:26",
+          "18:27"
+        ],
+        "motivo": "La salvación imposible para el hombre es posible para Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25719,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25723,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "18:41",
+          "18:42"
+        ],
+        "motivo": "Jesús se detiene ante el ciego, le pregunta qué quiere y lo sana.",
+        "nota": ""
+      },
+      {
+        "tema": "3.5",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "18:39",
+          "18:40"
+        ],
+        "motivo": "Aunque lo mandan callar, sigue clamando, y Jesús se detiene por él.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25732,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "19:9",
+          "19:10"
+        ],
+        "motivo": "Jesús busca al despreciado y le trae salvación a su casa.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "19:8"
+        ],
+        "motivo": "El encuentro con Jesús lleva a Zaqueo a reparar el daño que hizo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25742,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25760,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25776,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25780,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25788,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25798,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25806,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "20:36",
+          "20:38"
+        ],
+        "motivo": "Los muertos en Dios viven para él y resucitarán sin volver a morir.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "20:36",
+          "20:38"
+        ],
+        "motivo": "Afirma la resurrección: Dios es Dios de vivos y la muerte no es el final.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25820,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25824,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25828,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "21:3",
+          "21:4"
+        ],
+        "motivo": "Jesús ve y valora lo pequeño que da una viuda pobre más que lo de los ricos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25831,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25833,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "21:9"
+        ],
+        "motivo": "Ante noticias de guerras y desastres, Jesús pide no alarmarse.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25838,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "21:15",
+          "21:18",
+          "21:19"
+        ],
+        "motivo": "En la persecución Jesús promete palabras, cuidado y vida por la perseverancia.",
+        "nota": ""
+      },
+      {
+        "tema": "4.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "21:16",
+          "21:17"
+        ],
+        "motivo": "Anticipa la traición de familiares y amigos por causa de la fe.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25846,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25851,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "21:28",
+          "21:33"
+        ],
+        "motivo": "En medio del caos, levantar la cabeza: la redención se acerca y su palabra permanece.",
+        "nota": "El pasaje describe angustia y juicio cósmico; puede inquietar a una persona ansiosa."
+      }
+    ]
+  },
+  {
+    "inicio": 25865,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25871,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25883,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "22:19",
+          "22:20"
+        ],
+        "motivo": "Jesús entrega su cuerpo y su sangre por los suyos en un nuevo pacto.",
+        "nota": ""
+      },
+      {
+        "tema": "4.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:21"
+        ],
+        "motivo": "Jesús comparte la mesa sabiendo que un amigo lo traiciona.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25888,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25895,
+    "etiquetas": [
+      {
+        "tema": "3.4",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "22:31",
+          "22:32"
+        ],
+        "motivo": "Jesús ora para que la fe de Pedro no falte aunque sea zarandeado.",
+        "nota": ""
+      },
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "22:32"
+        ],
+        "motivo": "Jesús ya cuenta con que Pedro vuelva después de caer.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25899,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25903,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "22:42",
+          "22:44"
+        ],
+        "motivo": "Jesús mismo vive una angustia extrema y la lleva a la oración.",
+        "nota": ""
+      },
+      {
+        "tema": "1.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:45"
+        ],
+        "motivo": "Los discípulos quedan rendidos por la tristeza.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25911,
+    "etiquetas": [
+      {
+        "tema": "4.6",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "22:47",
+          "22:48"
+        ],
+        "motivo": "Jesús es entregado por un amigo con un beso; la traición es nombrada.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25918,
+    "etiquetas": [
+      {
+        "tema": "2.3",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "22:61",
+          "22:62"
+        ],
+        "motivo": "Pedro, mirado por Jesús, recuerda lo que hizo y llora amargamente.",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:57",
+          "22:61"
+        ],
+        "motivo": "Muestra el peso de haber negado a quien se ama.",
+        "nota": "El relato termina en el llanto; el perdón de Pedro llega en otros pasajes."
+      }
+    ]
+  },
+  {
+    "inicio": 25927,
+    "etiquetas": [
+      {
+        "tema": "4.8",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:63",
+          "22:64"
+        ],
+        "motivo": "Jesús sufre golpes, burla y humillación con los ojos vendados: la víctima es vista.",
+        "nota": "Relato de violencia sin consuelo dentro del pasaje; no condena explícitamente a los agresores. Conviene mostrarlo junto a la resurrección."
+      },
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "22:63",
+          "22:65"
+        ],
+        "motivo": "El inocente es maltratado e insultado sin causa.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25930,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25936,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25941,
+    "etiquetas": []
+  },
+  {
+    "inicio": 25948,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "23:14",
+          "23:22",
+          "23:23"
+        ],
+        "motivo": "Declarado sin culpa, Jesús igual es condenado por la presión de los gritos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25961,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "23:34"
+        ],
+        "motivo": "En plena cruz Jesús pide perdón para quienes lo matan.",
+        "nota": "23:29 dice 'dichosas las estériles' en contexto de desgracia; puede doler a quien no puede tener hijos."
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:34"
+        ],
+        "motivo": "El perdón de Jesús alcanza aun a sus verdugos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25974,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "23:42",
+          "23:43"
+        ],
+        "motivo": "Un condenado pide ser recordado y recibe promesa de paraíso ese mismo día.",
+        "nota": ""
+      },
+      {
+        "tema": "2.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:41",
+          "23:43"
+        ],
+        "motivo": "Quien admite merecer su condena es recibido por Jesús igual.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:43"
+        ],
+        "motivo": "A las puertas de la muerte, promesa de estar con Jesús hoy.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25979,
+    "etiquetas": [
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:46"
+        ],
+        "motivo": "Jesús muere entregando su espíritu en manos del Padre: modelo para morir confiando.",
+        "nota": ""
+      },
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "23:48",
+          "23:49"
+        ],
+        "motivo": "Amigos y mujeres miran de lejos la muerte del que amaban.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25985,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "23:53",
+          "23:55",
+          "23:56"
+        ],
+        "motivo": "Muestra los gestos de cuidado y duelo de quienes entierran a un ser amado.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 25992,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "24:5",
+          "24:6"
+        ],
+        "motivo": "Las que fueron a llorar al sepulcro escuchan que él vive.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:6",
+          "24:7"
+        ],
+        "motivo": "La resurrección muestra que la muerte no tiene la última palabra.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 26004,
+    "etiquetas": [
+      {
+        "tema": "1.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "24:15",
+          "24:17",
+          "24:32"
+        ],
+        "motivo": "Jesús camina junto a los tristes, les pregunta por su dolor y les enciende el corazón.",
+        "nota": ""
+      },
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:17",
+          "24:21",
+          "24:31"
+        ],
+        "motivo": "Dos amigos en duelo descubren que el que lloraban está vivo y con ellos.",
+        "nota": ""
+      },
+      {
+        "tema": "3.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "24:21",
+          "24:27"
+        ],
+        "motivo": "Pone en palabras la esperanza perdida y cómo Jesús reconstruye la fe.",
+        "nota": "24:25 trae un reproche que puede sonar duro a quien duda."
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "24:17",
+          "24:21",
+          "24:32"
+        ],
+        "motivo": "Discípulos tristes porque lo que esperaban de Jesús no pasó; él camina con ellos.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "24:21",
+          "24:32"
+        ],
+        "motivo": "Vuelven a casa dándose por vencidos hasta que Jesús les reaviva el corazón.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 26027,
+    "etiquetas": [
+      {
+        "tema": "3.4",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "24:38",
+          "24:39"
+        ],
+        "motivo": "Jesús no rechaza las dudas: se deja ver y tocar para que crean.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:36",
+          "24:38"
+        ],
+        "motivo": "Ante discípulos espantados, Jesús llega dando paz.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 26041,
+    "etiquetas": [
+      {
+        "tema": "6.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "24:52",
+          "24:53"
+        ],
+        "motivo": "Los discípulos vuelven con gran gozo y alaban a Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28364,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28367,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:8",
+          "1:9"
+        ],
+        "motivo": "Dios es fiel y mantendrá firmes a los suyos hasta el final.",
+        "nota": ""
+      },
+      {
+        "tema": "6.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "1:4",
+          "1:5"
+        ],
+        "motivo": "Pablo agradece la gracia que Dios dio a otros.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28373,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28381,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:26",
+          "1:27",
+          "1:28"
+        ],
+        "motivo": "Dios elige a los débiles y despreciados, a los que no cuentan.",
+        "nota": ""
+      },
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "1:18",
+          "1:30"
+        ],
+        "motivo": "La cruz es poder de Dios que salva y da justicia y redención en Cristo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28395,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:3",
+          "2:5"
+        ],
+        "motivo": "Pablo cuenta su miedo y temblor, y que Dios obró igual por su poder.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28400,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:9"
+        ],
+        "motivo": "Dios prepara para los que lo aman algo que nadie imaginó.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28411,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:3",
+          "3:7"
+        ],
+        "motivo": "Señala los celos y comparaciones como inmadurez; todo crecimiento viene de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28434,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "4:11",
+          "4:12",
+          "4:13"
+        ],
+        "motivo": "Pablo describe ser despreciado, golpeado y difamado por Cristo, respondiendo con bien.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:12",
+          "4:13"
+        ],
+        "motivo": "Ante insultos y difamación, responder con bendición y bondad en vez de devolver.",
+        "nota": ""
+      }
+    ]
+  }
 ]

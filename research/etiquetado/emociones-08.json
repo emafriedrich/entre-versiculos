@@ -1,0 +1,485 @@
+[
+ {
+  "inicio": 23598,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23610,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23619,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23625,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23631,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23634,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23643,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23648,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23654,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23662,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23665,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23673,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23677,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23685,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23693,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23700,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23714,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "17:16",
+     "17:17"
+    ],
+    "motivo": "Un padre al que los discípulos no pudieron ayudar encuentra respuesta en Jesús.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23722,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23724,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23728,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23734,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23739,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23742,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "18:15"
+    ],
+    "motivo": "Enseña a hablar la ofensa con el hermano en vez de guardarla.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23746,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23748,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "18:21",
+     "18:22",
+     "18:33"
+    ],
+    "motivo": "Perdonar sin límite al que nos debe, recordando cuánto se nos perdonó.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23763,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23775,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23778,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23793,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "20:10",
+     "20:13",
+     "20:15"
+    ],
+    "motivo": "Los obreros esperaban más y se quejan; el dueño corrige su mirada.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23809,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23812,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23817,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23821,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23827,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23835,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23838,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23844,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23849,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23854,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23859,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23873,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23887,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23895,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23906,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23913,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23919,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23931,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23955,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23958,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23960,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23986,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24009,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24022,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24039,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24055,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24060,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24068,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24071,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24085,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24088,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24090,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "26:40",
+     "26:43"
+    ],
+    "motivo": "Jesús pide compañía a sus amigos en su angustia y ellos se duermen.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 24101,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "26:51",
+     "26:52"
+    ],
+    "motivo": "Ante la injusticia, Jesús frena la reacción violenta de su discípulo.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 24111,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24123,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24130,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24132,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24140,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24144,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24160,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24186,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24191,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24196,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24206,
+  "etiquetas": []
+ },
+ {
+  "inicio": 24211,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26045,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26063,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26073,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26079,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26087,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26096,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26108,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26121,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26136,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26142,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26163,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26199,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26211,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "5:6",
+     "5:7",
+     "5:8"
+    ],
+    "motivo": "Tras treinta y ocho años sin ayuda, Jesús levanta al que ya no esperaba nada.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26229,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26236,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26258,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26273,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26279,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26282,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26317,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "6:66",
+     "6:67",
+     "6:68"
+    ],
+    "motivo": "Muchos se van defraudados por Jesús; Pedro elige quedarse porque no hay a quién ir.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26329,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26338,
+  "etiquetas": []
+ }
+]

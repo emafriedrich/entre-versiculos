@@ -71,17 +71,6 @@
     "inicio": 80,
     "etiquetas": [
       {
-        "tema": "1.6",
-        "rol": "exhorta",
-        "fuerza": 3,
-        "clave": [
-          "4:6",
-          "4:7"
-        ],
-        "motivo": "Dios confronta el enojo de Caín y le pide dominarlo antes de que lo domine.",
-        "nota": "El relato termina en homicidio y castigo; el consuelo es solo la protección de 4:15."
-      },
-      {
         "tema": "2.7",
         "rol": "exhorta",
         "fuerza": 2,
@@ -90,6 +79,18 @@
         ],
         "motivo": "El pecado acecha como fiera a la puerta y hay que resistirlo.",
         "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:5",
+          "4:6",
+          "4:7"
+        ],
+        "motivo": "Dios confronta a Caín enojado y le pide dominar el impulso antes de que lo domine.",
+        "nota": "Termina en fratricidio; leer la advertencia, no solo el desenlace."
       }
     ]
   },
@@ -256,6 +257,18 @@
           "15:6"
         ],
         "motivo": "Abram cree a Dios y eso le es contado como justicia.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "15:2",
+          "15:3",
+          "15:5"
+        ],
+        "motivo": "Abram le reclama a Dios una promesa que no ve cumplida, y Dios le responde.",
         "nota": ""
       }
     ]
@@ -559,6 +572,18 @@
           "27:35"
         ],
         "motivo": "Favoritismos y engaño dentro de casa dejan a la familia dividida.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "27:34",
+          "27:36",
+          "27:38"
+        ],
+        "motivo": "Esaú llora ante su padre al quedarse sin la bendición que esperaba recibir.",
         "nota": ""
       }
     ]

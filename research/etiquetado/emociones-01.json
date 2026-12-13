@@ -1,0 +1,397 @@
+[
+ {
+  "inicio": 13940,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13946,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13958,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13966,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13974,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13986,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13996,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14013,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14022,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14042,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14060,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14067,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14075,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14081,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14088,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14093,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14104,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14119,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14169,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14183,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14192,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14205,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "22:1",
+     "22:2",
+     "22:5"
+    ],
+    "motivo": "Clama a Dios y no recibe respuesta, aunque otros que confiaron sí fueron librados.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14236,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14242,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14252,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14274,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14286,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "27:13",
+     "27:14"
+    ],
+    "motivo": "Casi perdió la esperanza; se anima a esperar en Dios, cobrar ánimo y ser fuerte.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14300,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14309,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14320,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14332,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "31:24"
+    ],
+    "motivo": "Tras fuerzas agotadas, llama a los que esperan en Dios a ser valientes y cobrar ánimo.",
+    "nota": ""
+   },
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "31:11",
+     "31:12"
+    ],
+    "motivo": "Amigos y vecinos se alejan y lo olvidan cuando más los necesitaba.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14356,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14367,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14389,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14411,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14439,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14451,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "37:1",
+     "37:7",
+     "37:8"
+    ],
+    "motivo": "Enseña a dejar la ira ante la injusticia y descansar en Dios.",
+    "nota": ""
+   },
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "37:1",
+     "37:7"
+    ],
+    "motivo": "No seguir carcomiéndose por el éxito de los malvados; confiar y esperar.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14491,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "38:11"
+    ],
+    "motivo": "Amigos y parientes se apartan en la enfermedad; esperaba compañía y no la tuvo.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14513,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "39:1",
+     "39:2",
+     "39:3"
+    ],
+    "motivo": "El enojo contenido le arde por dentro hasta que lo lleva a Dios.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14526,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14543,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14556,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "42:5",
+     "42:11"
+    ],
+    "motivo": "Se habla a su alma abatida y la anima a seguir esperando en Dios.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14567,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "43:5"
+    ],
+    "motivo": "Ante el abatimiento, se anima a esperar en Dios y volver a alabarlo.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14572,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "44:9",
+     "44:17",
+     "44:23"
+    ],
+    "motivo": "Fieles a Dios, sienten que él no actuó como antes; reclamo honesto de expectativa rota.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 14598,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14615,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14626,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14635,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14649,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14669,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14692,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14711,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14720,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14726,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14733,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14756,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14769,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14780,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14791,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14808,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14820,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14828,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14840,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14851,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14861,
+  "etiquetas": []
+ },
+ {
+  "inicio": 14874,
+  "etiquetas": []
+ }
+]

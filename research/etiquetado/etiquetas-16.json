@@ -1,169 +1,1083 @@
 [
-{"inicio": 28455, "etiquetas": []},
-{"inicio": 28468, "etiquetas": [
-  {"tema": "2.2", "rol": "consuela", "fuerza": 2, "clave": ["6:11"], "motivo": "Lo que fuiste no te define: Dios ya te lavó y te declaró justo.", "nota": "6:9-10 enumera quiénes no heredarán el reino; leído solo puede hundir a quien carga vergüenza. El consuelo está en 6:11."},
-  {"tema": "2.9", "rol": "consuela", "fuerza": 2, "clave": ["6:11"], "motivo": "Quien cayó en pecado sexual puede ser lavado y santificado por Jesús.", "nota": "6:9-10 enumera quiénes no heredarán el reino (incluye prácticas sexuales); puede herir si se lee sin 6:11."}
-]},
-{"inicio": 28479, "etiquetas": [
-  {"tema": "2.9", "rol": "exhorta", "fuerza": 3, "clave": ["6:18", "6:19", "6:20"], "motivo": "Invita a huir de la inmoralidad sexual porque el cuerpo pertenece a Dios y es valioso.", "nota": ""},
-  {"tema": "2.8", "rol": "exhorta", "fuerza": 2, "clave": ["6:12"], "motivo": "Llama a no dejarse dominar por nada, aunque esté permitido.", "nota": ""}
-]},
-{"inicio": 28488, "etiquetas": [
-  {"tema": "4.7", "rol": "exhorta", "fuerza": 2, "clave": ["7:15"], "motivo": "Habla de separaciones matrimoniales y recuerda que Dios llama a vivir en paz.", "nota": "7:10-11 (quedarse sin casar o reconciliarse) puede herir a quien se divorció o fue abandonado; conviene leerlo con acompañamiento pastoral."}
-]},
-{"inicio": 28528, "etiquetas": []},
-{"inicio": 28541, "etiquetas": []},
-{"inicio": 28568, "etiquetas": [
-  {"tema": "2.7", "rol": "consuela", "fuerza": 3, "clave": ["10:13"], "motivo": "Tu tentación no es única y Dios fiel da siempre una salida para resistir.", "nota": ""},
-  {"tema": "2.8", "rol": "consuela", "fuerza": 2, "clave": ["10:13"], "motivo": "Promesa de que Dios abre una salida en medio de lo que nos domina.", "nota": "Leído por quien recayó puede sonar a reproche ('podías resistir'); no reemplaza ayuda profesional."}
-]},
-{"inicio": 28581, "etiquetas": []},
-{"inicio": 28590, "etiquetas": []},
-{"inicio": 28602, "etiquetas": []},
-{"inicio": 28617, "etiquetas": []},
-{"inicio": 28627, "etiquetas": [
-  {"tema": "3.8", "rol": "consuela", "fuerza": 2, "clave": ["11:31", "11:32"], "motivo": "La corrección de Dios busca que no seamos condenados, no destruirnos.", "nota": "11:27-30 (comer indignamente, enfermos y muertos) puede asustar a conciencias escrupulosas."}
-]},
-{"inicio": 28635, "etiquetas": []},
-{"inicio": 28646, "etiquetas": [
-  {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["12:15", "12:22", "12:27"], "motivo": "Aunque te sientas menos, sos parte necesaria del cuerpo; los débiles son imprescindibles.", "nota": ""},
-  {"tema": "1.9", "rol": "consuela", "fuerza": 2, "clave": ["12:15", "12:18"], "motivo": "Compararse con otros miembros no quita tu lugar; Dios te puso donde quiso.", "nota": ""}
-]},
-{"inicio": 28666, "etiquetas": [
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["13:5"], "motivo": "El amor no se irrita ni guarda rencor; invita a soltar la amargura.", "nota": ""},
-  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["13:4"], "motivo": "El amor no envidia; propone un camino distinto a la comparación.", "nota": ""}
-]},
-{"inicio": 28679, "etiquetas": []},
-{"inicio": 28719, "etiquetas": [
-  {"tema": "4.1", "rol": "consuela", "fuerza": 3, "clave": ["15:20", "15:22", "15:52"], "motivo": "Los que murieron en Cristo resucitarán; la muerte no tiene la última palabra.", "nota": ""},
-  {"tema": "4.5", "rol": "consuela", "fuerza": 3, "clave": ["15:54", "15:55", "15:57"], "motivo": "La muerte será vencida y transformada en vida incorruptible gracias a Cristo.", "nota": ""},
-  {"tema": "2.6", "rol": "consuela", "fuerza": 2, "clave": ["15:9", "15:10"], "motivo": "Pablo, que persiguió a la iglesia, se sabe indigno pero transformado por la gracia.", "nota": ""},
-  {"tema": "3.4", "rol": "anuncia", "fuerza": 2, "clave": ["15:6", "15:14", "15:20"], "motivo": "Enfrenta la duda sobre la resurrección con testigos y muestra qué está en juego.", "nota": ""}
-]},
-{"inicio": 28777, "etiquetas": []},
-{"inicio": 28781, "etiquetas": []},
-{"inicio": 28789, "etiquetas": []},
-{"inicio": 29058, "etiquetas": []},
-{"inicio": 29063, "etiquetas": []},
-{"inicio": 29092, "etiquetas": []},
-{"inicio": 29096, "etiquetas": [
-  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["2:16", "2:20"], "motivo": "Nadie se salva por cumplir reglas; se recibe la justicia por la fe en Cristo.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["2:20"], "motivo": "Afirma en primera persona que Cristo me amó y dio su vida por mí.", "nota": ""}
-]},
-{"inicio": 29103, "etiquetas": [
-  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["3:11", "3:13"], "motivo": "Cristo cargó la maldición para que la bendición llegue por la fe.", "nota": ""}
-]},
-{"inicio": 29121, "etiquetas": []},
-{"inicio": 29125, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["3:26", "4:6", "4:7"], "motivo": "Por la fe sos hijo y heredero; el Espíritu en vos llama Padre a Dios.", "nota": ""},
-  {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["3:28", "4:7"], "motivo": "Ya no esclavo sino hijo: tu valor viene de la adopción de Dios.", "nota": ""}
-]},
-{"inicio": 29139, "etiquetas": [
-  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["4:9"], "motivo": "Pregunta dolida a quienes, conociendo a Dios, vuelven a lo que los esclavizaba.", "nota": ""}
-]},
-{"inicio": 29143, "etiquetas": []},
-{"inicio": 29152, "etiquetas": []},
-{"inicio": 29163, "etiquetas": []},
-{"inicio": 29178, "etiquetas": [
-  {"tema": "2.7", "rol": "exhorta", "fuerza": 3, "clave": ["5:16", "5:17", "5:24"], "motivo": "Describe la lucha interna entre deseos y Espíritu, y llama a andar guiado por él.", "nota": "5:21 advierte que quienes practican esas obras no heredarán el reino; puede asustar a quien lucha y recae."},
-  {"tema": "2.8", "rol": "exhorta", "fuerza": 2, "clave": ["5:16", "5:23"], "motivo": "El dominio propio aparece como fruto del Espíritu frente a borracheras y desenfreno.", "nota": "5:21 menciona borracheras entre quienes no heredarán el reino; leído suelto puede herir."},
-  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["5:26"], "motivo": "Llama a no provocarse ni envidiarse unos a otros.", "nota": ""}
-]},
-{"inicio": 29189, "etiquetas": [
-  {"tema": "1.7", "rol": "exhorta", "fuerza": 2, "clave": ["6:9"], "motivo": "Anima a no cansarse de hacer el bien: la cosecha llega a su tiempo.", "nota": ""},
-  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["6:4"], "motivo": "Invita a mirar la propia obra sin medirse con los demás.", "nota": ""}
-]},
-{"inicio": 29199, "etiquetas": []},
-{"inicio": 29206, "etiquetas": []},
-{"inicio": 29207, "etiquetas": []},
-{"inicio": 29209, "etiquetas": []},
-{"inicio": 29210, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["1:4"], "motivo": "Dios te eligió antes de crear el mundo; tu lugar no depende de vos.", "nota": ""}
-]},
-{"inicio": 29211, "etiquetas": [
-  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["1:5", "1:6"], "motivo": "Por amor Dios decidió adoptarnos como hijos, por pura gracia.", "nota": ""}
-]},
-{"inicio": 29213, "etiquetas": [
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["1:7", "1:8"], "motivo": "En Cristo hay perdón completo de los pecados según la riqueza de su gracia.", "nota": ""},
-  {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["1:7"], "motivo": "La culpa encuentra respuesta: el perdón ya fue pagado con la sangre de Cristo.", "nota": ""}
-]},
-{"inicio": 29219, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 3, "clave": ["1:13"], "motivo": "Quien creyó el evangelio quedó sellado por el Espíritu Santo.", "nota": ""}
-]},
-{"inicio": 29220, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["1:14"], "motivo": "El Espíritu es la garantía de la herencia prometida.", "nota": ""}
-]},
-{"inicio": 29221, "etiquetas": []},
-{"inicio": 29230, "etiquetas": [
-  {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["2:4", "2:5", "2:8"], "motivo": "La salvación es regalo de Dios recibido por fe, no ganado por obras.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["2:4", "2:5"], "motivo": "Dios nos amó y nos dio vida cuando estábamos muertos en nuestros pecados.", "nota": ""},
-  {"tema": "2.5", "rol": "consuela", "fuerza": 2, "clave": ["2:3", "2:4"], "motivo": "Reconoce que todos vivíamos en pecado, pero la misericordia de Dios fue mayor.", "nota": ""}
-]},
-{"inicio": 29240, "etiquetas": [
-  {"tema": "3.6", "rol": "consuela", "fuerza": 2, "clave": ["2:13", "2:18"], "motivo": "Los que estaban lejos fueron acercados y tienen acceso al Padre.", "nota": ""},
-  {"tema": "1.4", "rol": "consuela", "fuerza": 2, "clave": ["2:19"], "motivo": "Ya no sos extranjero: pertenecés a la familia de Dios.", "nota": ""}
-]},
-{"inicio": 29252, "etiquetas": []},
-{"inicio": 29265, "etiquetas": [
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["3:17", "3:18", "3:19"], "motivo": "Oración para comprender un amor de Cristo inmenso, que supera todo conocimiento.", "nota": ""},
-  {"tema": "1.7", "rol": "consuela", "fuerza": 2, "clave": ["3:16", "3:20"], "motivo": "Pide que Dios fortalezca por dentro a quien ya no tiene fuerzas.", "nota": ""}
-]},
-{"inicio": 29273, "etiquetas": []},
-{"inicio": 29289, "etiquetas": [
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 3, "clave": ["4:26", "4:31"], "motivo": "Reconoce el enojo pero pide no dejarlo crecer y quitar toda amargura.", "nota": ""},
-  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["4:32"], "motivo": "Perdonar a otros como Dios nos perdonó en Cristo.", "nota": ""},
-  {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["4:22", "4:23", "4:24"], "motivo": "Invita a dejar la vieja manera de vivir y ser renovado por dentro.", "nota": ""}
-]},
-{"inicio": 29305, "etiquetas": [
-  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["5:14"], "motivo": "Llamado a despertar del sueño espiritual con la promesa de que Cristo alumbrará.", "nota": ""},
-  {"tema": "2.8", "rol": "exhorta", "fuerza": 2, "clave": ["5:18"], "motivo": "Contrapone emborracharse con dejarse llenar por el Espíritu.", "nota": ""},
-  {"tema": "2.9", "rol": "exhorta", "fuerza": 2, "clave": ["5:3", "5:8"], "motivo": "Antes oscuridad, ahora luz: llama a dejar la inmoralidad sexual.", "nota": "5:5-6 dice que el inmoral sexual no tiene herencia en el reino; puede hundir a quien lucha con esto."}
-]},
-{"inicio": 29325, "etiquetas": []},
-{"inicio": 29338, "etiquetas": []},
-{"inicio": 29342, "etiquetas": []},
-{"inicio": 29347, "etiquetas": [
-  {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["6:10", "6:13"], "motivo": "Anima a fortalecerse en Dios para resistir y mantenerse firme en el día malo.", "nota": ""}
-]},
-{"inicio": 29358, "etiquetas": []},
-{"inicio": 30541, "etiquetas": [
-  {"tema": "3.4", "rol": "anuncia", "fuerza": 2, "clave": ["1:1", "1:3"], "motivo": "Testimonio de quienes vieron y tocaron a Jesús, ofrecido para que otros crean.", "nota": ""}
-]},
-{"inicio": 30545, "etiquetas": [
-  {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["1:8", "1:9"], "motivo": "Invita a reconocer y confesar el pecado, con la promesa del perdón.", "nota": ""},
-  {"tema": "2.1", "rol": "consuela", "fuerza": 3, "clave": ["1:7", "1:9"], "motivo": "La sangre de Jesús limpia de todo pecado; Dios es fiel para perdonar.", "nota": ""}
-]},
-{"inicio": 30551, "etiquetas": [
-  {"tema": "2.7", "rol": "consuela", "fuerza": 3, "clave": ["2:1", "2:2"], "motivo": "Si volvés a caer, Jesús es tu abogado ante el Padre.", "nota": ""},
-  {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["2:2"], "motivo": "Cristo cargó con nuestros pecados como sacrificio de expiación.", "nota": ""}
-]},
-{"inicio": 30557, "etiquetas": [
-  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["2:12"], "motivo": "Asegura a los creyentes que sus pecados ya están perdonados.", "nota": ""},
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["2:9", "2:10", "2:11"], "motivo": "El odio al hermano deja a oscuras; amar devuelve a la luz.", "nota": ""}
-]},
-{"inicio": 30568, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["2:24", "2:25", "2:28"], "motivo": "Dios prometió vida eterna a quienes permanecen en el Hijo.", "nota": ""}
-]},
-{"inicio": 30580, "etiquetas": [
-  {"tema": "2.6", "rol": "consuela", "fuerza": 3, "clave": ["3:19", "3:20"], "motivo": "Aunque tu propio corazón te condene, Dios es mayor y lo conoce todo.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["3:1", "3:16"], "motivo": "El Padre nos ama tanto que nos llama hijos, y lo somos.", "nota": ""},
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["3:2", "3:14", "3:24"], "motivo": "Da señales concretas para saber que pasamos de muerte a vida.", "nota": "3:6-10 (quien nace de Dios no sigue pecando) puede angustiar a quien lucha con un pecado; el contexto es la práctica habitual, no la caída."}
-]},
-{"inicio": 30604, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["4:4"], "motivo": "El que está en vos es mayor que cualquier poder del mundo.", "nota": ""}
-]},
-{"inicio": 30610, "etiquetas": [
-  {"tema": "3.8", "rol": "consuela", "fuerza": 3, "clave": ["4:17", "4:18"], "motivo": "El amor de Dios echa fuera el miedo al castigo y da confianza ante el juicio.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["4:9", "4:10", "4:16"], "motivo": "Dios es amor y nos amó primero, enviando a su Hijo por nuestros pecados.", "nota": ""}
-]},
-{"inicio": 30625, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["5:1", "5:4"], "motivo": "Todo el que cree que Jesús es el Cristo ha nacido de Dios.", "nota": ""}
-]},
-{"inicio": 30630, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["5:11", "5:12"], "motivo": "Dios dio vida eterna en su Hijo: quien lo tiene, tiene la vida.", "nota": ""}
-]},
-{"inicio": 30637, "etiquetas": [
-  {"tema": "3.2", "rol": "consuela", "fuerza": 3, "clave": ["5:13"], "motivo": "Escrito para que el creyente sepa con certeza que tiene vida eterna.", "nota": "5:16-17 (pecado que lleva a muerte) puede asustar a quien teme haberlo cometido."},
-  {"tema": "3.5", "rol": "consuela", "fuerza": 2, "clave": ["5:14", "5:15"], "motivo": "Confianza en que Dios escucha lo que le pedimos según su voluntad.", "nota": "Leído por quien no ve respuesta puede sonar a 'no pediste bien'."}
-]}
+  {
+    "inicio": 28455,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28468,
+    "etiquetas": [
+      {
+        "tema": "2.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "6:11"
+        ],
+        "motivo": "Lo que fuiste no te define: Dios ya te lavó y te declaró justo.",
+        "nota": "6:9-10 enumera quiénes no heredarán el reino; leído solo puede hundir a quien carga vergüenza. El consuelo está en 6:11."
+      },
+      {
+        "tema": "2.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "6:11"
+        ],
+        "motivo": "Quien cayó en pecado sexual puede ser lavado y santificado por Jesús.",
+        "nota": "6:9-10 enumera quiénes no heredarán el reino (incluye prácticas sexuales); puede herir si se lee sin 6:11."
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:7"
+        ],
+        "motivo": "Propone soportar el agravio antes que vivir en pleito con el hermano.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28479,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "6:18",
+          "6:19",
+          "6:20"
+        ],
+        "motivo": "Invita a huir de la inmoralidad sexual porque el cuerpo pertenece a Dios y es valioso.",
+        "nota": ""
+      },
+      {
+        "tema": "2.8",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:12"
+        ],
+        "motivo": "Llama a no dejarse dominar por nada, aunque esté permitido.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28488,
+    "etiquetas": [
+      {
+        "tema": "4.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "7:15"
+        ],
+        "motivo": "Habla de separaciones matrimoniales y recuerda que Dios llama a vivir en paz.",
+        "nota": "7:10-11 (quedarse sin casar o reconciliarse) puede herir a quien se divorció o fue abandonado; conviene leerlo con acompañamiento pastoral."
+      }
+    ]
+  },
+  {
+    "inicio": 28528,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28541,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28568,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "10:13"
+        ],
+        "motivo": "Tu tentación no es única y Dios fiel da siempre una salida para resistir.",
+        "nota": ""
+      },
+      {
+        "tema": "2.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "10:13"
+        ],
+        "motivo": "Promesa de que Dios abre una salida en medio de lo que nos domina.",
+        "nota": "Leído por quien recayó puede sonar a reproche ('podías resistir'); no reemplaza ayuda profesional."
+      }
+    ]
+  },
+  {
+    "inicio": 28581,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28590,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28602,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28617,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28627,
+    "etiquetas": [
+      {
+        "tema": "3.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "11:31",
+          "11:32"
+        ],
+        "motivo": "La corrección de Dios busca que no seamos condenados, no destruirnos.",
+        "nota": "11:27-30 (comer indignamente, enfermos y muertos) puede asustar a conciencias escrupulosas."
+      }
+    ]
+  },
+  {
+    "inicio": 28635,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28646,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:15",
+          "12:22",
+          "12:27"
+        ],
+        "motivo": "Aunque te sientas menos, sos parte necesaria del cuerpo; los débiles son imprescindibles.",
+        "nota": ""
+      },
+      {
+        "tema": "1.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:15",
+          "12:18"
+        ],
+        "motivo": "Compararse con otros miembros no quita tu lugar; Dios te puso donde quiso.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28666,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "13:4"
+        ],
+        "motivo": "El amor no envidia; propone un camino distinto a la comparación.",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "13:5",
+          "13:7"
+        ],
+        "motivo": "El amor no lleva cuenta de las ofensas ni guarda rencor.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "13:4",
+          "13:5"
+        ],
+        "motivo": "El amor es paciente y no se irrita con facilidad.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28679,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28719,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:20",
+          "15:22",
+          "15:52"
+        ],
+        "motivo": "Los que murieron en Cristo resucitarán; la muerte no tiene la última palabra.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "15:54",
+          "15:55",
+          "15:57"
+        ],
+        "motivo": "La muerte será vencida y transformada en vida incorruptible gracias a Cristo.",
+        "nota": ""
+      },
+      {
+        "tema": "2.6",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "15:9",
+          "15:10"
+        ],
+        "motivo": "Pablo, que persiguió a la iglesia, se sabe indigno pero transformado por la gracia.",
+        "nota": ""
+      },
+      {
+        "tema": "3.4",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "15:6",
+          "15:14",
+          "15:20"
+        ],
+        "motivo": "Enfrenta la duda sobre la resurrección con testigos y muestra qué está en juego.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "15:58"
+        ],
+        "motivo": "Seguir firmes porque el esfuerzo hecho para el Señor no se pierde.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28777,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28781,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28789,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29058,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29063,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29092,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29096,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "2:16",
+          "2:20"
+        ],
+        "motivo": "Nadie se salva por cumplir reglas; se recibe la justicia por la fe en Cristo.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:20"
+        ],
+        "motivo": "Afirma en primera persona que Cristo me amó y dio su vida por mí.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29103,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "3:11",
+          "3:13"
+        ],
+        "motivo": "Cristo cargó la maldición para que la bendición llegue por la fe.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29121,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29125,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:26",
+          "4:6",
+          "4:7"
+        ],
+        "motivo": "Por la fe sos hijo y heredero; el Espíritu en vos llama Padre a Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:28",
+          "4:7"
+        ],
+        "motivo": "Ya no esclavo sino hijo: tu valor viene de la adopción de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29139,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:9"
+        ],
+        "motivo": "Pregunta dolida a quienes, conociendo a Dios, vuelven a lo que los esclavizaba.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29143,
+    "etiquetas": [
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "4:15",
+          "4:16",
+          "4:19"
+        ],
+        "motivo": "Pablo, dolido porque quienes lo querían se apartaron, expresa su desilusión sin dejar de amarlos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29152,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29163,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29178,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "5:16",
+          "5:17",
+          "5:24"
+        ],
+        "motivo": "Describe la lucha interna entre deseos y Espíritu, y llama a andar guiado por él.",
+        "nota": "5:21 advierte que quienes practican esas obras no heredarán el reino; puede asustar a quien lucha y recae."
+      },
+      {
+        "tema": "2.8",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:16",
+          "5:23"
+        ],
+        "motivo": "El dominio propio aparece como fruto del Espíritu frente a borracheras y desenfreno.",
+        "nota": "5:21 menciona borracheras entre quienes no heredarán el reino; leído suelto puede herir."
+      },
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:26"
+        ],
+        "motivo": "Llama a no provocarse ni envidiarse unos a otros.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29189,
+    "etiquetas": [
+      {
+        "tema": "1.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:9"
+        ],
+        "motivo": "Anima a no cansarse de hacer el bien: la cosecha llega a su tiempo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:4"
+        ],
+        "motivo": "Invita a mirar la propia obra sin medirse con los demás.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "6:9"
+        ],
+        "motivo": "No cansarse de hacer el bien: la cosecha llega a su tiempo si uno no afloja.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29199,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29206,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29207,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29209,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29210,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:4"
+        ],
+        "motivo": "Dios te eligió antes de crear el mundo; tu lugar no depende de vos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29211,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:5",
+          "1:6"
+        ],
+        "motivo": "Por amor Dios decidió adoptarnos como hijos, por pura gracia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29213,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:7",
+          "1:8"
+        ],
+        "motivo": "En Cristo hay perdón completo de los pecados según la riqueza de su gracia.",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:7"
+        ],
+        "motivo": "La culpa encuentra respuesta: el perdón ya fue pagado con la sangre de Cristo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29219,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:13"
+        ],
+        "motivo": "Quien creyó el evangelio quedó sellado por el Espíritu Santo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29220,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:14"
+        ],
+        "motivo": "El Espíritu es la garantía de la herencia prometida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29221,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29230,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "2:4",
+          "2:5",
+          "2:8"
+        ],
+        "motivo": "La salvación es regalo de Dios recibido por fe, no ganado por obras.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "2:4",
+          "2:5"
+        ],
+        "motivo": "Dios nos amó y nos dio vida cuando estábamos muertos en nuestros pecados.",
+        "nota": ""
+      },
+      {
+        "tema": "2.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:3",
+          "2:4"
+        ],
+        "motivo": "Reconoce que todos vivíamos en pecado, pero la misericordia de Dios fue mayor.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29240,
+    "etiquetas": [
+      {
+        "tema": "3.6",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:13",
+          "2:18"
+        ],
+        "motivo": "Los que estaban lejos fueron acercados y tienen acceso al Padre.",
+        "nota": ""
+      },
+      {
+        "tema": "1.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:19"
+        ],
+        "motivo": "Ya no sos extranjero: pertenecés a la familia de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29252,
+    "etiquetas": [
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:13"
+        ],
+        "motivo": "Pide no desanimarse frente a las dificultades, porque tienen un sentido.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29265,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "3:17",
+          "3:18",
+          "3:19"
+        ],
+        "motivo": "Oración para comprender un amor de Cristo inmenso, que supera todo conocimiento.",
+        "nota": ""
+      },
+      {
+        "tema": "1.7",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:16",
+          "3:20"
+        ],
+        "motivo": "Pide que Dios fortalezca por dentro a quien ya no tiene fuerzas.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29273,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29289,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:32"
+        ],
+        "motivo": "Perdonar a otros como Dios nos perdonó en Cristo.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:22",
+          "4:23",
+          "4:24"
+        ],
+        "motivo": "Invita a dejar la vieja manera de vivir y ser renovado por dentro.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:26",
+          "4:31",
+          "4:32"
+        ],
+        "motivo": "Reconoce el enojo pero pide no pecar ni dejar que dure hasta la noche.",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:31",
+          "4:32"
+        ],
+        "motivo": "Soltar toda amargura y perdonar como Dios nos perdonó.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29305,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:14"
+        ],
+        "motivo": "Llamado a despertar del sueño espiritual con la promesa de que Cristo alumbrará.",
+        "nota": ""
+      },
+      {
+        "tema": "2.8",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:18"
+        ],
+        "motivo": "Contrapone emborracharse con dejarse llenar por el Espíritu.",
+        "nota": ""
+      },
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:3",
+          "5:8"
+        ],
+        "motivo": "Antes oscuridad, ahora luz: llama a dejar la inmoralidad sexual.",
+        "nota": "5:5-6 dice que el inmoral sexual no tiene herencia en el reino; puede hundir a quien lucha con esto."
+      }
+    ]
+  },
+  {
+    "inicio": 29325,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29338,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29342,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29347,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:10",
+          "6:13"
+        ],
+        "motivo": "Anima a fortalecerse en Dios para resistir y mantenerse firme en el día malo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29358,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30541,
+    "etiquetas": [
+      {
+        "tema": "3.4",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "1:1",
+          "1:3"
+        ],
+        "motivo": "Testimonio de quienes vieron y tocaron a Jesús, ofrecido para que otros crean.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30545,
+    "etiquetas": [
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "1:8",
+          "1:9"
+        ],
+        "motivo": "Invita a reconocer y confesar el pecado, con la promesa del perdón.",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:7",
+          "1:9"
+        ],
+        "motivo": "La sangre de Jesús limpia de todo pecado; Dios es fiel para perdonar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30551,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "2:1",
+          "2:2"
+        ],
+        "motivo": "Si volvés a caer, Jesús es tu abogado ante el Padre.",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:2"
+        ],
+        "motivo": "Cristo cargó con nuestros pecados como sacrificio de expiación.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30557,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:12"
+        ],
+        "motivo": "Asegura a los creyentes que sus pecados ya están perdonados.",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:9",
+          "2:11"
+        ],
+        "motivo": "Guardar odio contra un hermano deja a uno a oscuras y sin rumbo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30568,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:24",
+          "2:25",
+          "2:28"
+        ],
+        "motivo": "Dios prometió vida eterna a quienes permanecen en el Hijo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30580,
+    "etiquetas": [
+      {
+        "tema": "2.6",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "3:19",
+          "3:20"
+        ],
+        "motivo": "Aunque tu propio corazón te condene, Dios es mayor y lo conoce todo.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "3:1",
+          "3:16"
+        ],
+        "motivo": "El Padre nos ama tanto que nos llama hijos, y lo somos.",
+        "nota": ""
+      },
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:2",
+          "3:14",
+          "3:24"
+        ],
+        "motivo": "Da señales concretas para saber que pasamos de muerte a vida.",
+        "nota": "3:6-10 (quien nace de Dios no sigue pecando) puede angustiar a quien lucha con un pecado; el contexto es la práctica habitual, no la caída."
+      }
+    ]
+  },
+  {
+    "inicio": 30604,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "4:4"
+        ],
+        "motivo": "El que está en vos es mayor que cualquier poder del mundo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30610,
+    "etiquetas": [
+      {
+        "tema": "3.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:17",
+          "4:18"
+        ],
+        "motivo": "El amor de Dios echa fuera el miedo al castigo y da confianza ante el juicio.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:9",
+          "4:10",
+          "4:16"
+        ],
+        "motivo": "Dios es amor y nos amó primero, enviando a su Hijo por nuestros pecados.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30625,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "5:1",
+          "5:4"
+        ],
+        "motivo": "Todo el que cree que Jesús es el Cristo ha nacido de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30630,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "5:11",
+          "5:12"
+        ],
+        "motivo": "Dios dio vida eterna en su Hijo: quien lo tiene, tiene la vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30637,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "5:13"
+        ],
+        "motivo": "Escrito para que el creyente sepa con certeza que tiene vida eterna.",
+        "nota": "5:16-17 (pecado que lleva a muerte) puede asustar a quien teme haberlo cometido."
+      },
+      {
+        "tema": "3.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "5:14",
+          "5:15"
+        ],
+        "motivo": "Confianza en que Dios escucha lo que le pedimos según su voluntad.",
+        "nota": "Leído por quien no ve respuesta puede sonar a 'no pediste bien'."
+      }
+    ]
+  }
 ]

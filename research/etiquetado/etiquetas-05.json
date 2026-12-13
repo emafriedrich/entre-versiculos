@@ -1,71 +1,559 @@
 [
-{"inicio": 16639, "etiquetas": []},
-{"inicio": 16657, "etiquetas": [
-  {"tema": "1.2", "rol": "acompaña", "fuerza": 2, "clave": ["12:25"], "motivo": "Reconoce que la preocupación aplasta por dentro y que una palabra amable alivia.", "nota": ""},
-  {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["14:10", "14:13", "15:13"], "motivo": "Nombra la tristeza escondida tras la risa y el dolor que nadie más conoce.", "nota": ""},
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["14:29", "15:1", "15:18"], "motivo": "Invita a tardar en enojarse y responder con suavidad para calmar la ira.", "nota": ""},
-  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["14:30"], "motivo": "Muestra que la envidia enferma por dentro y que la calma da vida.", "nota": ""}
-]},
-{"inicio": 16841, "etiquetas": [
-  {"tema": "3.10", "rol": "consuela", "fuerza": 2, "clave": ["16:3", "16:9", "19:21"], "motivo": "Uno hace planes, pero Dios guía los pasos; invita a confiarle el rumbo.", "nota": ""},
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["19:11", "20:22", "24:29"], "motivo": "Llama a no vengarse, pasar por alto la ofensa y esperar que Dios actúe.", "nota": ""},
-  {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["23:17", "23:18", "24:19"], "motivo": "No envidiar a quienes hacen el mal, porque hay futuro y esperanza para quien teme a Dios.", "nota": ""},
-  {"tema": "2.8", "rol": "exhorta", "fuerza": 2, "clave": ["23:29", "23:32", "23:35"], "motivo": "Retrata con crudeza la trampa del alcohol y el volver a buscarlo.", "nota": ""},
-  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["24:16", "18:10"], "motivo": "El justo vuelve a levantarse aunque caiga muchas veces; Dios es refugio seguro.", "nota": ""}
-]},
-{"inicio": 17114, "etiquetas": [
-  {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["25:21", "25:22"], "motivo": "Pide hacer bien al enemigo y dejar la recompensa en manos del Señor.", "nota": ""}
-]},
-{"inicio": 17197, "etiquetas": [
-  {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["28:13"], "motivo": "Esconder el pecado no sirve; confesarlo y dejarlo trae misericordia.", "nota": ""},
-  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["29:25", "28:1"], "motivo": "El miedo a la gente atrapa, pero quien confía en Dios está seguro.", "nota": ""},
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["29:11", "29:22"], "motivo": "Advierte el daño de dejarse llevar por la ira y elogia contenerla.", "nota": ""}
-]},
-{"inicio": 17252, "etiquetas": [
-  {"tema": "1.7", "rol": "acompaña", "fuerza": 2, "clave": ["30:1", "30:2"], "motivo": "Un hombre le dice a Dios que está agotado y ya no puede más.", "nota": ""},
-  {"tema": "6.4", "rol": "exhorta", "fuerza": 2, "clave": ["30:8", "30:9"], "motivo": "Pide solo lo necesario, ni riqueza ni miseria, para no alejarse de Dios.", "nota": ""}
-]},
-{"inicio": 17285, "etiquetas": []},
-{"inicio": 17294, "etiquetas": []},
-{"inicio": 17316, "etiquetas": []},
-{"inicio": 17334, "etiquetas": [
-  {"tema": "1.5", "rol": "acompaña", "fuerza": 2, "clave": ["2:17", "2:20"], "motivo": "Alguien que lo tuvo todo confiesa haber llegado a odiar la vida por no hallarle sentido.", "nota": "El 'todo es inútil' sin la conclusión del libro puede reforzar la desesperanza; mostrar con recurso de ayuda."},
-  {"tema": "1.7", "rol": "acompaña", "fuerza": 2, "clave": ["2:22", "2:23"], "motivo": "Describe días de afán y noches en que el corazón no descansa.", "nota": ""}
-]},
-{"inicio": 17360, "etiquetas": [
-  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["3:1", "3:4", "3:11"], "motivo": "Hay un tiempo para llorar y hacer duelo; Dios ordena cada momento.", "nota": "3:19-21 iguala la muerte humana con la animal y duda del más allá; puede herir a quien está de duelo."},
-  {"tema": "6.4", "rol": "exhorta", "fuerza": 2, "clave": ["3:12", "3:13"], "motivo": "Disfrutar lo cotidiano y hacer el bien es un regalo de Dios.", "nota": ""}
-]},
-{"inicio": 17382, "etiquetas": [
-  {"tema": "1.4", "rol": "acompaña", "fuerza": 2, "clave": ["4:8", "4:10", "4:11"], "motivo": "Pone en palabras la dureza de estar solo, sin nadie que ayude a levantarse.", "nota": "4:2-3 dice que los muertos o los no nacidos están mejor; delicado para alguien con ideas de muerte."},
-  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["4:1"], "motivo": "Ve las lágrimas de los oprimidos que no tienen quien los consuele.", "nota": "4:2-3 dice que los muertos o los no nacidos están mejor; delicado para alguien con ideas de muerte."}
-]},
-{"inicio": 17398, "etiquetas": [
-  {"tema": "6.4", "rol": "exhorta", "fuerza": 2, "clave": ["5:10", "5:18", "5:19"], "motivo": "Quien ama el dinero nunca se sacia; disfrutar lo que Dios da es un regalo.", "nota": ""}
-]},
-{"inicio": 17418, "etiquetas": []},
-{"inicio": 17430, "etiquetas": [
-  {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["7:14"], "motivo": "En la desgracia invita a reflexionar: Dios permite tanto días buenos como malos.", "nota": ""}
-]},
-{"inicio": 17459, "etiquetas": [
-  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["8:14", "8:12"], "motivo": "Reconoce que a veces el bueno sufre lo que merece el malo, y afirma que a quien teme a Dios le irá bien.", "nota": ""}
-]},
-{"inicio": 17476, "etiquetas": [
-  {"tema": "6.2", "rol": "exhorta", "fuerza": 2, "clave": ["9:7", "9:9"], "motivo": "Invita a disfrutar con alegría la comida, el amor y la vida que Dios da.", "nota": "9:5-6 dice que los muertos no saben nada ni son recordados; puede herir a quien está de duelo o teme morir."},
-  {"tema": "4.11", "rol": "acompaña", "fuerza": 2, "clave": ["9:11", "9:12"], "motivo": "Admite que la desgracia llega de repente y sin merecerla, a cualquiera.", "nota": ""}
-]},
-{"inicio": 17494, "etiquetas": []},
-{"inicio": 17514, "etiquetas": [
-  {"tema": "3.10", "rol": "exhorta", "fuerza": 2, "clave": ["11:4", "11:5", "11:6"], "motivo": "Sin entender la obra de Dios, igual hay que sembrar y seguir adelante.", "nota": ""},
-  {"tema": "1.2", "rol": "exhorta", "fuerza": 2, "clave": ["11:10"], "motivo": "Invita a sacar las preocupaciones del corazón porque la vida es breve.", "nota": ""}
-]},
-{"inicio": 17524, "etiquetas": [
-  {"tema": "4.12", "rol": "acompaña", "fuerza": 2, "clave": ["12:1", "12:3", "12:5"], "motivo": "Describe con imágenes el desgaste del cuerpo y la pérdida de fuerzas al envejecer.", "nota": "Cierra con 'todo es inútil' (12:8); sin contexto puede sonar desalentador."},
-  {"tema": "4.5", "rol": "acompaña", "fuerza": 2, "clave": ["12:5", "12:7"], "motivo": "Nombra la muerte y afirma que el espíritu vuelve a Dios que lo dio.", "nota": ""}
-]},
-{"inicio": 17532, "etiquetas": []},
-{"inicio": 17655, "etiquetas": []},
-{"inicio": 17664, "etiquetas": [
-  {"tema": "2.4", "rol": "exhorta", "fuerza": 3, "clave": ["1:16", "1:17", "1:19"], "motivo": "Dios llama a lavarse, dejar el mal y volver a obedecer para recibir bien.", "nota": "1:15 (Dios no escucha la oración) y 1:20 (muerte por espada) son juicio; en esta versión 1:18 es pregunta, no promesa de perdón."}
-]}
+  {
+    "inicio": 16639,
+    "etiquetas": []
+  },
+  {
+    "inicio": 16657,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:25"
+        ],
+        "motivo": "Reconoce que la preocupación aplasta por dentro y que una palabra amable alivia.",
+        "nota": ""
+      },
+      {
+        "tema": "1.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "14:10",
+          "14:13",
+          "15:13"
+        ],
+        "motivo": "Nombra la tristeza escondida tras la risa y el dolor que nadie más conoce.",
+        "nota": ""
+      },
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "14:30"
+        ],
+        "motivo": "Muestra que la envidia enferma por dentro y que la calma da vida.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "15:1",
+          "14:29",
+          "15:18"
+        ],
+        "motivo": "Varios dichos enseñan a tardar en enojarse y responder con suavidad para calmar la ira.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "13:12"
+        ],
+        "motivo": "Nombra el corazón cansado cuando la esperanza tarda en cumplirse.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16841,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "16:3",
+          "16:9",
+          "19:21"
+        ],
+        "motivo": "Uno hace planes, pero Dios guía los pasos; invita a confiarle el rumbo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "23:17",
+          "23:18",
+          "24:19"
+        ],
+        "motivo": "No envidiar a quienes hacen el mal, porque hay futuro y esperanza para quien teme a Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "2.8",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "23:29",
+          "23:32",
+          "23:35"
+        ],
+        "motivo": "Retrata con crudeza la trampa del alcohol y el volver a buscarlo.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "24:16",
+          "18:10"
+        ],
+        "motivo": "El justo vuelve a levantarse aunque caiga muchas veces; Dios es refugio seguro.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "16:32",
+          "19:11",
+          "20:22"
+        ],
+        "motivo": "Dominar el enojo vale más que conquistar; dejar la venganza en manos del Señor.",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "19:11",
+          "17:9",
+          "18:19"
+        ],
+        "motivo": "Invita a pasar por alto la ofensa en vez de retenerla; muestra cómo la herida endurece.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "24:16",
+          "24:10"
+        ],
+        "motivo": "El justo se levanta aunque caiga muchas veces; no ceder en la angustia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17114,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "25:21",
+          "25:22"
+        ],
+        "motivo": "Pide hacer bien al enemigo y dejar la recompensa en manos del Señor.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "25:28",
+          "25:21",
+          "27:4"
+        ],
+        "motivo": "Advierte sobre la ira desbordada y propone responder al enemigo con bien.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "25:19",
+          "25:14"
+        ],
+        "motivo": "Describe el dolor de apoyarse en alguien que falla cuando más se lo necesita.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17197,
+    "etiquetas": [
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "28:13"
+        ],
+        "motivo": "Esconder el pecado no sirve; confesarlo y dejarlo trae misericordia.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "29:25",
+          "28:1"
+        ],
+        "motivo": "El miedo a la gente atrapa, pero quien confía en Dios está seguro.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "29:11",
+          "29:22",
+          "29:8"
+        ],
+        "motivo": "El sabio contiene la ira; el enojado provoca peleas y mucho mal.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17252,
+    "etiquetas": [
+      {
+        "tema": "1.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "30:1",
+          "30:2"
+        ],
+        "motivo": "Un hombre le dice a Dios que está agotado y ya no puede más.",
+        "nota": ""
+      },
+      {
+        "tema": "6.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "30:8",
+          "30:9"
+        ],
+        "motivo": "Pide solo lo necesario, ni riqueza ni miseria, para no alejarse de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17285,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17294,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17316,
+    "etiquetas": [
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "1:3",
+          "1:8",
+          "1:9"
+        ],
+        "motivo": "Pone en palabras la sensación de que todo esfuerzo da vueltas sin cambiar nada.",
+        "nota": "Leído suelto, 'todo es inútil' puede reforzar la desesperanza; el libro lo matiza después."
+      }
+    ]
+  },
+  {
+    "inicio": 17334,
+    "etiquetas": [
+      {
+        "tema": "1.5",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:17",
+          "2:20"
+        ],
+        "motivo": "Alguien que lo tuvo todo confiesa haber llegado a odiar la vida por no hallarle sentido.",
+        "nota": "El 'todo es inútil' sin la conclusión del libro puede reforzar la desesperanza; mostrar con recurso de ayuda."
+      },
+      {
+        "tema": "1.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:22",
+          "2:23"
+        ],
+        "motivo": "Describe días de afán y noches en que el corazón no descansa.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:11",
+          "2:20",
+          "2:22"
+        ],
+        "motivo": "El Predicador se desanima al ver su trabajo sin provecho; luego reconoce el disfrute como regalo de Dios.",
+        "nota": "2:17 habla de odiar la vida: no usarlo suelto con alguien en riesgo."
+      }
+    ]
+  },
+  {
+    "inicio": 17360,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "3:1",
+          "3:4",
+          "3:11"
+        ],
+        "motivo": "Hay un tiempo para llorar y hacer duelo; Dios ordena cada momento.",
+        "nota": "3:19-21 iguala la muerte humana con la animal y duda del más allá; puede herir a quien está de duelo."
+      },
+      {
+        "tema": "6.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:12",
+          "3:13"
+        ],
+        "motivo": "Disfrutar lo cotidiano y hacer el bien es un regalo de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17382,
+    "etiquetas": [
+      {
+        "tema": "1.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "4:8",
+          "4:10",
+          "4:11"
+        ],
+        "motivo": "Pone en palabras la dureza de estar solo, sin nadie que ayude a levantarse.",
+        "nota": "4:2-3 dice que los muertos o los no nacidos están mejor; delicado para alguien con ideas de muerte."
+      },
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "4:1"
+        ],
+        "motivo": "Ve las lágrimas de los oprimidos que no tienen quien los consuele.",
+        "nota": "4:2-3 dice que los muertos o los no nacidos están mejor; delicado para alguien con ideas de muerte."
+      }
+    ]
+  },
+  {
+    "inicio": 17398,
+    "etiquetas": [
+      {
+        "tema": "6.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:10",
+          "5:18",
+          "5:19"
+        ],
+        "motivo": "Quien ama el dinero nunca se sacia; disfrutar lo que Dios da es un regalo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17418,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17430,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "7:14"
+        ],
+        "motivo": "En la desgracia invita a reflexionar: Dios permite tanto días buenos como malos.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "7:9"
+        ],
+        "motivo": "Exhorta a no enojarse con rapidez: la ira se aloja en el necio.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17459,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "8:14",
+          "8:12"
+        ],
+        "motivo": "Reconoce que a veces el bueno sufre lo que merece el malo, y afirma que a quien teme a Dios le irá bien.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17476,
+    "etiquetas": [
+      {
+        "tema": "6.2",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "9:7",
+          "9:9"
+        ],
+        "motivo": "Invita a disfrutar con alegría la comida, el amor y la vida que Dios da.",
+        "nota": "9:5-6 dice que los muertos no saben nada ni son recordados; puede herir a quien está de duelo o teme morir."
+      },
+      {
+        "tema": "4.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "9:11",
+          "9:12"
+        ],
+        "motivo": "Admite que la desgracia llega de repente y sin merecerla, a cualquiera.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17494,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17514,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "11:4",
+          "11:5",
+          "11:6"
+        ],
+        "motivo": "Sin entender la obra de Dios, igual hay que sembrar y seguir adelante.",
+        "nota": ""
+      },
+      {
+        "tema": "1.2",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "11:10"
+        ],
+        "motivo": "Invita a sacar las preocupaciones del corazón porque la vida es breve.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "11:6",
+          "11:4"
+        ],
+        "motivo": "Seguir sembrando sin saber qué dará fruto, en vez de esperar condiciones perfectas.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17524,
+    "etiquetas": [
+      {
+        "tema": "4.12",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:1",
+          "12:3",
+          "12:5"
+        ],
+        "motivo": "Describe con imágenes el desgaste del cuerpo y la pérdida de fuerzas al envejecer.",
+        "nota": "Cierra con 'todo es inútil' (12:8); sin contexto puede sonar desalentador."
+      },
+      {
+        "tema": "4.5",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:5",
+          "12:7"
+        ],
+        "motivo": "Nombra la muerte y afirma que el espíritu vuelve a Dios que lo dio.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17532,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17655,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17664,
+    "etiquetas": [
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "1:16",
+          "1:17",
+          "1:19"
+        ],
+        "motivo": "Dios llama a lavarse, dejar el mal y volver a obedecer para recibir bien.",
+        "nota": "1:15 (Dios no escucha la oración) y 1:20 (muerte por espada) son juicio; en esta versión 1:18 es pregunta, no promesa de perdón."
+      }
+    ]
+  }
 ]

@@ -1,0 +1,573 @@
+[
+ {
+  "inicio": 18615,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18637,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 3,
+    "clave": [
+     "49:4",
+     "49:5"
+    ],
+    "motivo": "El siervo siente que se esforzó en vano y encuentra en Dios su fuerza y recompensa.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 18644,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18663,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18674,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18697,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18709,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18724,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18741,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18754,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18766,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18787,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "58:4",
+     "58:9"
+    ],
+    "motivo": "Denuncia el enojo fácil y las ganas de pelear aun en la práctica religiosa.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 18799,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18801,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18822,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18844,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18855,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18867,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18873,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18881,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "63:15",
+     "64:12"
+    ],
+    "motivo": "Reclamo a Dios que parece no actuar como se esperaba de su amor.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 18898,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18914,
+  "etiquetas": []
+ },
+ {
+  "inicio": 18923,
+  "etiquetas": []
+ },
+ {
+  "inicio": 20311,
+  "etiquetas": []
+ },
+ {
+  "inicio": 20333,
+  "etiquetas": []
+ },
+ {
+  "inicio": 20355,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 3,
+    "clave": [
+     "3:18",
+     "3:22",
+     "3:23"
+    ],
+    "motivo": "Al que se le acabaron las fuerzas, recuerda misericordias nuevas cada mañana.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 20421,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "4:17",
+     "4:20"
+    ],
+    "motivo": "Lamento de quienes esperaron ayuda de otros y quedaron sin respuesta.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 20443,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23145,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23162,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23170,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23182,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23185,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23188,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23193,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23205,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23210,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23221,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23227,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23235,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23247,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23251,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23255,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "5:22",
+     "5:24"
+    ],
+    "motivo": "Jesús trata el enojo contra el hermano y llama a reconciliarse pronto.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23261,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23265,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23267,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23272,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "5:39"
+    ],
+    "motivo": "Frente al deseo de devolver el golpe, Jesús enseña a no vengarse.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23277,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "5:44"
+    ],
+    "motivo": "Invita a bendecir y orar por quien hizo daño, en lugar de guardar odio.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23283,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23287,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "6:12",
+     "6:14"
+    ],
+    "motivo": "Perdonar a quien nos ofendió aparece como parte de la oración diaria.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23298,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23301,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23304,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23306,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23317,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23323,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23329,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23331,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23337,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23340,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23344,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23346,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23350,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23359,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23363,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23368,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23373,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23380,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23388,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23393,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23397,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23399,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23402,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23406,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23411,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23414,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23418,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23422,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23433,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23443,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23449,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23451,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23457,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23461,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "11:3",
+     "11:5",
+     "11:6"
+    ],
+    "motivo": "Juan, preso, duda porque Jesús no actúa como esperaba; recibe respuesta, no reproche.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23466,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23479,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23484,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23490,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23498,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23504,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "12:20"
+    ],
+    "motivo": "Jesús no descarta al que está casi apagado ni lo quiebra.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 23511,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23520,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23522,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23527,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23530,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23532,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23535,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23540,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23549,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23557,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23563,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23570,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23572,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23573,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23575,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23583,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23584,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23586,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23590,
+  "etiquetas": []
+ },
+ {
+  "inicio": 23592,
+  "etiquetas": []
+ }
+]

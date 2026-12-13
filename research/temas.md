@@ -26,10 +26,13 @@ Los 5 estados de la prueba con Salmos (ansiedad, tristeza, miedo, soledad, culpa
 | 1.3 | Miedo | "tengo miedo", "me asusta lo que viene" | fear (14), courage (17), the future (12), uncertainty (13) |
 | 1.4 | Soledad | "me siento solo", "nadie me entiende" | loneliness (14), being alone (14), homesickness (13) |
 | 1.5 | Desesperanza ⚠️ | "no le veo salida", "no tengo ganas de vivir" | hopelessness (13), despair (20), suicide (12) |
-| 1.6 | Enojo y amargura | "estoy muy enojado", "tengo rencor" | anger (16), bitterness (16), resentment (20), hatred (14), revenge (13) |
+| 1.6 | Enojo | "estoy muy enojado", "estoy furioso", "quiero vengarme" | anger (16), hatred (14), revenge (13) |
 | 1.7 | Cansancio del alma | "estoy agotado", "no doy más", "no puedo dormir" | being tired (9), weariness (8), rest (13), insomnia (15), sleep (12) |
 | 1.8 | No valgo nada | "me siento inútil", "no sirvo", "soy un fracaso" | feeling worthless (19), self worth (13), self esteem (22), insecurity (13), failure (12) |
 | 1.9 | Envidia y celos | "envidio a otros", "me comparo todo el tiempo" | envy (14), jealousy (15) |
+| 1.10 | Desánimo | "bajé los brazos", "no tengo ganas de seguir intentando", "para qué, si nada cambia" | discouragement (19), being discouraged (16) |
+| 1.11 | Defraudado | "me fallaron", "esperaba otra cosa", "la iglesia me decepcionó", "Dios no hizo lo que esperaba" | disappointment (15), frustration (13) |
+| 1.12 | Amargura | "tengo rencor", "no me lo puedo sacar de adentro", "me amargó la vida" | bitterness (16), resentment (20) |
 
 ## 2. Conciencia (pecado propio)
 
@@ -106,4 +109,9 @@ Los 5 estados de la prueba con Salmos (ansiedad, tristeza, miedo, soledad, culpa
 4. Los temas sin OpenBible (2.5, 3.6, 3.7) se quedan; los llena nuestro etiquetado.
 5. Los temas sensibles (⚠️) muestran un recurso de ayuda. Qué recurso, para qué países y con qué texto queda abierto: ver el RFC del dominio `temas`.
 
-Total: 47 temas en 6 grupos.
+Total: 50 temas en 6 grupos.
+
+## Decisiones (13 de diciembre de 2026)
+
+1. A pedido de hermanos que probaron la revisión, se suman **1.10 Desánimo** y **1.11 Defraudado**.
+2. **Enojo** y **Amargura** se separan: el enojo es una reacción (a veces justa) y la amargura es un rencor que se instala. 1.6 pasa a ser solo Enojo y Amargura es 1.12.

@@ -1,0 +1,505 @@
+[
+ {
+  "inicio": 25380,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25384,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25388,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25401,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25406,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25419,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25429,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25432,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25434,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25438,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25442,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25460,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25463,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25467,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25472,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25475,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25481,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25494,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25508,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25513,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25516,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25519,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25524,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25528,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25536,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25538,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25540,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25549,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25554,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25560,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25565,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25568,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25578,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25587,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25589,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25596,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25599,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25610,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25613,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "15:28",
+     "15:31"
+    ],
+    "motivo": "El hijo mayor se enoja y el padre sale a buscarlo y le habla con ternura.",
+    "nota": ""
+   },
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "15:29",
+     "15:30"
+    ],
+    "motivo": "Siente que años de fidelidad no fueron reconocidos; expectativa de reconocimiento rota.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 25621,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25628,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25633,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25636,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25638,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25639,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25652,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "17:3",
+     "17:4"
+    ],
+    "motivo": "Encarar la ofensa y perdonar una y otra vez, sin dejar que se acumule.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 25656,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25658,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25662,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25671,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25673,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25677,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25685,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25689,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "18:1",
+     "18:7"
+    ],
+    "motivo": "Jesús enseña a seguir pidiendo sin bajar los brazos aunque la respuesta tarde.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 25697,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25703,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25706,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25719,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25723,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25732,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25742,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25760,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25776,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25780,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25788,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25798,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25806,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25820,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25824,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25828,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25831,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25833,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25838,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25846,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25851,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25865,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25871,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25883,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25888,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25895,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25899,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25903,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25911,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25918,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25927,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25930,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25936,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25941,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25948,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25961,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25974,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25979,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25985,
+  "etiquetas": []
+ },
+ {
+  "inicio": 25992,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26004,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "24:17",
+     "24:21",
+     "24:32"
+    ],
+    "motivo": "Discípulos tristes porque lo que esperaban de Jesús no pasó; él camina con ellos.",
+    "nota": ""
+   },
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "24:21",
+     "24:32"
+    ],
+    "motivo": "Vuelven a casa dándose por vencidos hasta que Jesús les reaviva el corazón.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26027,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26041,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28364,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28367,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28373,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28381,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28395,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28400,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28411,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28434,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "4:12",
+     "4:13"
+    ],
+    "motivo": "Ante insultos y difamación, responder con bendición y bondad en vez de devolver.",
+    "nota": ""
+   }
+  ]
+ }
+]

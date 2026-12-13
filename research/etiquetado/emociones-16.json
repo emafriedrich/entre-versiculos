@@ -1,0 +1,382 @@
+[
+ {
+  "inicio": 28455,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28468,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "6:7"
+    ],
+    "motivo": "Propone soportar el agravio antes que vivir en pleito con el hermano.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28479,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28488,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28528,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28541,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28568,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28581,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28590,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28602,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28617,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28627,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28635,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28646,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28666,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "13:5",
+     "13:7"
+    ],
+    "motivo": "El amor no lleva cuenta de las ofensas ni guarda rencor.",
+    "nota": ""
+   },
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "13:4",
+     "13:5"
+    ],
+    "motivo": "El amor es paciente y no se irrita con facilidad.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28679,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28719,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "15:58"
+    ],
+    "motivo": "Seguir firmes porque el esfuerzo hecho para el Señor no se pierde.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28777,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28781,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28789,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29058,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29063,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29092,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29096,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29103,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29121,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29125,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29139,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29143,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "4:15",
+     "4:16",
+     "4:19"
+    ],
+    "motivo": "Pablo, dolido porque quienes lo querían se apartaron, expresa su desilusión sin dejar de amarlos.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 29152,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29163,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29178,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29189,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "6:9"
+    ],
+    "motivo": "No cansarse de hacer el bien: la cosecha llega a su tiempo si uno no afloja.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 29199,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29206,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29207,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29209,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29210,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29211,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29213,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29219,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29220,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29221,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29230,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29240,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29252,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "3:13"
+    ],
+    "motivo": "Pide no desanimarse frente a las dificultades, porque tienen un sentido.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 29265,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29273,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29289,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "4:26",
+     "4:31",
+     "4:32"
+    ],
+    "motivo": "Reconoce el enojo pero pide no pecar ni dejar que dure hasta la noche.",
+    "nota": ""
+   },
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "4:31",
+     "4:32"
+    ],
+    "motivo": "Soltar toda amargura y perdonar como Dios nos perdonó.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 29305,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29325,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29338,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29342,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29347,
+  "etiquetas": []
+ },
+ {
+  "inicio": 29358,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30541,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30545,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30551,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30557,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "2:9",
+     "2:11"
+    ],
+    "motivo": "Guardar odio contra un hermano deja a uno a oscuras y sin rumbo.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 30568,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30580,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30604,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30610,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30625,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30630,
+  "etiquetas": []
+ },
+ {
+  "inicio": 30637,
+  "etiquetas": []
+ }
+]

@@ -1,175 +1,1495 @@
 [
-{"inicio": 28310, "etiquetas": [
- {"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["15:13"], "motivo": "Dios llena de gozo y paz para que la esperanza desborde por su Espíritu.", "nota": ""}]},
-{"inicio": 28326, "etiquetas": []},
-{"inicio": 28337, "etiquetas": []},
-{"inicio": 28353, "etiquetas": []},
-{"inicio": 28357, "etiquetas": []},
-{"inicio": 28361, "etiquetas": []},
-{"inicio": 28801, "etiquetas": []},
-{"inicio": 28803, "etiquetas": [
- {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["1:3", "1:4", "1:5"], "motivo": "Dios consuela en toda tribulación y ese consuelo alcanza para consolar a otros.", "nota": ""},
- {"tema": "1.5", "rol": "consuela", "fuerza": 2, "clave": ["1:8", "1:9", "1:10"], "motivo": "Pablo llegó a perder la esperanza de vivir y aprendió a confiar en Dios que libra.", "nota": ""}]},
-{"inicio": 28812, "etiquetas": []},
-{"inicio": 28829, "etiquetas": [
- {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["2:7", "2:8", "2:10"], "motivo": "Pide perdonar y consolar al que hizo daño para que la tristeza no lo consuma.", "nota": ""}]},
-{"inicio": 28836, "etiquetas": []},
-{"inicio": 28842, "etiquetas": [
- {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["3:16", "3:17", "4:6"], "motivo": "Al volverse al Señor se quita el velo y Dios enciende su luz en el corazón.", "nota": ""}]},
-{"inicio": 28866, "etiquetas": [
- {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["4:8", "4:9", "4:17"], "motivo": "Golpeados por todos lados pero no destruidos; el sufrimiento es breve frente a la gloria.", "nota": ""},
- {"tema": "1.5", "rol": "consuela", "fuerza": 2, "clave": ["4:8", "4:16"], "motivo": "En apuros pero sin desesperar, porque el interior se renueva cada día.", "nota": ""},
- {"tema": "4.12", "rol": "consuela", "fuerza": 2, "clave": ["4:16"], "motivo": "Aunque el cuerpo se desgasta, la persona interior se renueva día a día.", "nota": ""}]},
-{"inicio": 28878, "etiquetas": [
- {"tema": "4.5", "rol": "consuela", "fuerza": 3, "clave": ["5:1", "5:4", "5:8"], "motivo": "Si este cuerpo se deshace, hay una casa eterna; morir es estar con el Señor.", "nota": ""}]},
-{"inicio": 28888, "etiquetas": [
- {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["5:17", "5:20", "5:21"], "motivo": "En Cristo Dios reconcilia, hace nueva criatura y ruega volver a él hoy.", "nota": ""},
- {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["5:19", "5:21"], "motivo": "Dios no toma en cuenta los pecados: Cristo cargó con ellos por nosotros.", "nota": ""}]},
-{"inicio": 28912, "etiquetas": []},
-{"inicio": 28918, "etiquetas": [
- {"tema": "2.3", "rol": "consuela", "fuerza": 2, "clave": ["7:9", "7:10"], "motivo": "Distingue la tristeza que lleva a cambiar y salvar de la que solo destruye.", "nota": ""},
- {"tema": "1.1", "rol": "acompaña", "fuerza": 2, "clave": ["7:5", "7:6"], "motivo": "Pablo, con temores por dentro, fue consolado por Dios que levanta a los abatidos.", "nota": ""}]},
-{"inicio": 28933, "etiquetas": [
- {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["9:11", "9:15"], "motivo": "La generosidad compartida desemboca en agradecimiento a Dios por su regalo.", "nota": ""}]},
-{"inicio": 28972, "etiquetas": []},
-{"inicio": 28990, "etiquetas": []},
-{"inicio": 29005, "etiquetas": [
- {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["11:23", "11:24", "11:25"], "motivo": "Pablo enumera cárceles, azotes y peligros sufridos por anunciar a Cristo.", "nota": ""}]},
-{"inicio": 29023, "etiquetas": [
- {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["12:9", "12:10"], "motivo": "La gracia de Dios alcanza y su poder se muestra en la debilidad.", "nota": ""},
- {"tema": "3.5", "rol": "consuela", "fuerza": 2, "clave": ["12:8", "12:9"], "motivo": "Pablo pidió tres veces que se le quitara el mal y Dios respondió con gracia.", "nota": ""},
- {"tema": "4.4", "rol": "consuela", "fuerza": 2, "clave": ["12:7", "12:9"], "motivo": "Un dolor persistente que no se fue, sostenido por la gracia suficiente.", "nota": ""}]},
-{"inicio": 29036, "etiquetas": []},
-{"inicio": 29054, "etiquetas": []},
-{"inicio": 29362, "etiquetas": []},
-{"inicio": 29364, "etiquetas": [
- {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["1:6"], "motivo": "Lo que Dios empezó en el creyente, él mismo lo va a terminar.", "nota": ""}]},
-{"inicio": 29373, "etiquetas": [
- {"tema": "4.5", "rol": "consuela", "fuerza": 3, "clave": ["1:21", "1:23"], "motivo": "Para quien vive en Cristo, morir es ganancia y estar con él es mejor.", "nota": ""},
- {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["1:12", "1:14"], "motivo": "La prisión injusta de Pablo terminó sirviendo y animando a otros.", "nota": ""}]},
-{"inicio": 29388, "etiquetas": [
- {"tema": "4.9", "rol": "exhorta", "fuerza": 2, "clave": ["1:28", "1:29"], "motivo": "No asustarse ante los opositores; sufrir por Cristo también es un don.", "nota": ""}]},
-{"inicio": 29392, "etiquetas": [
- {"tema": "1.9", "rol": "exhorta", "fuerza": 2, "clave": ["2:3", "2:4"], "motivo": "Dejar la rivalidad y mirar por los demás con la humildad de Cristo.", "nota": ""}]},
-{"inicio": 29403, "etiquetas": [
- {"tema": "6.2", "rol": "exhorta", "fuerza": 2, "clave": ["2:17", "2:18"], "motivo": "Aun entregando su vida, Pablo se alegra e invita a compartir esa alegría.", "nota": ""}]},
-{"inicio": 29410, "etiquetas": [
- {"tema": "4.4", "rol": "acompaña", "fuerza": 2, "clave": ["2:26", "2:27"], "motivo": "Epafrodito enfermó gravemente y Dios tuvo misericordia de él y de Pablo.", "nota": ""}]},
-{"inicio": 29422, "etiquetas": [
- {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["3:8", "3:9"], "motivo": "La justicia que vale no es la propia sino la que Dios da por la fe.", "nota": ""}]},
-{"inicio": 29433, "etiquetas": [
- {"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["3:20", "3:21"], "motivo": "Esperamos al Salvador que transformará este cuerpo frágil en uno glorioso.", "nota": ""}]},
-{"inicio": 29443, "etiquetas": [
- {"tema": "1.2", "rol": "exhorta", "fuerza": 3, "clave": ["4:6", "4:7"], "motivo": "En lugar de afligirse, presentar todo a Dios; su paz guarda la mente.", "nota": ""},
- {"tema": "6.2", "rol": "exhorta", "fuerza": 2, "clave": ["4:4", "4:5"], "motivo": "Invita a alegrarse siempre en el Señor porque él está cerca.", "nota": ""}]},
-{"inicio": 29450, "etiquetas": [
- {"tema": "6.3", "rol": "exhorta", "fuerza": 2, "clave": ["4:8", "4:9"], "motivo": "Llenar la mente de lo bueno y practicarlo trae la compañía del Dios de paz.", "nota": ""}]},
-{"inicio": 29452, "etiquetas": [
- {"tema": "6.4", "rol": "acompaña", "fuerza": 3, "clave": ["4:11", "4:12", "4:13"], "motivo": "Pablo aprendió a estar satisfecho con poco o mucho, fortalecido por Cristo.", "nota": ""},
- {"tema": "4.10", "rol": "consuela", "fuerza": 2, "clave": ["4:19"], "motivo": "Promesa de que Dios suplirá lo que falta según su riqueza.", "nota": ""}]},
-{"inicio": 29463, "etiquetas": []},
-{"inicio": 29964, "etiquetas": []},
-{"inicio": 29965, "etiquetas": []},
-{"inicio": 29968, "etiquetas": []},
-{"inicio": 29978, "etiquetas": []},
-{"inicio": 29982, "etiquetas": [
- {"tema": "4.5", "rol": "consuela", "fuerza": 3, "clave": ["2:14", "2:15"], "motivo": "Jesús murió para liberar a los que viven esclavos del miedo a la muerte.", "nota": ""},
- {"tema": "2.7", "rol": "consuela", "fuerza": 2, "clave": ["2:17", "2:18"], "motivo": "Jesús fue tentado y sufrió, por eso puede socorrer a quien es tentado.", "nota": ""}]},
-{"inicio": 29996, "etiquetas": []},
-{"inicio": 30002, "etiquetas": [
- {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["3:12", "3:13", "4:7"], "motivo": "Llamado a no endurecerse ni apartarse de Dios, sino a escuchar su voz hoy.", "nota": "Las advertencias de ira y de no entrar al reposo pueden asustar a quien teme haberse alejado sin retorno."}]},
-{"inicio": 30028, "etiquetas": [
- {"tema": "2.7", "rol": "consuela", "fuerza": 3, "clave": ["4:15", "4:16"], "motivo": "Jesús conoce la tentación desde adentro; acercarse a él trae misericordia y ayuda.", "nota": ""},
- {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["4:16", "5:2"], "motivo": "Hay un trono de gracia abierto para el débil y el extraviado.", "nota": ""}]},
-{"inicio": 30041, "etiquetas": [
- {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["6:18", "6:19"], "motivo": "Dios jura su promesa; la esperanza es ancla firme del alma.", "nota": "6:4-6 sobre quienes cayeron sin poder ser renovados puede aterrar a quien se apartó o duda de su salvación."},
- {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["6:17", "6:18"], "motivo": "La promesa de Dios no cambia y en ella el creyente encuentra refugio seguro.", "nota": "6:4-6 puede leerse como pérdida irremediable de la salvación."}]},
-{"inicio": 30065, "etiquetas": [
- {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["7:25"], "motivo": "Jesús salva por completo y vive intercediendo por los que se acercan.", "nota": ""}]},
-{"inicio": 30093, "etiquetas": []},
-{"inicio": 30098, "etiquetas": [
- {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["8:12", "9:14"], "motivo": "La sangre de Cristo limpia la conciencia y Dios olvida los pecados.", "nota": ""},
- {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["8:12"], "motivo": "Promesa de misericordia: Dios no volverá a recordar las faltas.", "nota": ""}]},
-{"inicio": 30128, "etiquetas": [
- {"tema": "2.1", "rol": "consuela", "fuerza": 3, "clave": ["10:14", "10:17", "10:18"], "motivo": "Un solo sacrificio basta para siempre; Dios ya no recuerda esos pecados.", "nota": ""},
- {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["9:26", "9:28"], "motivo": "Cristo se ofreció una vez para quitar el pecado y salvará a quienes lo esperan.", "nota": ""}]},
-{"inicio": 30152, "etiquetas": [
- {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["10:19", "10:22"], "motivo": "Por la sangre de Jesús podemos acercarnos con la conciencia limpia.", "nota": ""},
- {"tema": "3.9", "rol": "exhorta", "fuerza": 2, "clave": ["10:23"], "motivo": "Sostener la esperanza sin vacilar porque quien prometió es fiel.", "nota": ""}]},
-{"inicio": 30159, "etiquetas": [
- {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["10:32", "10:35", "10:36"], "motivo": "Recordar las luchas soportadas y no perder la confianza: hace falta perseverar.", "nota": "10:26-31 sobre pecar voluntariamente y el juicio puede aterrar a quien lucha con un pecado o teme la condenación."}]},
-{"inicio": 30173, "etiquetas": []},
-{"inicio": 30180, "etiquetas": [
- {"tema": "3.5", "rol": "acompaña", "fuerza": 2, "clave": ["11:13", "11:39", "11:40"], "motivo": "Muchos creyentes murieron sin ver cumplida la promesa, mirándola de lejos.", "nota": ""},
- {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["11:13", "11:16"], "motivo": "Murieron en fe buscando una patria mejor que Dios ya les preparó.", "nota": "11:11 (Sara concibe por fe) puede doler a quien no puede tener hijos."}]},
-{"inicio": 30213, "etiquetas": [
- {"tema": "2.7", "rol": "exhorta", "fuerza": 2, "clave": ["12:1", "12:2"], "motivo": "Soltar el pecado que enreda y correr con los ojos puestos en Jesús.", "nota": ""}]},
-{"inicio": 30215, "etiquetas": [
- {"tema": "1.7", "rol": "exhorta", "fuerza": 2, "clave": ["12:3", "12:12"], "motivo": "Mirar a Jesús para no cansarse ni desanimarse; levantar las manos caídas.", "nota": "Leer todo sufrimiento como castigo de Dios puede herir a quien sufre sin culpa."},
- {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["12:11"], "motivo": "Lo doloroso del momento puede dar después fruto de paz.", "nota": "Leer todo sufrimiento como castigo de Dios puede herir a quien sufre sin culpa."}]},
-{"inicio": 30226, "etiquetas": [
- {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["12:14", "12:15"], "motivo": "Buscar la paz y no dejar crecer una raíz de amargura.", "nota": "12:17 (Esaú no halló lugar para arrepentirse) puede asustar a quien teme que es tarde para volver."}]},
-{"inicio": 30242, "etiquetas": [
- {"tema": "1.4", "rol": "consuela", "fuerza": 3, "clave": ["13:5", "13:6"], "motivo": "Dios promete no dejar ni abandonar nunca a los suyos.", "nota": ""},
- {"tema": "6.4", "rol": "exhorta", "fuerza": 2, "clave": ["13:5"], "motivo": "Estar contentos con lo que hay, apoyados en la presencia fiel de Dios.", "nota": ""},
- {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["13:6"], "motivo": "Con el Señor como ayudador no hay por qué temer lo que hagan otros.", "nota": ""}]},
-{"inicio": 30261, "etiquetas": []},
-{"inicio": 30263, "etiquetas": []},
-{"inicio": 30267, "etiquetas": []},
-{"inicio": 30268, "etiquetas": [
- {"tema": "4.11", "rol": "exhorta", "fuerza": 3, "clave": ["1:2", "1:3", "1:4"], "motivo": "Las pruebas forman perseverancia y madurez; invita a mirarlas con otra perspectiva.", "nota": "1:6-8 dice que quien duda no recibirá nada; puede herir a quien lucha con dudas."},
- {"tema": "3.10", "rol": "exhorta", "fuerza": 2, "clave": ["1:5"], "motivo": "A quien no sabe qué hacer, Dios le da sabiduría con generosidad y sin reproche.", "nota": "1:6-8 puede herir a quien duda."}]},
-{"inicio": 30278, "etiquetas": [
- {"tema": "2.7", "rol": "exhorta", "fuerza": 3, "clave": ["1:13", "1:14", "1:15"], "motivo": "Explica cómo el deseo propio arrastra al pecado y que Dios no tienta.", "nota": ""},
- {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["1:12"], "motivo": "Quien resiste la prueba recibe la corona de vida prometida.", "nota": ""}]},
-{"inicio": 30285, "etiquetas": [
- {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["1:19", "1:20"], "motivo": "Ser lento para enojarse, porque la ira humana no produce lo justo.", "nota": ""}]},
-{"inicio": 30294, "etiquetas": []},
-{"inicio": 30307, "etiquetas": []},
-{"inicio": 30320, "etiquetas": []},
-{"inicio": 30332, "etiquetas": [
- {"tema": "1.9", "rol": "exhorta", "fuerza": 3, "clave": ["3:14", "3:16", "3:17"], "motivo": "La envidia amarga trae desorden; la sabiduría de arriba es pacífica y humilde.", "nota": ""}]},
-{"inicio": 30338, "etiquetas": [
- {"tema": "2.10", "rol": "exhorta", "fuerza": 3, "clave": ["4:8", "4:10"], "motivo": "Si uno se acerca a Dios, él se acerca; el humilde es levantado.", "nota": ""},
- {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["4:8", "4:9", "4:10"], "motivo": "Llamado a limpiar el corazón, lamentar el pecado y humillarse ante Dios.", "nota": ""}]},
-{"inicio": 30348, "etiquetas": []},
-{"inicio": 30350, "etiquetas": []},
-{"inicio": 30355, "etiquetas": []},
-{"inicio": 30361, "etiquetas": [
- {"tema": "4.11", "rol": "exhorta", "fuerza": 3, "clave": ["5:7", "5:8", "5:11"], "motivo": "Tener paciencia como el labrador; Dios es compasivo, como mostró con Job.", "nota": ""},
- {"tema": "3.5", "rol": "exhorta", "fuerza": 2, "clave": ["5:7", "5:8"], "motivo": "Esperar con paciencia y corazón firme la llegada del Señor.", "nota": ""}]},
-{"inicio": 30366, "etiquetas": [
- {"tema": "4.4", "rol": "exhorta", "fuerza": 2, "clave": ["5:13", "5:14"], "motivo": "El que sufre o está enfermo es invitado a orar y pedir oración a la iglesia.", "nota": "5:15 (la oración de fe salvará al enfermo) puede herir a quien oró y no sanó."},
- {"tema": "2.4", "rol": "exhorta", "fuerza": 2, "clave": ["5:16"], "motivo": "Confesar los pecados unos a otros y orar trae sanidad.", "nota": ""}]},
-{"inicio": 30375, "etiquetas": []},
-{"inicio": 30377, "etiquetas": [
- {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["1:3", "1:4"], "motivo": "Nacidos de nuevo para una esperanza viva y una herencia que no se pierde.", "nota": ""},
- {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["1:6", "1:7"], "motivo": "Las pruebas son por un tiempo y la fe probada vale más que el oro.", "nota": ""},
- {"tema": "3.2", "rol": "consuela", "fuerza": 2, "clave": ["1:5"], "motivo": "El poder de Dios guarda al creyente para la salvación final.", "nota": ""}]},
-{"inicio": 30384, "etiquetas": []},
-{"inicio": 30387, "etiquetas": [
- {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["1:18", "1:19", "1:23"], "motivo": "Rescatados con la sangre de Cristo y nacidos de nuevo por la palabra.", "nota": ""}]},
-{"inicio": 30400, "etiquetas": [
- {"tema": "1.8", "rol": "consuela", "fuerza": 2, "clave": ["2:4", "2:5"], "motivo": "Cristo fue rechazado pero es precioso para Dios, y así también los suyos.", "nota": ""}]},
-{"inicio": 30408, "etiquetas": [
- {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["2:9", "2:10"], "motivo": "Quienes no eran nada ahora son pueblo escogido y amado por Dios.", "nota": ""},
- {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["2:10"], "motivo": "Los que no tenían misericordia ahora la recibieron.", "nota": ""}]},
-{"inicio": 30410, "etiquetas": [
- {"tema": "4.9", "rol": "exhorta", "fuerza": 3, "clave": ["2:19", "2:20", "2:23"], "motivo": "Sufrir injustamente siguiendo a Cristo, que no devolvió insultos y confió en Dios.", "nota": "2:18 (someterse a amos duros) puede leerse como pedido de aguantar abuso."},
- {"tema": "2.10", "rol": "consuela", "fuerza": 2, "clave": ["2:24", "2:25"], "motivo": "Las ovejas extraviadas volvieron al Pastor que cargó sus pecados.", "nota": ""}]},
-{"inicio": 30425, "etiquetas": []},
-{"inicio": 30432, "etiquetas": [
- {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["3:14", "3:17"], "motivo": "Sufrir por hacer el bien es dicha; no hay que temer ni turbarse.", "nota": ""},
- {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["3:9"], "motivo": "No devolver mal por mal sino bendecir al que ofende.", "nota": ""}]},
-{"inicio": 30442, "etiquetas": [
- {"tema": "3.1", "rol": "anuncia", "fuerza": 3, "clave": ["3:18"], "motivo": "El justo murió por los injustos para llevarnos a Dios.", "nota": ""}]},
-{"inicio": 30447, "etiquetas": [
- {"tema": "2.7", "rol": "exhorta", "fuerza": 2, "clave": ["4:1", "4:2", "4:3"], "motivo": "Dejar atrás la vida de excesos y vivir lo que queda para la voluntad de Dios.", "nota": ""}]},
-{"inicio": 30458, "etiquetas": [
- {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["4:12", "4:14", "4:16"], "motivo": "Ser insultado por Cristo no es extraño; el Espíritu reposa sobre quien sufre así.", "nota": ""},
- {"tema": "4.11", "rol": "exhorta", "fuerza": 2, "clave": ["4:12", "4:19"], "motivo": "En la prueba, encomendarse al Creador fiel y seguir haciendo el bien.", "nota": ""}]},
-{"inicio": 30466, "etiquetas": [
- {"tema": "1.2", "rol": "consuela", "fuerza": 3, "clave": ["5:7"], "motivo": "Invita a descargar toda preocupación en Dios porque él cuida.", "nota": ""},
- {"tema": "4.11", "rol": "consuela", "fuerza": 3, "clave": ["5:9", "5:10"], "motivo": "Tras un tiempo de sufrimiento, Dios mismo restaura, afirma y fortalece.", "nota": ""}]},
-{"inicio": 30477, "etiquetas": []}
+  {
+    "inicio": 28310,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "15:13"
+        ],
+        "motivo": "Dios llena de gozo y paz para que la esperanza desborde por su Espíritu.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28326,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28337,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28353,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28357,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28361,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28801,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28803,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:3",
+          "1:4",
+          "1:5"
+        ],
+        "motivo": "Dios consuela en toda tribulación y ese consuelo alcanza para consolar a otros.",
+        "nota": ""
+      },
+      {
+        "tema": "1.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:8",
+          "1:9",
+          "1:10"
+        ],
+        "motivo": "Pablo llegó a perder la esperanza de vivir y aprendió a confiar en Dios que libra.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28812,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28829,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:7",
+          "2:8",
+          "2:10"
+        ],
+        "motivo": "Pide perdonar y consolar al que hizo daño para que la tristeza no lo consuma.",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:7",
+          "2:10",
+          "2:11"
+        ],
+        "motivo": "Pide perdonar y consolar al que causó daño, para que el rencor no le dé ventaja a Satanás.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28836,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28842,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "3:16",
+          "3:17",
+          "4:6"
+        ],
+        "motivo": "Al volverse al Señor se quita el velo y Dios enciende su luz en el corazón.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28866,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:8",
+          "4:9",
+          "4:17"
+        ],
+        "motivo": "Golpeados por todos lados pero no destruidos; el sufrimiento es breve frente a la gloria.",
+        "nota": ""
+      },
+      {
+        "tema": "1.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "4:8",
+          "4:16"
+        ],
+        "motivo": "En apuros pero sin desesperar, porque el interior se renueva cada día.",
+        "nota": ""
+      },
+      {
+        "tema": "4.12",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "4:16"
+        ],
+        "motivo": "Aunque el cuerpo se desgasta, la persona interior se renueva día a día.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:8",
+          "4:9",
+          "4:16"
+        ],
+        "motivo": "Golpeados pero no destruidos; aunque el cuerpo se gasta, por dentro Dios renueva y no hay que bajar los brazos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28878,
+    "etiquetas": [
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "5:1",
+          "5:4",
+          "5:8"
+        ],
+        "motivo": "Si este cuerpo se deshace, hay una casa eterna; morir es estar con el Señor.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28888,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "5:17",
+          "5:20",
+          "5:21"
+        ],
+        "motivo": "En Cristo Dios reconcilia, hace nueva criatura y ruega volver a él hoy.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "5:19",
+          "5:21"
+        ],
+        "motivo": "Dios no toma en cuenta los pecados: Cristo cargó con ellos por nosotros.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28912,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28918,
+    "etiquetas": [
+      {
+        "tema": "2.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "7:9",
+          "7:10"
+        ],
+        "motivo": "Distingue la tristeza que lleva a cambiar y salvar de la que solo destruye.",
+        "nota": ""
+      },
+      {
+        "tema": "1.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "7:5",
+          "7:6"
+        ],
+        "motivo": "Pablo, con temores por dentro, fue consolado por Dios que levanta a los abatidos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28933,
+    "etiquetas": [
+      {
+        "tema": "6.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "9:11",
+          "9:15"
+        ],
+        "motivo": "La generosidad compartida desemboca en agradecimiento a Dios por su regalo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 28972,
+    "etiquetas": []
+  },
+  {
+    "inicio": 28990,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29005,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "11:23",
+          "11:24",
+          "11:25"
+        ],
+        "motivo": "Pablo enumera cárceles, azotes y peligros sufridos por anunciar a Cristo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29023,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:9",
+          "12:10"
+        ],
+        "motivo": "La gracia de Dios alcanza y su poder se muestra en la debilidad.",
+        "nota": ""
+      },
+      {
+        "tema": "3.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:8",
+          "12:9"
+        ],
+        "motivo": "Pablo pidió tres veces que se le quitara el mal y Dios respondió con gracia.",
+        "nota": ""
+      },
+      {
+        "tema": "4.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "12:7",
+          "12:9"
+        ],
+        "motivo": "Un dolor persistente que no se fue, sostenido por la gracia suficiente.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29036,
+    "etiquetas": [
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:15"
+        ],
+        "motivo": "Pablo da todo por la iglesia y recibe menos amor del que da; nombra esa decepción sin dejar de amar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29054,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29362,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29364,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:6"
+        ],
+        "motivo": "Lo que Dios empezó en el creyente, él mismo lo va a terminar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29373,
+    "etiquetas": [
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:21",
+          "1:23"
+        ],
+        "motivo": "Para quien vive en Cristo, morir es ganancia y estar con él es mejor.",
+        "nota": ""
+      },
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:12",
+          "1:14"
+        ],
+        "motivo": "La prisión injusta de Pablo terminó sirviendo y animando a otros.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29388,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "1:28",
+          "1:29"
+        ],
+        "motivo": "No asustarse ante los opositores; sufrir por Cristo también es un don.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29392,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:3",
+          "2:4"
+        ],
+        "motivo": "Dejar la rivalidad y mirar por los demás con la humildad de Cristo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29403,
+    "etiquetas": [
+      {
+        "tema": "6.2",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:17",
+          "2:18"
+        ],
+        "motivo": "Aun entregando su vida, Pablo se alegra e invita a compartir esa alegría.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29410,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:26",
+          "2:27"
+        ],
+        "motivo": "Epafrodito enfermó gravemente y Dios tuvo misericordia de él y de Pablo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "2:20",
+          "2:21"
+        ],
+        "motivo": "Pablo constata que casi todos buscan lo suyo; decepción con los cercanos, con la excepción fiel de Timoteo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29422,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "3:8",
+          "3:9"
+        ],
+        "motivo": "La justicia que vale no es la propia sino la que Dios da por la fe.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29433,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:20",
+          "3:21"
+        ],
+        "motivo": "Esperamos al Salvador que transformará este cuerpo frágil en uno glorioso.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:13",
+          "3:14"
+        ],
+        "motivo": "Sin haber llegado, seguir adelante: soltar lo que quedó atrás y seguir hacia la meta.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29443,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:6",
+          "4:7"
+        ],
+        "motivo": "En lugar de afligirse, presentar todo a Dios; su paz guarda la mente.",
+        "nota": ""
+      },
+      {
+        "tema": "6.2",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:4",
+          "4:5"
+        ],
+        "motivo": "Invita a alegrarse siempre en el Señor porque él está cerca.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29450,
+    "etiquetas": [
+      {
+        "tema": "6.3",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:8",
+          "4:9"
+        ],
+        "motivo": "Llenar la mente de lo bueno y practicarlo trae la compañía del Dios de paz.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29452,
+    "etiquetas": [
+      {
+        "tema": "6.4",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "4:11",
+          "4:12",
+          "4:13"
+        ],
+        "motivo": "Pablo aprendió a estar satisfecho con poco o mucho, fortalecido por Cristo.",
+        "nota": ""
+      },
+      {
+        "tema": "4.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "4:19"
+        ],
+        "motivo": "Promesa de que Dios suplirá lo que falta según su riqueza.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29463,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29964,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29965,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29968,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29978,
+    "etiquetas": []
+  },
+  {
+    "inicio": 29982,
+    "etiquetas": [
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "2:14",
+          "2:15"
+        ],
+        "motivo": "Jesús murió para liberar a los que viven esclavos del miedo a la muerte.",
+        "nota": ""
+      },
+      {
+        "tema": "2.7",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:17",
+          "2:18"
+        ],
+        "motivo": "Jesús fue tentado y sufrió, por eso puede socorrer a quien es tentado.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 29996,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30002,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:12",
+          "3:13",
+          "4:7"
+        ],
+        "motivo": "Llamado a no endurecerse ni apartarse de Dios, sino a escuchar su voz hoy.",
+        "nota": "Las advertencias de ira y de no entrar al reposo pueden asustar a quien teme haberse alejado sin retorno."
+      }
+    ]
+  },
+  {
+    "inicio": 30028,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:15",
+          "4:16"
+        ],
+        "motivo": "Jesús conoce la tentación desde adentro; acercarse a él trae misericordia y ayuda.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "4:16",
+          "5:2"
+        ],
+        "motivo": "Hay un trono de gracia abierto para el débil y el extraviado.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30041,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "6:18",
+          "6:19"
+        ],
+        "motivo": "Dios jura su promesa; la esperanza es ancla firme del alma.",
+        "nota": "6:4-6 sobre quienes cayeron sin poder ser renovados puede aterrar a quien se apartó o duda de su salvación."
+      },
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "6:17",
+          "6:18"
+        ],
+        "motivo": "La promesa de Dios no cambia y en ella el creyente encuentra refugio seguro.",
+        "nota": "6:4-6 puede leerse como pérdida irremediable de la salvación."
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "6:10",
+          "6:11",
+          "6:12"
+        ],
+        "motivo": "Dios no olvida el trabajo hecho; anima a seguir con diligencia y paciencia hasta el fin.",
+        "nota": "6:4-6 sobre la imposibilidad de arrepentirse puede angustiar a quien teme haber caído."
+      }
+    ]
+  },
+  {
+    "inicio": 30065,
+    "etiquetas": [
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "7:25"
+        ],
+        "motivo": "Jesús salva por completo y vive intercediendo por los que se acercan.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30093,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30098,
+    "etiquetas": [
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "8:12",
+          "9:14"
+        ],
+        "motivo": "La sangre de Cristo limpia la conciencia y Dios olvida los pecados.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "8:12"
+        ],
+        "motivo": "Promesa de misericordia: Dios no volverá a recordar las faltas.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30128,
+    "etiquetas": [
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "10:14",
+          "10:17",
+          "10:18"
+        ],
+        "motivo": "Un solo sacrificio basta para siempre; Dios ya no recuerda esos pecados.",
+        "nota": ""
+      },
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "9:26",
+          "9:28"
+        ],
+        "motivo": "Cristo se ofreció una vez para quitar el pecado y salvará a quienes lo esperan.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30152,
+    "etiquetas": [
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "10:19",
+          "10:22"
+        ],
+        "motivo": "Por la sangre de Jesús podemos acercarnos con la conciencia limpia.",
+        "nota": ""
+      },
+      {
+        "tema": "3.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "10:23"
+        ],
+        "motivo": "Sostener la esperanza sin vacilar porque quien prometió es fiel.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "10:23",
+          "10:25"
+        ],
+        "motivo": "Mantener la esperanza sin vacilar porque Dios es fiel, y animarse unos a otros sin aislarse.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30159,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "10:32",
+          "10:35",
+          "10:36"
+        ],
+        "motivo": "Recordar las luchas soportadas y no perder la confianza: hace falta perseverar.",
+        "nota": "10:26-31 sobre pecar voluntariamente y el juicio puede aterrar a quien lucha con un pecado o teme la condenación."
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "10:35",
+          "10:36"
+        ],
+        "motivo": "No tirar la confianza: hace falta perseverancia para recibir lo prometido.",
+        "nota": "10:26-31 sobre el pecado voluntario y el juicio puede asustar a quien está frágil."
+      }
+    ]
+  },
+  {
+    "inicio": 30173,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30180,
+    "etiquetas": [
+      {
+        "tema": "3.5",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "11:13",
+          "11:39",
+          "11:40"
+        ],
+        "motivo": "Muchos creyentes murieron sin ver cumplida la promesa, mirándola de lejos.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "11:13",
+          "11:16"
+        ],
+        "motivo": "Murieron en fe buscando una patria mejor que Dios ya les preparó.",
+        "nota": "11:11 (Sara concibe por fe) puede doler a quien no puede tener hijos."
+      },
+      {
+        "tema": "1.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "11:13",
+          "11:39",
+          "11:40"
+        ],
+        "motivo": "Muchos fieles murieron sin ver cumplida la promesa, y aun así Dios preparaba algo mejor.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30213,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "12:1",
+          "12:2"
+        ],
+        "motivo": "Soltar el pecado que enreda y correr con los ojos puestos en Jesús.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30215,
+    "etiquetas": [
+      {
+        "tema": "1.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "12:3",
+          "12:12"
+        ],
+        "motivo": "Mirar a Jesús para no cansarse ni desanimarse; levantar las manos caídas.",
+        "nota": "Leer todo sufrimiento como castigo de Dios puede herir a quien sufre sin culpa."
+      },
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "12:11"
+        ],
+        "motivo": "Lo doloroso del momento puede dar después fruto de paz.",
+        "nota": "Leer todo sufrimiento como castigo de Dios puede herir a quien sufre sin culpa."
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "12:3",
+          "12:5",
+          "12:12"
+        ],
+        "motivo": "Mirar a Jesús para no cansarse ni desanimarse; levantar las manos caídas y las rodillas débiles.",
+        "nota": "Leer el sufrimiento como castigo de Dios (12:6) puede herir a quien ya sufre mucho."
+      }
+    ]
+  },
+  {
+    "inicio": 30226,
+    "etiquetas": [
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "12:14",
+          "12:15"
+        ],
+        "motivo": "Advierte que la raíz de amargura brota, daña y contamina a muchos; buscar la paz con todos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30242,
+    "etiquetas": [
+      {
+        "tema": "1.4",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "13:5",
+          "13:6"
+        ],
+        "motivo": "Dios promete no dejar ni abandonar nunca a los suyos.",
+        "nota": ""
+      },
+      {
+        "tema": "6.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "13:5"
+        ],
+        "motivo": "Estar contentos con lo que hay, apoyados en la presencia fiel de Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "13:6"
+        ],
+        "motivo": "Con el Señor como ayudador no hay por qué temer lo que hagan otros.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30261,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30263,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30267,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30268,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "1:2",
+          "1:3",
+          "1:4"
+        ],
+        "motivo": "Las pruebas forman perseverancia y madurez; invita a mirarlas con otra perspectiva.",
+        "nota": "1:6-8 dice que quien duda no recibirá nada; puede herir a quien lucha con dudas."
+      },
+      {
+        "tema": "3.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "1:5"
+        ],
+        "motivo": "A quien no sabe qué hacer, Dios le da sabiduría con generosidad y sin reproche.",
+        "nota": "1:6-8 puede herir a quien duda."
+      }
+    ]
+  },
+  {
+    "inicio": 30278,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "1:13",
+          "1:14",
+          "1:15"
+        ],
+        "motivo": "Explica cómo el deseo propio arrastra al pecado y que Dios no tienta.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:12"
+        ],
+        "motivo": "Quien resiste la prueba recibe la corona de vida prometida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30285,
+    "etiquetas": [
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "1:19",
+          "1:20"
+        ],
+        "motivo": "Ser lento para enojarse, porque la ira humana no produce lo justo que Dios quiere.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30294,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30307,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30320,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30332,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "3:14",
+          "3:16",
+          "3:17"
+        ],
+        "motivo": "La envidia amarga trae desorden; la sabiduría de arriba es pacífica y humilde.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30338,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "4:8",
+          "4:10"
+        ],
+        "motivo": "Si uno se acerca a Dios, él se acerca; el humilde es levantado.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:8",
+          "4:9",
+          "4:10"
+        ],
+        "motivo": "Llamado a limpiar el corazón, lamentar el pecado y humillarse ante Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30348,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30350,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30355,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30361,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "5:7",
+          "5:8",
+          "5:11"
+        ],
+        "motivo": "Tener paciencia como el labrador; Dios es compasivo, como mostró con Job.",
+        "nota": ""
+      },
+      {
+        "tema": "3.5",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:7",
+          "5:8"
+        ],
+        "motivo": "Esperar con paciencia y corazón firme la llegada del Señor.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:7",
+          "5:8",
+          "5:11"
+        ],
+        "motivo": "Como el labrador, esperar con paciencia y fortalecer el corazón; Dios es compasivo con quien persevera.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30366,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:13",
+          "5:14"
+        ],
+        "motivo": "El que sufre o está enfermo es invitado a orar y pedir oración a la iglesia.",
+        "nota": "5:15 (la oración de fe salvará al enfermo) puede herir a quien oró y no sanó."
+      },
+      {
+        "tema": "2.4",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "5:16"
+        ],
+        "motivo": "Confesar los pecados unos a otros y orar trae sanidad.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30375,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30377,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "1:3",
+          "1:4"
+        ],
+        "motivo": "Nacidos de nuevo para una esperanza viva y una herencia que no se pierde.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:6",
+          "1:7"
+        ],
+        "motivo": "Las pruebas son por un tiempo y la fe probada vale más que el oro.",
+        "nota": ""
+      },
+      {
+        "tema": "3.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "1:5"
+        ],
+        "motivo": "El poder de Dios guarda al creyente para la salvación final.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30384,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30387,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "1:18",
+          "1:19",
+          "1:23"
+        ],
+        "motivo": "Rescatados con la sangre de Cristo y nacidos de nuevo por la palabra.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30400,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:4",
+          "2:5"
+        ],
+        "motivo": "Cristo fue rechazado pero es precioso para Dios, y así también los suyos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30408,
+    "etiquetas": [
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "2:9",
+          "2:10"
+        ],
+        "motivo": "Quienes no eran nada ahora son pueblo escogido y amado por Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:10"
+        ],
+        "motivo": "Los que no tenían misericordia ahora la recibieron.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30410,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "2:19",
+          "2:20",
+          "2:23"
+        ],
+        "motivo": "Sufrir injustamente siguiendo a Cristo, que no devolvió insultos y confió en Dios.",
+        "nota": "2:18 (someterse a amos duros) puede leerse como pedido de aguantar abuso."
+      },
+      {
+        "tema": "2.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "2:24",
+          "2:25"
+        ],
+        "motivo": "Las ovejas extraviadas volvieron al Pastor que cargó sus pecados.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:21",
+          "2:23"
+        ],
+        "motivo": "Cristo, insultado, no devolvió el insulto ni amenazó: dejó el juicio en manos de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30425,
+    "etiquetas": []
+  },
+  {
+    "inicio": 30432,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:14",
+          "3:17"
+        ],
+        "motivo": "Sufrir por hacer el bien es dicha; no hay que temer ni turbarse.",
+        "nota": ""
+      },
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:9"
+        ],
+        "motivo": "No devolver mal por mal sino bendecir al que ofende.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "3:9",
+          "3:11"
+        ],
+        "motivo": "No devolver mal por mal ni insulto por insulto; bendecir y buscar la paz.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30442,
+    "etiquetas": [
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 3,
+        "clave": [
+          "3:18"
+        ],
+        "motivo": "El justo murió por los injustos para llevarnos a Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30447,
+    "etiquetas": [
+      {
+        "tema": "2.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:1",
+          "4:2",
+          "4:3"
+        ],
+        "motivo": "Dejar atrás la vida de excesos y vivir lo que queda para la voluntad de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30458,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "4:12",
+          "4:14",
+          "4:16"
+        ],
+        "motivo": "Ser insultado por Cristo no es extraño; el Espíritu reposa sobre quien sufre así.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "4:12",
+          "4:19"
+        ],
+        "motivo": "En la prueba, encomendarse al Creador fiel y seguir haciendo el bien.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30466,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "5:7"
+        ],
+        "motivo": "Invita a descargar toda preocupación en Dios porque él cuida.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "5:9",
+          "5:10"
+        ],
+        "motivo": "Tras un tiempo de sufrimiento, Dios mismo restaura, afirma y fortalece.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 30477,
+    "etiquetas": []
+  }
 ]

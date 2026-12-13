@@ -1,0 +1,192 @@
+[
+ {
+  "inicio": 13239,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "16:2",
+     "16:5",
+     "16:20"
+    ],
+    "motivo": "Los consoladores aumentan el dolor; Job esperaba ánimo y recibe burla.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 13277,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13298,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "19:13",
+     "19:14",
+     "19:19"
+    ],
+    "motivo": "Familia, amigos y cercanos lo abandonan justo cuando más los necesitaba.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 13327,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13356,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "21:7",
+     "21:34"
+    ],
+    "motivo": "Decepción porque a los malvados les va bien y los consuelos recibidos son vacíos.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 13390,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13420,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13437,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13462,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13468,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13482,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13505,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13533,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13558,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "30:20",
+     "30:26"
+    ],
+    "motivo": "Esperaba el bien y llegó la desgracia; ora y siente que Dios no responde.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 13589,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13629,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13651,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13684,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13721,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13737,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13794,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13923,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13929,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "42:8",
+     "42:10"
+    ],
+    "motivo": "Job ora por los amigos que lo hirieron y entonces Dios lo restaura.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16401,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16408,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16434,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16456,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16491,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16518,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16541,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16576,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16603,
+  "etiquetas": []
+ }
+]

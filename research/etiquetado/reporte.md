@@ -1,6 +1,6 @@
 # Etiquetado por tema — Salmos y grupo 1
 
-1073 pasajes, 614 con al menos una etiqueta, 994 etiquetas. Problemas de formato: 0.
+1073 pasajes, 625 con al menos una etiqueta, 1119 etiquetas. Problemas de formato: 0.
 
 
 ## Cobertura
@@ -12,10 +12,13 @@
 | 1.3 Miedo | 26 | 23 | 6 |
 | 1.4 Soledad | 8 | 16 | 2 |
 | 1.5 Desesperanza ⚠️ | 8 | 7 | 9 |
-| 1.6 Enojo y amargura | 7 | 14 | 6 |
+| 1.6 Enojo | 11 | 24 | 6 |
 | 1.7 Cansancio del alma | 3 ⚠️ pocos | 12 | 1 |
 | 1.8 No valgo nada | 8 | 17 | 2 |
 | 1.9 Envidia y celos | 3 ⚠️ pocos | 15 | 2 |
+| 1.10 Desánimo | 10 | 32 | 8 |
+| 1.11 Defraudado | 10 | 35 | 4 |
+| 1.12 Amargura | 5 | 19 | 0 |
 | 2.1 Culpa | 11 | 12 | 1 |
 | 2.2 Vergüenza | 2 ⚠️ pocos | 9 | 3 |
 | 2.3 Remordimiento | 4 ⚠️ pocos | 2 | 1 |
@@ -112,16 +115,16 @@
 - **Salmos 88:1–18** (88:3, 88:6, 88:15) · acompaña 3 · Lamento sin alivio de alguien que se siente cerca de la muerte y sin fuerzas. · ⚠️ El salmo termina en oscuridad, sin consuelo explícito; conviene ofrecerlo junto a pasajes de esperanza.
 - **Lamentaciones 3:1–66** (3:18, 3:21, 3:22) · consuela 3 · De la esperanza agotada a recordar que la misericordia de Dios no se acaba. · ⚠️ 3:39 liga el dolor al castigo por pecado; 3:64-66 pide castigo a enemigos.
 
-### 1.6 Enojo y amargura
+### 1.6 Enojo
 
-- **Lucas 15:25–32** (15:28, 15:29, 15:31) · acompaña 3 · El hermano mayor, enojado y resentido, es buscado por el padre con ternura.
-- **Génesis 4:1–24** (4:6, 4:7) · exhorta 3 · Dios confronta el enojo de Caín y le pide dominarlo antes de que lo domine. · ⚠️ El relato termina en homicidio y castigo; el consuelo es solo la protección de 4:15.
-- **1 Samuel 24:1–22** (24:6, 24:12) · exhorta 3 · Teniendo la venganza en la mano, David la rechaza y deja que Dios juzgue.
-- **1 Samuel 25:2–44** (25:26, 25:31, 25:33) · exhorta 3 · Una intervención sabia frena la ira de David y lo libra de vengarse por mano propia.
-- **Salmos 37:1–40** (37:7, 37:8) · exhorta 3 · Invita a soltar la ira y la rabia y descansar en Dios.
-- **Mateo 5:21–26** (5:22, 5:24) · exhorta 3 · Toma en serio el enojo y pide reconciliarse con el hermano.
-- **Efesios 4:17–32** (4:26, 4:31) · exhorta 3 · Reconoce el enojo pero pide no dejarlo crecer y quitar toda amargura.
-- **Génesis 34:13–31** (34:25, 34:30, 34:31) · acompaña 2 · Muestra la ira de los hermanos tras el abuso de Dina convertida en venganza sangrienta · ⚠️ El pasaje no condena la venganza (lo hace Gn 49:5-7); Dina sigue sin voz. No usar como consuelo para víctimas de abuso.
+- **Lucas 15:25–32** (15:28, 15:31) · acompaña 3 · El hijo mayor se enoja y el padre sale a buscarlo y le habla con ternura.
+- **Génesis 4:1–24** (4:5, 4:6, 4:7) · exhorta 3 · Dios confronta a Caín enojado y le pide dominar el impulso antes de que lo domine. · ⚠️ Termina en fratricidio; leer la advertencia, no solo el desenlace.
+- **1 Samuel 25:2–44** (25:21, 25:26, 25:33) · exhorta 3 · David, furioso y decidido a vengarse, es frenado a tiempo y agradece no haber actuado con ira.
+- **Salmos 37:1–40** (37:1, 37:7, 37:8) · exhorta 3 · Enseña a dejar la ira ante la injusticia y descansar en Dios.
+- **Proverbios 16:1–24:34** (16:32, 19:11, 20:22) · exhorta 3 · Dominar el enojo vale más que conquistar; dejar la venganza en manos del Señor.
+- **Mateo 5:21–26** (5:22, 5:24) · exhorta 3 · Jesús trata el enojo contra el hermano y llama a reconciliarse pronto.
+- **Mateo 5:38–42** (5:39) · exhorta 3 · Frente al deseo de devolver el golpe, Jesús enseña a no vengarse.
+- **Lucas 6:27–31** (6:27, 6:28) · exhorta 3 · Ante quien nos daña, Jesús enseña a responder con bien en lugar de devolver el golpe. · ⚠️ 6:29-30 leído suelto podría sonar a aguantar abusos; no habla de quedarse en una situación de maltrato.
 
 ### 1.7 Cansancio del alma
 
@@ -155,6 +158,39 @@
 - **Lucas 15:25–32** (15:29, 15:30, 15:31) · acompaña 2 · Pone en palabras los celos por lo que recibe otro y la respuesta del padre.
 - **1 Corintios 12:12–31** (12:15, 12:18) · consuela 2 · Compararse con otros miembros no quita tu lugar; Dios te puso donde quiso.
 - **1 Samuel 18:1–30** (18:8, 18:9) · exhorta 2 · Muestra cómo compararse y envidiar el éxito ajeno va consumiendo a Saúl.
+
+### 1.10 Desánimo
+
+- **Isaías 35:1–10** (35:3, 35:4) · consuela 3 · Fortalecer manos débiles y rodillas que tiemblan: Dios mismo viene a salvar.
+- **Isaías 40:12–31** (40:29, 40:31) · consuela 3 · Dios da fuerzas nuevas al que ya no tiene ánimo para seguir.
+- **Isaías 49:1–7** (49:4, 49:5) · consuela 3 · El siervo siente que se esforzó en vano y encuentra en Dios su fuerza y recompensa.
+- **Lamentaciones 3:1–66** (3:18, 3:22, 3:23) · consuela 3 · Al que se le acabaron las fuerzas, recuerda misericordias nuevas cada mañana.
+- **2 Corintios 4:7–18** (4:8, 4:9, 4:16) · consuela 3 · Golpeados pero no destruidos; aunque el cuerpo se gasta, por dentro Dios renueva y no hay que bajar los brazos.
+- **1 Samuel 30:1–31** (30:4, 30:6) · exhorta 3 · Sin fuerzas, culpado por todos y con todo perdido, David encuentra fuerzas en Dios para seguir.
+- **Salmos 27:1–14** (27:13, 27:14) · exhorta 3 · Casi perdió la esperanza; se anima a esperar en Dios, cobrar ánimo y ser fuerte.
+- **Lucas 18:1–8** (18:1, 18:7) · exhorta 3 · Jesús enseña a seguir pidiendo sin bajar los brazos aunque la respuesta tarde.
+
+### 1.11 Defraudado
+
+- **Job 6:1–30** (6:15, 6:20, 6:21) · acompaña 3 · Job compara a sus amigos con arroyos secos: esperaba apoyo y lo dejaron solo.
+- **Job 16:1–17:16** (16:2, 16:5, 16:20) · acompaña 3 · Los consoladores aumentan el dolor; Job esperaba ánimo y recibe burla.
+- **Job 19:1–29** (19:13, 19:14, 19:19) · acompaña 3 · Familia, amigos y cercanos lo abandonan justo cuando más los necesitaba.
+- **Job 30:1–31** (30:20, 30:26) · acompaña 3 · Esperaba el bien y llegó la desgracia; ora y siente que Dios no responde.
+- **Salmos 44:1–26** (44:9, 44:17, 44:23) · acompaña 3 · Fieles a Dios, sienten que él no actuó como antes; reclamo honesto de expectativa rota.
+- **Salmos 77:1–20** (77:7, 77:8, 77:10) · acompaña 3 · Pregunta si Dios dejó sin efecto su palabra; luego recuerda sus obras pasadas.
+- **Salmos 89:1–52** (89:39, 89:49) · acompaña 3 · Reclama a Dios que la promesa hecha parece rota y pregunta dónde quedó su fidelidad.
+- **Mateo 11:2–6** (11:3, 11:5, 11:6) · acompaña 3 · Juan, preso, duda porque Jesús no actúa como esperaba; recibe respuesta, no reproche.
+
+### 1.12 Amargura
+
+- **Salmos 73:1–28** (73:3, 73:21, 73:26) · acompaña 3 · Rencor y envidia por la prosperidad del malvado amargan el corazón hasta que vuelve a Dios.
+- **Génesis 50:14–23** (50:15, 50:19, 50:20) · exhorta 3 · José, con motivos para guardar rencor, deja el juicio a Dios y responde con bondad a quienes lo dañaron.
+- **Mateo 18:21–35** (18:21, 18:22, 18:33) · exhorta 3 · Perdonar sin límite al que nos debe, recordando cuánto se nos perdonó.
+- **Efesios 4:17–32** (4:31, 4:32) · exhorta 3 · Soltar toda amargura y perdonar como Dios nos perdonó.
+- **Hebreos 12:14–29** (12:14, 12:15) · exhorta 3 · Advierte que la raíz de amargura brota, daña y contamina a muchos; buscar la paz con todos.
+- **Génesis 27:41–46** (27:41) · acompaña 2 · Esaú guarda odio y espera el momento de vengarse de su hermano.
+- **Génesis 33:1–20** (33:4) · acompaña 2 · El rencor entre hermanos se disuelve en un abrazo después de veinte años.
+- **Génesis 41:14–57** (41:51, 41:52) · consuela 2 · Dios le permite a José soltar el sufrimiento y la herida familiar y dar fruto.
 
 ### 2.1 Culpa
 

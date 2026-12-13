@@ -1,98 +1,702 @@
 [
-{"inicio": 768, "etiquetas": []},
-{"inicio": 774, "etiquetas": [
-  {"tema": "1.4", "rol": "consuela", "fuerza": 3, "clave": ["28:15", "28:16"], "motivo": "Jacob huye solo de noche y Dios le promete estar con él y no dejarlo", "nota": ""},
-  {"tema": "3.6", "rol": "consuela", "fuerza": 2, "clave": ["28:16", "28:17"], "motivo": "Jacob descubre que Dios estaba presente aunque él no lo sentía", "nota": ""}
-]},
-{"inicio": 796, "etiquetas": []},
-{"inicio": 808, "etiquetas": []},
-{"inicio": 810, "etiquetas": [
-  {"tema": "4.6", "rol": "consuela", "fuerza": 3, "clave": ["29:31", "29:32", "29:33"], "motivo": "Lea, no amada por su esposo, descubre que Dios vio y oyó su dolor", "nota": ""}
-]},
-{"inicio": 831, "etiquetas": [
-  {"tema": "4.3", "rol": "acompaña", "fuerza": 3, "clave": ["30:1", "30:22", "30:23"], "motivo": "Raquel desesperada por no tener hijos; Dios escucha su oración y le quita la vergüenza", "nota": "El desenlace con embarazo puede doler a quien no concibe; incluye la práctica de dar una sierva como madre sustituta, sin juicio explícito."},
-  {"tema": "1.9", "rol": "acompaña", "fuerza": 2, "clave": ["30:1", "30:8", "30:15"], "motivo": "Muestra los celos y la rivalidad entre hermanas por hijos y por el amor del esposo", "nota": ""}
-]},
-{"inicio": 874, "etiquetas": [
-  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["31:7", "31:42"], "motivo": "Jacob, explotado y engañado veinte años, reconoce que Dios vio su sufrimiento y lo protegió", "nota": ""}
-]},
-{"inicio": 929, "etiquetas": [
-  {"tema": "1.3", "rol": "acompaña", "fuerza": 3, "clave": ["32:7", "32:11", "32:12"], "motivo": "Jacob lleno de miedo y angustia ora aferrándose a lo que Dios le prometió", "nota": ""}
-]},
-{"inicio": 952, "etiquetas": []},
-{"inicio": 961, "etiquetas": [
-  {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["33:4", "33:10"], "motivo": "Esaú, antes resuelto a matar, abraza y recibe con bondad al hermano que lo engañó", "nota": ""},
-  {"tema": "4.7", "rol": "acompaña", "fuerza": 2, "clave": ["33:4", "33:9"], "motivo": "Dos hermanos separados por años de conflicto lloran juntos y se reconcilian", "nota": ""}
-]},
-{"inicio": 981, "etiquetas": [
-  {"tema": "4.8", "rol": "acompaña", "fuerza": 2, "clave": ["34:2", "34:7"], "motivo": "Relata la violación de Dina y el dolor e indignación de su familia ante el abuso", "nota": "Dina nunca habla; el agresor es descrito como enamorado y se negocia casarla con él. No hay consuelo para la víctima; puede revictimizar."}
-]},
-{"inicio": 993, "etiquetas": [
-  {"tema": "1.6", "rol": "acompaña", "fuerza": 2, "clave": ["34:25", "34:30", "34:31"], "motivo": "Muestra la ira de los hermanos tras el abuso de Dina convertida en venganza sangrienta", "nota": "El pasaje no condena la venganza (lo hace Gn 49:5-7); Dina sigue sin voz. No usar como consuelo para víctimas de abuso."}
-]},
-{"inicio": 1012, "etiquetas": [
-  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["35:2", "35:3"], "motivo": "Jacob llama a dejar los ídolos y volver al Dios que lo acompañó en la dificultad", "nota": ""}
-]},
-{"inicio": 1029, "etiquetas": [
-  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["35:18", "35:19", "35:20"], "motivo": "Raquel muere en el parto y Jacob marca su tumba; luego muere Isaac", "nota": ""}
-]},
-{"inicio": 1041, "etiquetas": []},
-{"inicio": 1084, "etiquetas": [
-  {"tema": "1.9", "rol": "acompaña", "fuerza": 2, "clave": ["37:4", "37:11"], "motivo": "El favoritismo del padre despierta en los hermanos envidia y odio hacia José", "nota": ""}
-]},
-{"inicio": 1095, "etiquetas": [
-  {"tema": "4.2", "rol": "acompaña", "fuerza": 3, "clave": ["37:33", "37:34", "37:35"], "motivo": "Jacob cree muerto a su hijo y llora sin aceptar consuelo", "nota": ""},
-  {"tema": "4.6", "rol": "acompaña", "fuerza": 3, "clave": ["37:18", "37:24", "37:28"], "motivo": "José es traicionado por sus propios hermanos, arrojado a un pozo y vendido", "nota": "No hay consuelo en este pasaje; la historia se resuelve en Gn 45 y 50."},
-  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["37:34", "37:35"], "motivo": "Retrata un duelo profundo que la familia no logra aliviar", "nota": ""}
-]},
-{"inicio": 1120, "etiquetas": [
-  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["38:11", "38:14", "38:26"], "motivo": "Tamar, viuda relegada y casi ejecutada, es reivindicada cuando Judá reconoce su injusticia", "nota": "Relato con contenido sexual y una condena a muerte sin juicio; leer completo."},
-  {"tema": "2.4", "rol": "acompaña", "fuerza": 2, "clave": ["38:26"], "motivo": "Judá admite públicamente que actuó peor que la mujer que acusaba", "nota": ""}
-]},
-{"inicio": 1150, "etiquetas": [
-  {"tema": "2.9", "rol": "exhorta", "fuerza": 3, "clave": ["39:9", "39:10", "39:12"], "motivo": "José rechaza día tras día la tentación sexual y huye cuando lo presionan", "nota": ""},
-  {"tema": "4.9", "rol": "consuela", "fuerza": 3, "clave": ["39:20", "39:21", "39:23"], "motivo": "Acusado falsamente y encarcelado, José tiene a Dios con él mostrándole bondad", "nota": "Es un relato de falsa acusación de abuso; no debe usarse para poner en duda a víctimas reales."}
-]},
-{"inicio": 1173, "etiquetas": []},
-{"inicio": 1177, "etiquetas": [
-  {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["40:15", "40:23"], "motivo": "José, preso sin culpa, pide ayuda y quien podía ayudarlo lo olvida", "nota": ""}
-]},
-{"inicio": 1196, "etiquetas": []},
-{"inicio": 1209, "etiquetas": [
-  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["41:51", "41:52"], "motivo": "José reconoce que Dios le dio fruto en la tierra de su aflicción", "nota": ""}
-]},
-{"inicio": 1253, "etiquetas": [
-  {"tema": "2.3", "rol": "acompaña", "fuerza": 3, "clave": ["42:21", "42:22"], "motivo": "Los hermanos recuerdan con pesar la angustia de José que ignoraron", "nota": ""},
-  {"tema": "2.1", "rol": "acompaña", "fuerza": 2, "clave": ["42:21", "42:28"], "motivo": "La culpa no resuelta hace que interpreten toda desgracia como castigo", "nota": ""},
-  {"tema": "4.1", "rol": "acompaña", "fuerza": 2, "clave": ["42:36", "42:38"], "motivo": "Jacob, marcado por la pérdida, teme perder también al hijo que le queda", "nota": ""}
-]},
-{"inicio": 1291, "etiquetas": []},
-{"inicio": 1325, "etiquetas": [
-  {"tema": "2.4", "rol": "acompaña", "fuerza": 2, "clave": ["44:16", "44:33", "44:34"], "motivo": "Judá reconoce la culpa y, cambiado, se ofrece como esclavo en lugar de su hermano", "nota": ""}
-]},
-{"inicio": 1359, "etiquetas": [
-  {"tema": "2.6", "rol": "consuela", "fuerza": 3, "clave": ["45:4", "45:5"], "motivo": "José pide a sus hermanos que no se condenen más por el daño que le hicieron", "nota": ""},
-  {"tema": "5.1", "rol": "exhorta", "fuerza": 3, "clave": ["45:5", "45:15"], "motivo": "José perdona a quienes lo vendieron, los abraza y llora con ellos", "nota": "Que Dios lo 'envió' (45:8) es lectura de José sobre su propia historia; no debe presionar a víctimas a ver su abuso como voluntad divina ni a perdonar apresuradamente."},
-  {"tema": "4.7", "rol": "acompaña", "fuerza": 2, "clave": ["45:14", "45:15", "45:27"], "motivo": "Una familia rota por la traición vuelve a reunirse entre lágrimas", "nota": ""}
-]},
-{"inicio": 1387, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["46:3", "46:4"], "motivo": "Ante un traslado incierto, Dios le dice a Jacob que no tema porque irá con él", "nota": ""},
-  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["46:29", "46:30"], "motivo": "Padre e hijo se reencuentran tras años de creerse perdidos y lloran abrazados", "nota": ""}
-]},
-{"inicio": 1421, "etiquetas": [
-  {"tema": "4.12", "rol": "acompaña", "fuerza": 2, "clave": ["47:9"], "motivo": "Jacob anciano resume su vida como breve y llena de dificultades", "nota": ""}
-]},
-{"inicio": 1434, "etiquetas": []},
-{"inicio": 1452, "etiquetas": [
-  {"tema": "6.1", "rol": "acompaña", "fuerza": 2, "clave": ["48:11", "48:15", "48:16"], "motivo": "Jacob agradece a Dios que lo guió toda la vida y le dejó ver a sus nietos", "nota": ""},
-  {"tema": "4.12", "rol": "acompaña", "fuerza": 2, "clave": ["48:10", "48:21"], "motivo": "Anciano y casi ciego, Jacob bendice a los suyos confiando en que Dios seguirá con ellos", "nota": ""}
-]},
-{"inicio": 1474, "etiquetas": [
-  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["49:23", "49:24"], "motivo": "José, atacado con odio, fue sostenido firme por el Pastor y Roca de Israel", "nota": ""},
-  {"tema": "1.6", "rol": "exhorta", "fuerza": 2, "clave": ["49:6", "49:7"], "motivo": "La ira cruel que lleva a la violencia es reprobada y trae consecuencias duraderas", "nota": "Es una maldición sobre la ira, no un consuelo; pasaje de bendiciones y reproches mezclados."}
-]},
-{"inicio": 1502, "etiquetas": []},
-{"inicio": 1507, "etiquetas": [
-  {"tema": "4.1", "rol": "acompaña", "fuerza": 3, "clave": ["50:1", "50:10"], "motivo": "José llora y besa a su padre muerto y guarda un largo tiempo de luto", "nota": ""}
-]}
+  {
+    "inicio": 768,
+    "etiquetas": [
+      {
+        "tema": "1.12",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "27:41"
+        ],
+        "motivo": "Esaú guarda odio y espera el momento de vengarse de su hermano.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "27:44",
+          "27:45"
+        ],
+        "motivo": "La ira del hermano necesita tiempo para calmarse antes de reencontrarse.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 774,
+    "etiquetas": [
+      {
+        "tema": "1.4",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "28:15",
+          "28:16"
+        ],
+        "motivo": "Jacob huye solo de noche y Dios le promete estar con él y no dejarlo",
+        "nota": ""
+      },
+      {
+        "tema": "3.6",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "28:16",
+          "28:17"
+        ],
+        "motivo": "Jacob descubre que Dios estaba presente aunque él no lo sentía",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 796,
+    "etiquetas": []
+  },
+  {
+    "inicio": 808,
+    "etiquetas": []
+  },
+  {
+    "inicio": 810,
+    "etiquetas": [
+      {
+        "tema": "4.6",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "29:31",
+          "29:32",
+          "29:33"
+        ],
+        "motivo": "Lea, no amada por su esposo, descubre que Dios vio y oyó su dolor",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "29:32",
+          "29:34",
+          "29:35"
+        ],
+        "motivo": "Lea espera una y otra vez el amor de su esposo; Dios ve su aflicción.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 831,
+    "etiquetas": [
+      {
+        "tema": "4.3",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "30:1",
+          "30:22",
+          "30:23"
+        ],
+        "motivo": "Raquel desesperada por no tener hijos; Dios escucha su oración y le quita la vergüenza",
+        "nota": "El desenlace con embarazo puede doler a quien no concibe; incluye la práctica de dar una sierva como madre sustituta, sin juicio explícito."
+      },
+      {
+        "tema": "1.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "30:1",
+          "30:8",
+          "30:15"
+        ],
+        "motivo": "Muestra los celos y la rivalidad entre hermanas por hijos y por el amor del esposo",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 874,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "31:7",
+          "31:42"
+        ],
+        "motivo": "Jacob, explotado y engañado veinte años, reconoce que Dios vio su sufrimiento y lo protegió",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "31:7",
+          "31:42"
+        ],
+        "motivo": "Labán incumple lo pactado muchas veces, pero Dios vio el esfuerzo de Jacob.",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "31:36",
+          "31:41"
+        ],
+        "motivo": "Jacob descarga su enojo acumulado poniendo en palabras años de trato injusto.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 929,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "32:7",
+          "32:11",
+          "32:12"
+        ],
+        "motivo": "Jacob lleno de miedo y angustia ora aferrándose a lo que Dios le prometió",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 952,
+    "etiquetas": []
+  },
+  {
+    "inicio": 961,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "33:4",
+          "33:10"
+        ],
+        "motivo": "Esaú, antes resuelto a matar, abraza y recibe con bondad al hermano que lo engañó",
+        "nota": ""
+      },
+      {
+        "tema": "4.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "33:4",
+          "33:9"
+        ],
+        "motivo": "Dos hermanos separados por años de conflicto lloran juntos y se reconcilian",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "33:4"
+        ],
+        "motivo": "El rencor entre hermanos se disuelve en un abrazo después de veinte años.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 981,
+    "etiquetas": [
+      {
+        "tema": "4.8",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "34:2",
+          "34:7"
+        ],
+        "motivo": "Relata la violación de Dina y el dolor e indignación de su familia ante el abuso",
+        "nota": "Dina nunca habla; el agresor es descrito como enamorado y se negocia casarla con él. No hay consuelo para la víctima; puede revictimizar."
+      }
+    ]
+  },
+  {
+    "inicio": 993,
+    "etiquetas": [
+      {
+        "tema": "1.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "34:25",
+          "34:30",
+          "34:31"
+        ],
+        "motivo": "La furia de los hermanos se vuelve venganza desmedida y trae peligro a toda la familia.",
+        "nota": "Relato de violación y masacre; no presenta la venganza como modelo."
+      }
+    ]
+  },
+  {
+    "inicio": 1012,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "35:2",
+          "35:3"
+        ],
+        "motivo": "Jacob llama a dejar los ídolos y volver al Dios que lo acompañó en la dificultad",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1029,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "35:18",
+          "35:19",
+          "35:20"
+        ],
+        "motivo": "Raquel muere en el parto y Jacob marca su tumba; luego muere Isaac",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1041,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1084,
+    "etiquetas": [
+      {
+        "tema": "1.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "37:4",
+          "37:11"
+        ],
+        "motivo": "El favoritismo del padre despierta en los hermanos envidia y odio hacia José",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1095,
+    "etiquetas": [
+      {
+        "tema": "4.2",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "37:33",
+          "37:34",
+          "37:35"
+        ],
+        "motivo": "Jacob cree muerto a su hijo y llora sin aceptar consuelo",
+        "nota": ""
+      },
+      {
+        "tema": "4.6",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "37:18",
+          "37:24",
+          "37:28"
+        ],
+        "motivo": "José es traicionado por sus propios hermanos, arrojado a un pozo y vendido",
+        "nota": "No hay consuelo en este pasaje; la historia se resuelve en Gn 45 y 50."
+      },
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "37:34",
+          "37:35"
+        ],
+        "motivo": "Retrata un duelo profundo que la familia no logra aliviar",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1120,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "38:11",
+          "38:14",
+          "38:26"
+        ],
+        "motivo": "Tamar, viuda relegada y casi ejecutada, es reivindicada cuando Judá reconoce su injusticia",
+        "nota": "Relato con contenido sexual y una condena a muerte sin juicio; leer completo."
+      },
+      {
+        "tema": "2.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "38:26"
+        ],
+        "motivo": "Judá admite públicamente que actuó peor que la mujer que acusaba",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1150,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "39:9",
+          "39:10",
+          "39:12"
+        ],
+        "motivo": "José rechaza día tras día la tentación sexual y huye cuando lo presionan",
+        "nota": ""
+      },
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "39:20",
+          "39:21",
+          "39:23"
+        ],
+        "motivo": "Acusado falsamente y encarcelado, José tiene a Dios con él mostrándole bondad",
+        "nota": "Es un relato de falsa acusación de abuso; no debe usarse para poner en duda a víctimas reales."
+      }
+    ]
+  },
+  {
+    "inicio": 1173,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1177,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "40:15",
+          "40:23"
+        ],
+        "motivo": "José, preso sin culpa, pide ayuda y quien podía ayudarlo lo olvida",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "40:14",
+          "40:23"
+        ],
+        "motivo": "José pide que lo recuerden y el que ayudó lo olvida por completo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1196,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1209,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "41:51",
+          "41:52"
+        ],
+        "motivo": "José reconoce que Dios le dio fruto en la tierra de su aflicción",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "41:51",
+          "41:52"
+        ],
+        "motivo": "Dios le permite a José soltar el sufrimiento y la herida familiar y dar fruto.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1253,
+    "etiquetas": [
+      {
+        "tema": "2.3",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "42:21",
+          "42:22"
+        ],
+        "motivo": "Los hermanos recuerdan con pesar la angustia de José que ignoraron",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:21",
+          "42:28"
+        ],
+        "motivo": "La culpa no resuelta hace que interpreten toda desgracia como castigo",
+        "nota": ""
+      },
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:36",
+          "42:38"
+        ],
+        "motivo": "Jacob, marcado por la pérdida, teme perder también al hijo que le queda",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:36"
+        ],
+        "motivo": "Jacob siente que todo le sale en contra y se niega a seguir arriesgando.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1291,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1325,
+    "etiquetas": [
+      {
+        "tema": "2.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "44:16",
+          "44:33",
+          "44:34"
+        ],
+        "motivo": "Judá reconoce la culpa y, cambiado, se ofrece como esclavo en lugar de su hermano",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1359,
+    "etiquetas": [
+      {
+        "tema": "2.6",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "45:4",
+          "45:5"
+        ],
+        "motivo": "José pide a sus hermanos que no se condenen más por el daño que le hicieron",
+        "nota": ""
+      },
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "45:5",
+          "45:15"
+        ],
+        "motivo": "José perdona a quienes lo vendieron, los abraza y llora con ellos",
+        "nota": "Que Dios lo 'envió' (45:8) es lectura de José sobre su propia historia; no debe presionar a víctimas a ver su abuso como voluntad divina ni a perdonar apresuradamente."
+      },
+      {
+        "tema": "4.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "45:14",
+          "45:15",
+          "45:27"
+        ],
+        "motivo": "Una familia rota por la traición vuelve a reunirse entre lágrimas",
+        "nota": ""
+      },
+      {
+        "tema": "1.12",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "45:5",
+          "45:7",
+          "45:8"
+        ],
+        "motivo": "José no guarda rencor a quienes lo vendieron: ve la mano de Dios en su historia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1387,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "46:3",
+          "46:4"
+        ],
+        "motivo": "Ante un traslado incierto, Dios le dice a Jacob que no tema porque irá con él",
+        "nota": ""
+      },
+      {
+        "tema": "6.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "46:29",
+          "46:30"
+        ],
+        "motivo": "Padre e hijo se reencuentran tras años de creerse perdidos y lloran abrazados",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1421,
+    "etiquetas": [
+      {
+        "tema": "4.12",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "47:9"
+        ],
+        "motivo": "Jacob anciano resume su vida como breve y llena de dificultades",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1434,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1452,
+    "etiquetas": [
+      {
+        "tema": "6.1",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "48:11",
+          "48:15",
+          "48:16"
+        ],
+        "motivo": "Jacob agradece a Dios que lo guió toda la vida y le dejó ver a sus nietos",
+        "nota": ""
+      },
+      {
+        "tema": "4.12",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "48:10",
+          "48:21"
+        ],
+        "motivo": "Anciano y casi ciego, Jacob bendice a los suyos confiando en que Dios seguirá con ellos",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1474,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "49:23",
+          "49:24"
+        ],
+        "motivo": "José, atacado con odio, fue sostenido firme por el Pastor y Roca de Israel",
+        "nota": ""
+      },
+      {
+        "tema": "1.6",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "49:6",
+          "49:7"
+        ],
+        "motivo": "Jacob reprueba la ira feroz y cruel de sus hijos y sus consecuencias.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 1502,
+    "etiquetas": []
+  },
+  {
+    "inicio": 1507,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "50:1",
+          "50:10"
+        ],
+        "motivo": "José llora y besa a su padre muerto y guarda un largo tiempo de luto",
+        "nota": ""
+      }
+    ]
+  }
 ]

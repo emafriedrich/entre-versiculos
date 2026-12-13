@@ -1,0 +1,239 @@
+[
+ {
+  "inicio": 16639,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16657,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "15:1",
+     "14:29",
+     "15:18"
+    ],
+    "motivo": "Varios dichos enseñan a tardar en enojarse y responder con suavidad para calmar la ira.",
+    "nota": ""
+   },
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "13:12"
+    ],
+    "motivo": "Nombra el corazón cansado cuando la esperanza tarda en cumplirse.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16841,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "16:32",
+     "19:11",
+     "20:22"
+    ],
+    "motivo": "Dominar el enojo vale más que conquistar; dejar la venganza en manos del Señor.",
+    "nota": ""
+   },
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "19:11",
+     "17:9",
+     "18:19"
+    ],
+    "motivo": "Invita a pasar por alto la ofensa en vez de retenerla; muestra cómo la herida endurece.",
+    "nota": ""
+   },
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "24:16",
+     "24:10"
+    ],
+    "motivo": "El justo se levanta aunque caiga muchas veces; no ceder en la angustia.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 17114,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "25:28",
+     "25:21",
+     "27:4"
+    ],
+    "motivo": "Advierte sobre la ira desbordada y propone responder al enemigo con bien.",
+    "nota": ""
+   },
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "25:19",
+     "25:14"
+    ],
+    "motivo": "Describe el dolor de apoyarse en alguien que falla cuando más se lo necesita.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 17197,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "29:11",
+     "29:22",
+     "29:8"
+    ],
+    "motivo": "El sabio contiene la ira; el enojado provoca peleas y mucho mal.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 17252,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17285,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17294,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17316,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "1:3",
+     "1:8",
+     "1:9"
+    ],
+    "motivo": "Pone en palabras la sensación de que todo esfuerzo da vueltas sin cambiar nada.",
+    "nota": "Leído suelto, 'todo es inútil' puede reforzar la desesperanza; el libro lo matiza después."
+   }
+  ]
+ },
+ {
+  "inicio": 17334,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "2:11",
+     "2:20",
+     "2:22"
+    ],
+    "motivo": "El Predicador se desanima al ver su trabajo sin provecho; luego reconoce el disfrute como regalo de Dios.",
+    "nota": "2:17 habla de odiar la vida: no usarlo suelto con alguien en riesgo."
+   }
+  ]
+ },
+ {
+  "inicio": 17360,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17382,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17398,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17418,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17430,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "7:9"
+    ],
+    "motivo": "Exhorta a no enojarse con rapidez: la ira se aloja en el necio.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 17459,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17476,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17494,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17514,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "11:6",
+     "11:4"
+    ],
+    "motivo": "Seguir sembrando sin saber qué dará fruto, en vez de esperar condiciones perfectas.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 17524,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17532,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17655,
+  "etiquetas": []
+ },
+ {
+  "inicio": 17664,
+  "etiquetas": []
+ }
+]

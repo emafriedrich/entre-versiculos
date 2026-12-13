@@ -1,82 +1,540 @@
 [
-{"inicio": 13239, "etiquetas": [
- {"tema": "1.5", "rol": "acompaña", "fuerza": 3, "clave": ["17:1", "17:11", "17:15"], "motivo": "Job siente que sus días terminan, sus planes se rompieron y no ve dónde quedó su esperanza.", "nota": ""},
- {"tema": "3.7", "rol": "acompaña", "fuerza": 2, "clave": ["16:12", "16:16", "16:19"], "motivo": "Job vive su dolor como un ataque de Dios, pero igual llora ante él y busca un testigo en el cielo.", "nota": "Job describe a Dios como enemigo; es su queja, no una descripción de cómo Dios trata al lector."}
-]},
-{"inicio": 13277, "etiquetas": []},
-{"inicio": 13298, "etiquetas": [
- {"tema": "1.4", "rol": "acompaña", "fuerza": 3, "clave": ["19:13", "19:14", "19:19"], "motivo": "Familia, amigos y sirvientes se alejaron de Job; describe el abandono total de los cercanos.", "nota": ""},
- {"tema": "3.7", "rol": "acompaña", "fuerza": 2, "clave": ["19:6", "19:7"], "motivo": "Job dice abiertamente que Dios lo trató injustamente y que nadie responde a su clamor.", "nota": ""},
- {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["19:25", "19:26", "19:27"], "motivo": "En medio de la ruina, Job afirma que su defensor vive y que verá a Dios después de morir.", "nota": ""}
-]},
-{"inicio": 13327, "etiquetas": []},
-{"inicio": 13356, "etiquetas": [
- {"tema": "3.7", "rol": "acompaña", "fuerza": 2, "clave": ["21:4", "21:7"], "motivo": "Job pregunta por qué los malvados prosperan mientras él sufre; queja honesta dirigida a Dios.", "nota": ""}
-]},
-{"inicio": 13390, "etiquetas": []},
-{"inicio": 13420, "etiquetas": [
- {"tema": "3.6", "rol": "acompaña", "fuerza": 3, "clave": ["23:3", "23:8", "23:9"], "motivo": "Job busca a Dios por todos lados y no lo encuentra; pone en palabras la ausencia sentida.", "nota": ""},
- {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["23:10"], "motivo": "Aun sin verlo, Job confía en que Dios conoce su camino y que la prueba lo refinará.", "nota": ""}
-]},
-{"inicio": 13437, "etiquetas": [
- {"tema": "4.9", "rol": "acompaña", "fuerza": 2, "clave": ["24:1", "24:4", "24:12"], "motivo": "Retrata a los pobres oprimidos y pregunta por qué Dios tarda en hacer justicia.", "nota": ""}
-]},
-{"inicio": 13462, "etiquetas": []},
-{"inicio": 13468, "etiquetas": []},
-{"inicio": 13482, "etiquetas": []},
-{"inicio": 13505, "etiquetas": []},
-{"inicio": 13533, "etiquetas": [
- {"tema": "3.6", "rol": "acompaña", "fuerza": 2, "clave": ["29:2", "29:4", "29:5"], "motivo": "Job extraña los tiempos en que sentía el cuidado y la cercanía de Dios.", "nota": ""}
-]},
-{"inicio": 13558, "etiquetas": [
- {"tema": "1.1", "rol": "acompaña", "fuerza": 3, "clave": ["30:16", "30:26", "30:31"], "motivo": "Lamento profundo: esperaba bien y llegó oscuridad; su alegría se volvió llanto.", "nota": ""},
- {"tema": "3.5", "rol": "acompaña", "fuerza": 3, "clave": ["30:20"], "motivo": "Job le dice a Dios que clama y no recibe respuesta.", "nota": ""},
- {"tema": "4.4", "rol": "acompaña", "fuerza": 2, "clave": ["30:17", "30:27", "30:30"], "motivo": "Describe dolor físico constante, fiebre y noches sin descanso.", "nota": ""}
-]},
-{"inicio": 13589, "etiquetas": [
- {"tema": "2.9", "rol": "exhorta", "fuerza": 2, "clave": ["31:1", "31:9"], "motivo": "Job muestra un compromiso deliberado de cuidar la mirada y no codiciar a la mujer ajena.", "nota": ""}
-]},
-{"inicio": 13629, "etiquetas": []},
-{"inicio": 13651, "etiquetas": [
- {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["33:24", "33:27", "33:28"], "motivo": "Dios se compadece, rescata al que se apartó y no le da lo que su pecado merecía.", "nota": "Elihú presenta la enfermedad como corrección de Dios (33:19-22); puede herir a quien está enfermo."},
- {"tema": "3.5", "rol": "consuela", "fuerza": 2, "clave": ["33:13", "33:14"], "motivo": "Responde a quien siente que Dios calla: Dios habla de muchas maneras aunque no lo percibamos.", "nota": ""}
-]},
-{"inicio": 13684, "etiquetas": []},
-{"inicio": 13721, "etiquetas": []},
-{"inicio": 13737, "etiquetas": [
- {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["36:15", "36:16"], "motivo": "Dios usa la aflicción para hablar al que sufre y quiere sacarlo hacia un lugar amplio.", "nota": "Elihú asocia el sufrimiento con pecado no reconocido (36:8-12); puede cargar culpa a quien sufre sin causa."}
-]},
-{"inicio": 13794, "etiquetas": [
- {"tema": "3.7", "rol": "exhorta", "fuerza": 2, "clave": ["38:4", "40:2", "40:8"], "motivo": "Dios responde al reclamo de Job mostrando su grandeza y llamándolo a no juzgarlo.", "nota": "Dios no explica el sufrimiento y su tono es duro; leído suelto puede sonar a reproche al que sufre."}
-]},
-{"inicio": 13923, "etiquetas": [
- {"tema": "3.7", "rol": "acompaña", "fuerza": 2, "clave": ["42:2", "42:3", "42:5"], "motivo": "Tras discutir con Dios, Job lo encuentra personalmente y su reclamo se transforma en confianza.", "nota": ""},
- {"tema": "2.4", "rol": "acompaña", "fuerza": 2, "clave": ["42:6"], "motivo": "Job se retracta humildemente de lo que dijo sin entender.", "nota": ""}
-]},
-{"inicio": 13929, "etiquetas": [
- {"tema": "5.1", "rol": "exhorta", "fuerza": 2, "clave": ["42:8", "42:10"], "motivo": "Job ora por los amigos que lo hirieron, y después llega su restauración.", "nota": ""},
- {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["42:10", "42:11", "42:12"], "motivo": "Después de la prueba, Job es consolado por los suyos y Dios restaura su vida.", "nota": "La restitución doble es parte del relato, no una promesa de que toda pérdida se repone."}
-]},
-{"inicio": 16401, "etiquetas": []},
-{"inicio": 16408, "etiquetas": []},
-{"inicio": 16434, "etiquetas": [
- {"tema": "3.10", "rol": "exhorta", "fuerza": 2, "clave": ["2:3", "2:5", "2:6"], "motivo": "Invita a buscar la sabiduría como un tesoro, porque Dios la da a quien la pide.", "nota": ""}
-]},
-{"inicio": 16456, "etiquetas": [
- {"tema": "3.9", "rol": "exhorta", "fuerza": 3, "clave": ["3:5", "3:6"], "motivo": "Llama a confiar en Dios por completo en lugar de apoyarse en el propio entendimiento.", "nota": ""},
- {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["3:24", "3:25", "3:26"], "motivo": "Promete descanso sin miedo y dormir tranquilo, porque Dios cuida los pasos.", "nota": ""}
-]},
-{"inicio": 16491, "etiquetas": []},
-{"inicio": 16518, "etiquetas": [
- {"tema": "2.9", "rol": "exhorta", "fuerza": 3, "clave": ["5:8", "5:18", "5:21"], "motivo": "Advierte contra la seducción sexual, muestra su costo y llama a la fidelidad en el matrimonio.", "nota": ""}
-]},
-{"inicio": 16541, "etiquetas": [
- {"tema": "2.9", "rol": "exhorta", "fuerza": 2, "clave": ["6:25", "6:27", "6:32"], "motivo": "Advierte que desear y buscar a la mujer de otro destruye la propia vida.", "nota": ""}
-]},
-{"inicio": 16576, "etiquetas": [
- {"tema": "2.9", "rol": "exhorta", "fuerza": 2, "clave": ["7:21", "7:25"], "motivo": "Muestra cómo opera la seducción paso a paso y llama a no dejarse arrastrar.", "nota": ""}
-]},
-{"inicio": 16603, "etiquetas": [
- {"tema": "3.10", "rol": "exhorta", "fuerza": 2, "clave": ["8:17", "8:34", "8:35"], "motivo": "Quien busca la sabiduría de Dios la encuentra y halla vida y favor.", "nota": ""}
-]}
+  {
+    "inicio": 13239,
+    "etiquetas": [
+      {
+        "tema": "1.5",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "17:1",
+          "17:11",
+          "17:15"
+        ],
+        "motivo": "Job siente que sus días terminan, sus planes se rompieron y no ve dónde quedó su esperanza.",
+        "nota": ""
+      },
+      {
+        "tema": "3.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "16:12",
+          "16:16",
+          "16:19"
+        ],
+        "motivo": "Job vive su dolor como un ataque de Dios, pero igual llora ante él y busca un testigo en el cielo.",
+        "nota": "Job describe a Dios como enemigo; es su queja, no una descripción de cómo Dios trata al lector."
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "16:2",
+          "16:5",
+          "16:20"
+        ],
+        "motivo": "Los consoladores aumentan el dolor; Job esperaba ánimo y recibe burla.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13277,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13298,
+    "etiquetas": [
+      {
+        "tema": "1.4",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "19:13",
+          "19:14",
+          "19:19"
+        ],
+        "motivo": "Familia, amigos y sirvientes se alejaron de Job; describe el abandono total de los cercanos.",
+        "nota": ""
+      },
+      {
+        "tema": "3.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "19:6",
+          "19:7"
+        ],
+        "motivo": "Job dice abiertamente que Dios lo trató injustamente y que nadie responde a su clamor.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "19:25",
+          "19:26",
+          "19:27"
+        ],
+        "motivo": "En medio de la ruina, Job afirma que su defensor vive y que verá a Dios después de morir.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "19:13",
+          "19:14",
+          "19:19"
+        ],
+        "motivo": "Familia, amigos y cercanos lo abandonan justo cuando más los necesitaba.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13327,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13356,
+    "etiquetas": [
+      {
+        "tema": "3.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "21:4",
+          "21:7"
+        ],
+        "motivo": "Job pregunta por qué los malvados prosperan mientras él sufre; queja honesta dirigida a Dios.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "21:7",
+          "21:34"
+        ],
+        "motivo": "Decepción porque a los malvados les va bien y los consuelos recibidos son vacíos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13390,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13420,
+    "etiquetas": [
+      {
+        "tema": "3.6",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "23:3",
+          "23:8",
+          "23:9"
+        ],
+        "motivo": "Job busca a Dios por todos lados y no lo encuentra; pone en palabras la ausencia sentida.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "23:10"
+        ],
+        "motivo": "Aun sin verlo, Job confía en que Dios conoce su camino y que la prueba lo refinará.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13437,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "24:1",
+          "24:4",
+          "24:12"
+        ],
+        "motivo": "Retrata a los pobres oprimidos y pregunta por qué Dios tarda en hacer justicia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13462,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13468,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13482,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13505,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13533,
+    "etiquetas": [
+      {
+        "tema": "3.6",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "29:2",
+          "29:4",
+          "29:5"
+        ],
+        "motivo": "Job extraña los tiempos en que sentía el cuidado y la cercanía de Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13558,
+    "etiquetas": [
+      {
+        "tema": "1.1",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "30:16",
+          "30:26",
+          "30:31"
+        ],
+        "motivo": "Lamento profundo: esperaba bien y llegó oscuridad; su alegría se volvió llanto.",
+        "nota": ""
+      },
+      {
+        "tema": "3.5",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "30:20"
+        ],
+        "motivo": "Job le dice a Dios que clama y no recibe respuesta.",
+        "nota": ""
+      },
+      {
+        "tema": "4.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "30:17",
+          "30:27",
+          "30:30"
+        ],
+        "motivo": "Describe dolor físico constante, fiebre y noches sin descanso.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "30:20",
+          "30:26"
+        ],
+        "motivo": "Esperaba el bien y llegó la desgracia; ora y siente que Dios no responde.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13589,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "31:1",
+          "31:9"
+        ],
+        "motivo": "Job muestra un compromiso deliberado de cuidar la mirada y no codiciar a la mujer ajena.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13629,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13651,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "33:24",
+          "33:27",
+          "33:28"
+        ],
+        "motivo": "Dios se compadece, rescata al que se apartó y no le da lo que su pecado merecía.",
+        "nota": "Elihú presenta la enfermedad como corrección de Dios (33:19-22); puede herir a quien está enfermo."
+      },
+      {
+        "tema": "3.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "33:13",
+          "33:14"
+        ],
+        "motivo": "Responde a quien siente que Dios calla: Dios habla de muchas maneras aunque no lo percibamos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13684,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13721,
+    "etiquetas": []
+  },
+  {
+    "inicio": 13737,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "36:15",
+          "36:16"
+        ],
+        "motivo": "Dios usa la aflicción para hablar al que sufre y quiere sacarlo hacia un lugar amplio.",
+        "nota": "Elihú asocia el sufrimiento con pecado no reconocido (36:8-12); puede cargar culpa a quien sufre sin causa."
+      }
+    ]
+  },
+  {
+    "inicio": 13794,
+    "etiquetas": [
+      {
+        "tema": "3.7",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "38:4",
+          "40:2",
+          "40:8"
+        ],
+        "motivo": "Dios responde al reclamo de Job mostrando su grandeza y llamándolo a no juzgarlo.",
+        "nota": "Dios no explica el sufrimiento y su tono es duro; leído suelto puede sonar a reproche al que sufre."
+      }
+    ]
+  },
+  {
+    "inicio": 13923,
+    "etiquetas": [
+      {
+        "tema": "3.7",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:2",
+          "42:3",
+          "42:5"
+        ],
+        "motivo": "Tras discutir con Dios, Job lo encuentra personalmente y su reclamo se transforma en confianza.",
+        "nota": ""
+      },
+      {
+        "tema": "2.4",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:6"
+        ],
+        "motivo": "Job se retracta humildemente de lo que dijo sin entender.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 13929,
+    "etiquetas": [
+      {
+        "tema": "5.1",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "42:8",
+          "42:10"
+        ],
+        "motivo": "Job ora por los amigos que lo hirieron, y después llega su restauración.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "42:10",
+          "42:11",
+          "42:12"
+        ],
+        "motivo": "Después de la prueba, Job es consolado por los suyos y Dios restaura su vida.",
+        "nota": "La restitución doble es parte del relato, no una promesa de que toda pérdida se repone."
+      },
+      {
+        "tema": "1.12",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "42:8",
+          "42:10"
+        ],
+        "motivo": "Job ora por los amigos que lo hirieron y entonces Dios lo restaura.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16401,
+    "etiquetas": []
+  },
+  {
+    "inicio": 16408,
+    "etiquetas": []
+  },
+  {
+    "inicio": 16434,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "2:3",
+          "2:5",
+          "2:6"
+        ],
+        "motivo": "Invita a buscar la sabiduría como un tesoro, porque Dios la da a quien la pide.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16456,
+    "etiquetas": [
+      {
+        "tema": "3.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "3:5",
+          "3:6"
+        ],
+        "motivo": "Llama a confiar en Dios por completo en lugar de apoyarse en el propio entendimiento.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "3:24",
+          "3:25",
+          "3:26"
+        ],
+        "motivo": "Promete descanso sin miedo y dormir tranquilo, porque Dios cuida los pasos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16491,
+    "etiquetas": []
+  },
+  {
+    "inicio": 16518,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 3,
+        "clave": [
+          "5:8",
+          "5:18",
+          "5:21"
+        ],
+        "motivo": "Advierte contra la seducción sexual, muestra su costo y llama a la fidelidad en el matrimonio.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16541,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "6:25",
+          "6:27",
+          "6:32"
+        ],
+        "motivo": "Advierte que desear y buscar a la mujer de otro destruye la propia vida.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16576,
+    "etiquetas": [
+      {
+        "tema": "2.9",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "7:21",
+          "7:25"
+        ],
+        "motivo": "Muestra cómo opera la seducción paso a paso y llama a no dejarse arrastrar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 16603,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "8:17",
+          "8:34",
+          "8:35"
+        ],
+        "motivo": "Quien busca la sabiduría de Dios la encuentra y halla vida y favor.",
+        "nota": ""
+      }
+    ]
+  }
 ]

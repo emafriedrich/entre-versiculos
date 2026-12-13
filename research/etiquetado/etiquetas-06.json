@@ -1,153 +1,941 @@
 [
-{"inicio": 17675, "etiquetas": []},
-{"inicio": 17686, "etiquetas": []},
-{"inicio": 17691, "etiquetas": []},
-{"inicio": 17697, "etiquetas": []},
-{"inicio": 17708, "etiquetas": []},
-{"inicio": 17723, "etiquetas": []},
-{"inicio": 17732, "etiquetas": []},
-{"inicio": 17735, "etiquetas": []},
-{"inicio": 17740, "etiquetas": []},
-{"inicio": 17747, "etiquetas": []},
-{"inicio": 17770, "etiquetas": [
-  {"tema": "2.5", "rol": "consuela", "fuerza": 3, "clave": ["6:5", "6:7"], "motivo": "Ante la santidad de Dios el profeta se sabe impuro, y Dios mismo quita su culpa.", "nota": ""},
-  {"tema": "2.1", "rol": "consuela", "fuerza": 2, "clave": ["6:7"], "motivo": "La culpa es quitada por iniciativa de Dios, no por mérito propio.", "nota": ""}
-]},
-{"inicio": 17783, "etiquetas": [
-  {"tema": "1.3", "rol": "exhorta", "fuerza": 2, "clave": ["7:4", "7:7"], "motivo": "Ante una amenaza que hace temblar, Dios pide calma y asegura que el plan enemigo no prosperará.", "nota": ""}
-]},
-{"inicio": 17808, "etiquetas": [
-  {"tema": "1.3", "rol": "exhorta", "fuerza": 2, "clave": ["8:10", "8:12", "8:13"], "motivo": "Invita a no vivir dominado por los miedos de todos, porque Dios está con nosotros.", "nota": ""},
-  {"tema": "3.5", "rol": "acompaña", "fuerza": 2, "clave": ["8:17"], "motivo": "El profeta decide esperar y buscar a Dios aunque Él parezca esconder el rostro.", "nota": ""}
-]},
-{"inicio": 17830, "etiquetas": [
-  {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["9:2", "9:6"], "motivo": "Promesa de luz para quienes viven en oscuridad y de un niño que trae paz sin fin.", "nota": ""},
-  {"tema": "1.5", "rol": "consuela", "fuerza": 2, "clave": ["9:2"], "motivo": "Sobre la noche más profunda Dios hace brillar una luz grande.", "nota": ""}
-]},
-{"inicio": 17837, "etiquetas": []},
-{"inicio": 17855, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["10:24", "10:27"], "motivo": "Dios dice a su pueblo oprimido que no tema y promete quitarle la carga y el yugo.", "nota": "El pasaje es mayormente juicio contra Asiria y contra Israel; el consuelo está en 10:24-27."}
-]},
-{"inicio": 17885, "etiquetas": [
-  {"tema": "6.5", "rol": "consuela", "fuerza": 2, "clave": ["11:6", "11:9"], "motivo": "Visión de un mundo reconciliado donde ya nadie hará daño.", "nota": ""}
-]},
-{"inicio": 17901, "etiquetas": [
-  {"tema": "6.1", "rol": "acompaña", "fuerza": 3, "clave": ["12:1", "12:4", "12:5"], "motivo": "Canto de gratitud de quien recibió consuelo y quiere contar lo que Dios hizo.", "nota": ""},
-  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["12:2"], "motivo": "Dios como salvación y fuerza permite confiar sin miedo.", "nota": ""},
-  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["12:3", "12:6"], "motivo": "Expresa la alegría desbordante de saberse salvado y acompañado por Dios.", "nota": ""}
-]},
-{"inicio": 17907, "etiquetas": []},
-{"inicio": 17929, "etiquetas": [
-  {"tema": "4.9", "rol": "consuela", "fuerza": 2, "clave": ["14:3"], "motivo": "Dios promete descanso del dolor, la angustia y el yugo impuesto por un opresor.", "nota": "El resto del pasaje es una burla sobre la caída del rey de Babilonia."}
-]},
-{"inicio": 17952, "etiquetas": []},
-{"inicio": 17956, "etiquetas": []},
-{"inicio": 17961, "etiquetas": []},
-{"inicio": 17970, "etiquetas": []},
-{"inicio": 17984, "etiquetas": []},
-{"inicio": 17987, "etiquetas": []},
-{"inicio": 17998, "etiquetas": []},
-{"inicio": 18005, "etiquetas": []},
-{"inicio": 18030, "etiquetas": []},
-{"inicio": 18036, "etiquetas": [
-  {"tema": "1.2", "rol": "acompaña", "fuerza": 2, "clave": ["21:3", "21:4"], "motivo": "El profeta describe angustia física, confusión mental y terror que lo dominan.", "nota": ""}
-]},
-{"inicio": 18046, "etiquetas": []},
-{"inicio": 18048, "etiquetas": []},
-{"inicio": 18053, "etiquetas": []},
-{"inicio": 18067, "etiquetas": []},
-{"inicio": 18072, "etiquetas": []},
-{"inicio": 18078, "etiquetas": []},
-{"inicio": 18096, "etiquetas": [
-  {"tema": "4.1", "rol": "consuela", "fuerza": 3, "clave": ["25:8"], "motivo": "Dios vencerá la muerte para siempre y secará todo llanto.", "nota": "El pasaje comienza con un largo anuncio de juicio sobre toda la tierra (cap. 24)."},
-  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["25:8", "25:9"], "motivo": "La muerte no tiene la última palabra; quienes esperan en Dios verán su salvación.", "nota": ""},
-  {"tema": "4.11", "rol": "consuela", "fuerza": 2, "clave": ["25:4"], "motivo": "Dios es refugio y sombra para el débil en medio de la tormenta.", "nota": ""}
-]},
-{"inicio": 18131, "etiquetas": [
-  {"tema": "1.2", "rol": "consuela", "fuerza": 3, "clave": ["26:3", "26:4"], "motivo": "Quien apoya su corazón en Dios, roca firme, es guardado en paz.", "nota": "Incluye anuncios de castigo contra los orgullosos y los malvados."},
-  {"tema": "6.3", "rol": "consuela", "fuerza": 3, "clave": ["26:3", "26:12"], "motivo": "La paz verdadera viene de Dios y se sostiene confiando en Él.", "nota": ""},
-  {"tema": "4.5", "rol": "consuela", "fuerza": 2, "clave": ["26:19"], "motivo": "Promesa de que los muertos de Dios despertarán y volverán a la vida.", "nota": ""}
-]},
-{"inicio": 18152, "etiquetas": []},
-{"inicio": 18165, "etiquetas": []},
-{"inicio": 18178, "etiquetas": [
-  {"tema": "3.9", "rol": "consuela", "fuerza": 2, "clave": ["28:16"], "motivo": "Dios pone un fundamento probado y firme; quien se apoya en él no se derrumba.", "nota": ""}
-]},
-{"inicio": 18194, "etiquetas": []},
-{"inicio": 18202, "etiquetas": []},
-{"inicio": 18210, "etiquetas": []},
-{"inicio": 18218, "etiquetas": []},
-{"inicio": 18223, "etiquetas": [
-  {"tema": "3.5", "rol": "consuela", "fuerza": 3, "clave": ["30:18", "30:19"], "motivo": "Dios espera para mostrar bondad y responde apenas oye el clamor de su pueblo.", "nota": "La primera parte es reproche y juicio contra un pueblo rebelde."},
-  {"tema": "1.2", "rol": "exhorta", "fuerza": 2, "clave": ["30:15"], "motivo": "La fuerza está en la quietud y la confianza, no en huir con desesperación.", "nota": ""},
-  {"tema": "3.10", "rol": "consuela", "fuerza": 2, "clave": ["30:21"], "motivo": "Promesa de una guía que indica el camino cuando uno no sabe hacia dónde ir.", "nota": ""}
-]},
-{"inicio": 18244, "etiquetas": []},
-{"inicio": 18251, "etiquetas": [
-  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["31:6", "31:5"], "motivo": "Llama a volver a Dios a quienes se apartaron buscando seguridad en otra parte.", "nota": ""}
-]},
-{"inicio": 18260, "etiquetas": [
-  {"tema": "6.3", "rol": "consuela", "fuerza": 2, "clave": ["32:17", "32:18"], "motivo": "Describe una paz duradera, sin miedo y con lugares tranquilos de descanso.", "nota": ""}
-]},
-{"inicio": 18280, "etiquetas": [
-  {"tema": "4.11", "rol": "acompaña", "fuerza": 2, "clave": ["33:2"], "motivo": "Oración que pide a Dios fuerza cada mañana en tiempos de angustia.", "nota": ""}
-]},
-{"inicio": 18304, "etiquetas": []},
-{"inicio": 18321, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["35:3", "35:4"], "motivo": "Palabra directa para los asustados: ánimo, Dios mismo viene a salvarlos.", "nota": ""},
-  {"tema": "6.5", "rol": "consuela", "fuerza": 3, "clave": ["35:1", "35:10"], "motivo": "Lo seco florece y los rescatados vuelven cantando; un futuro de gozo.", "nota": ""},
-  {"tema": "1.1", "rol": "consuela", "fuerza": 2, "clave": ["35:10"], "motivo": "Promete que la tristeza y los lamentos desaparecerán para siempre.", "nota": ""}
-]},
-{"inicio": 18331, "etiquetas": []},
-{"inicio": 18353, "etiquetas": [
-  {"tema": "4.11", "rol": "acompaña", "fuerza": 2, "clave": ["37:3", "37:14", "37:20"], "motivo": "Ante una amenaza abrumadora, el rey lleva la carta ante Dios y le pide ayuda.", "nota": ""}
-]},
-{"inicio": 18391, "etiquetas": [
-  {"tema": "4.4", "rol": "acompaña", "fuerza": 3, "clave": ["38:3", "38:14", "38:16"], "motivo": "Un enfermo grave llora, gime de dolor y pide a Dios sanidad y descanso.", "nota": "Ezequías es sanado; quien no sana podría leerlo como promesa incumplida."},
-  {"tema": "4.5", "rol": "acompaña", "fuerza": 3, "clave": ["38:10", "38:12", "38:17"], "motivo": "Pone en palabras la angustia de ver la vida cortada antes de tiempo.", "nota": ""}
-]},
-{"inicio": 18413, "etiquetas": []},
-{"inicio": 18421, "etiquetas": [
-  {"tema": "1.1", "rol": "consuela", "fuerza": 3, "clave": ["40:1", "40:2", "40:11"], "motivo": "Dios manda hablar al corazón del abatido y lo cuida como un pastor tierno.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["40:2"], "motivo": "Se anuncia que el tiempo del castigo terminó y la deuda del pecado está saldada.", "nota": ""}
-]},
-{"inicio": 18432, "etiquetas": [
-  {"tema": "1.7", "rol": "consuela", "fuerza": 3, "clave": ["40:29", "40:31"], "motivo": "Dios, que nunca se cansa, renueva las fuerzas del agotado que espera en Él.", "nota": ""},
-  {"tema": "3.6", "rol": "consuela", "fuerza": 2, "clave": ["40:27", "40:28"], "motivo": "Responde a quien siente que Dios ya no ve su camino ni atiende su causa.", "nota": ""}
-]},
-{"inicio": 18452, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["41:10", "41:13"], "motivo": "Dios toma de la mano y repite que no hay que temer porque Él ayuda.", "nota": ""},
-  {"tema": "1.2", "rol": "consuela", "fuerza": 2, "clave": ["41:10"], "motivo": "Invita a no mirar alrededor con angustia porque Dios sostiene.", "nota": ""},
-  {"tema": "1.4", "rol": "consuela", "fuerza": 2, "clave": ["41:9", "41:17"], "motivo": "Dios asegura que eligió a los suyos y no los abandona.", "nota": ""}
-]},
-{"inicio": 18472, "etiquetas": []},
-{"inicio": 18481, "etiquetas": [
-  {"tema": "1.7", "rol": "consuela", "fuerza": 2, "clave": ["42:3"], "motivo": "El siervo de Dios no quiebra al que está golpeado ni apaga al que apenas resiste.", "nota": ""}
-]},
-{"inicio": 18490, "etiquetas": [
-  {"tema": "6.2", "rol": "acompaña", "fuerza": 2, "clave": ["42:10", "42:11"], "motivo": "Llamado a cantar y gritar de alegría alabando a Dios.", "nota": ""}
-]},
-{"inicio": 18493, "etiquetas": [
-  {"tema": "3.10", "rol": "consuela", "fuerza": 2, "clave": ["42:16"], "motivo": "Dios guía por caminos desconocidos y convierte la oscuridad en luz sin abandonar.", "nota": "El resto del pasaje es reproche y castigo a un pueblo que no escuchó."}
-]},
-{"inicio": 18506, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 3, "clave": ["43:1", "43:2", "43:5"], "motivo": "Dios llama por nombre y promete estar presente en las aguas y el fuego.", "nota": ""},
-  {"tema": "1.8", "rol": "consuela", "fuerza": 3, "clave": ["43:4", "43:1"], "motivo": "Dios declara que la persona es valiosa, honrada y amada por Él.", "nota": ""},
-  {"tema": "3.3", "rol": "consuela", "fuerza": 2, "clave": ["43:25"], "motivo": "Dios mismo borra los pecados y decide no recordarlos más.", "nota": ""}
-]},
-{"inicio": 18534, "etiquetas": [
-  {"tema": "1.3", "rol": "consuela", "fuerza": 2, "clave": ["44:2", "44:8"], "motivo": "El Dios que formó a su pueblo desde el vientre le dice que no tema.", "nota": ""}
-]},
-{"inicio": 18542, "etiquetas": []},
-{"inicio": 18554, "etiquetas": [
-  {"tema": "3.3", "rol": "consuela", "fuerza": 3, "clave": ["44:21", "44:22"], "motivo": "Dios no olvida a los suyos y disipa sus pecados como niebla.", "nota": ""},
-  {"tema": "2.10", "rol": "exhorta", "fuerza": 2, "clave": ["44:22"], "motivo": "Invita a volver a Él porque el perdón ya está ofrecido.", "nota": ""}
-]},
-{"inicio": 18562, "etiquetas": []},
-{"inicio": 18569, "etiquetas": []},
-{"inicio": 18581, "etiquetas": [
-  {"tema": "4.12", "rol": "consuela", "fuerza": 3, "clave": ["46:3", "46:4"], "motivo": "Dios promete cargar y cuidar a los suyos hasta la vejez y las canas.", "nota": ""},
-  {"tema": "3.1", "rol": "anuncia", "fuerza": 2, "clave": ["45:22"], "motivo": "Invitación abierta a todos a volverse a Dios para ser salvos.", "nota": ""}
-]},
-{"inicio": 18600, "etiquetas": []}
+  {
+    "inicio": 17675,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17686,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17691,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17697,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17708,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17723,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17732,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17735,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17740,
+    "etiquetas": [
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "5:2",
+          "5:4"
+        ],
+        "motivo": "Canto de quien dio todo y esperó fruto bueno, pero la expectativa quedó rota.",
+        "nota": "Es Dios decepcionado con su pueblo y termina en juicio; usar con cuidado."
+      }
+    ]
+  },
+  {
+    "inicio": 17747,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17770,
+    "etiquetas": [
+      {
+        "tema": "2.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "6:5",
+          "6:7"
+        ],
+        "motivo": "Ante la santidad de Dios el profeta se sabe impuro, y Dios mismo quita su culpa.",
+        "nota": ""
+      },
+      {
+        "tema": "2.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "6:7"
+        ],
+        "motivo": "La culpa es quitada por iniciativa de Dios, no por mérito propio.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17783,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "7:4",
+          "7:7"
+        ],
+        "motivo": "Ante una amenaza que hace temblar, Dios pide calma y asegura que el plan enemigo no prosperará.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17808,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "8:10",
+          "8:12",
+          "8:13"
+        ],
+        "motivo": "Invita a no vivir dominado por los miedos de todos, porque Dios está con nosotros.",
+        "nota": ""
+      },
+      {
+        "tema": "3.5",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "8:17"
+        ],
+        "motivo": "El profeta decide esperar y buscar a Dios aunque Él parezca esconder el rostro.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17830,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "9:2",
+          "9:6"
+        ],
+        "motivo": "Promesa de luz para quienes viven en oscuridad y de un niño que trae paz sin fin.",
+        "nota": ""
+      },
+      {
+        "tema": "1.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "9:2"
+        ],
+        "motivo": "Sobre la noche más profunda Dios hace brillar una luz grande.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17837,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17855,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "10:24",
+          "10:27"
+        ],
+        "motivo": "Dios dice a su pueblo oprimido que no tema y promete quitarle la carga y el yugo.",
+        "nota": "El pasaje es mayormente juicio contra Asiria y contra Israel; el consuelo está en 10:24-27."
+      }
+    ]
+  },
+  {
+    "inicio": 17885,
+    "etiquetas": [
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "11:6",
+          "11:9"
+        ],
+        "motivo": "Visión de un mundo reconciliado donde ya nadie hará daño.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17901,
+    "etiquetas": [
+      {
+        "tema": "6.1",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "12:1",
+          "12:4",
+          "12:5"
+        ],
+        "motivo": "Canto de gratitud de quien recibió consuelo y quiere contar lo que Dios hizo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "12:2"
+        ],
+        "motivo": "Dios como salvación y fuerza permite confiar sin miedo.",
+        "nota": ""
+      },
+      {
+        "tema": "6.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "12:3",
+          "12:6"
+        ],
+        "motivo": "Expresa la alegría desbordante de saberse salvado y acompañado por Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 17907,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17929,
+    "etiquetas": [
+      {
+        "tema": "4.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "14:3"
+        ],
+        "motivo": "Dios promete descanso del dolor, la angustia y el yugo impuesto por un opresor.",
+        "nota": "El resto del pasaje es una burla sobre la caída del rey de Babilonia."
+      }
+    ]
+  },
+  {
+    "inicio": 17952,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17956,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17961,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17970,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17984,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17987,
+    "etiquetas": []
+  },
+  {
+    "inicio": 17998,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18005,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18030,
+    "etiquetas": [
+      {
+        "tema": "1.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "20:5",
+          "20:6"
+        ],
+        "motivo": "Muestra el desconcierto de quienes vieron caer a aquellos en quienes esperaban.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18036,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "21:3",
+          "21:4"
+        ],
+        "motivo": "El profeta describe angustia física, confusión mental y terror que lo dominan.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18046,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18048,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18053,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18067,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18072,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18078,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18096,
+    "etiquetas": [
+      {
+        "tema": "4.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "25:8"
+        ],
+        "motivo": "Dios vencerá la muerte para siempre y secará todo llanto.",
+        "nota": "El pasaje comienza con un largo anuncio de juicio sobre toda la tierra (cap. 24)."
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "25:8",
+          "25:9"
+        ],
+        "motivo": "La muerte no tiene la última palabra; quienes esperan en Dios verán su salvación.",
+        "nota": ""
+      },
+      {
+        "tema": "4.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "25:4"
+        ],
+        "motivo": "Dios es refugio y sombra para el débil en medio de la tormenta.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18131,
+    "etiquetas": [
+      {
+        "tema": "1.2",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "26:3",
+          "26:4"
+        ],
+        "motivo": "Quien apoya su corazón en Dios, roca firme, es guardado en paz.",
+        "nota": "Incluye anuncios de castigo contra los orgullosos y los malvados."
+      },
+      {
+        "tema": "6.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "26:3",
+          "26:12"
+        ],
+        "motivo": "La paz verdadera viene de Dios y se sostiene confiando en Él.",
+        "nota": ""
+      },
+      {
+        "tema": "4.5",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "26:19"
+        ],
+        "motivo": "Promesa de que los muertos de Dios despertarán y volverán a la vida.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "26:17",
+          "26:18"
+        ],
+        "motivo": "Lamento de mucho esfuerzo y dolor que parece no producir nada.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18152,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18165,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18178,
+    "etiquetas": [
+      {
+        "tema": "3.9",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "28:16"
+        ],
+        "motivo": "Dios pone un fundamento probado y firme; quien se apoya en él no se derrumba.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18194,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18202,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18210,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18218,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18223,
+    "etiquetas": [
+      {
+        "tema": "3.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "30:18",
+          "30:19"
+        ],
+        "motivo": "Dios espera para mostrar bondad y responde apenas oye el clamor de su pueblo.",
+        "nota": "La primera parte es reproche y juicio contra un pueblo rebelde."
+      },
+      {
+        "tema": "1.2",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "30:15"
+        ],
+        "motivo": "La fuerza está en la quietud y la confianza, no en huir con desesperación.",
+        "nota": ""
+      },
+      {
+        "tema": "3.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "30:21"
+        ],
+        "motivo": "Promesa de una guía que indica el camino cuando uno no sabe hacia dónde ir.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18244,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18251,
+    "etiquetas": [
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "31:6",
+          "31:5"
+        ],
+        "motivo": "Llama a volver a Dios a quienes se apartaron buscando seguridad en otra parte.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18260,
+    "etiquetas": [
+      {
+        "tema": "6.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "32:17",
+          "32:18"
+        ],
+        "motivo": "Describe una paz duradera, sin miedo y con lugares tranquilos de descanso.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18280,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "33:2"
+        ],
+        "motivo": "Oración que pide a Dios fuerza cada mañana en tiempos de angustia.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18304,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18321,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "35:3",
+          "35:4"
+        ],
+        "motivo": "Palabra directa para los asustados: ánimo, Dios mismo viene a salvarlos.",
+        "nota": ""
+      },
+      {
+        "tema": "6.5",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "35:1",
+          "35:10"
+        ],
+        "motivo": "Lo seco florece y los rescatados vuelven cantando; un futuro de gozo.",
+        "nota": ""
+      },
+      {
+        "tema": "1.1",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "35:10"
+        ],
+        "motivo": "Promete que la tristeza y los lamentos desaparecerán para siempre.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "35:3",
+          "35:4"
+        ],
+        "motivo": "Fortalecer manos débiles y rodillas que tiemblan: Dios mismo viene a salvar.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18331,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18353,
+    "etiquetas": [
+      {
+        "tema": "4.11",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "37:3",
+          "37:14",
+          "37:20"
+        ],
+        "motivo": "Ante una amenaza abrumadora, el rey lleva la carta ante Dios y le pide ayuda.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18391,
+    "etiquetas": [
+      {
+        "tema": "4.4",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "38:3",
+          "38:14",
+          "38:16"
+        ],
+        "motivo": "Un enfermo grave llora, gime de dolor y pide a Dios sanidad y descanso.",
+        "nota": "Ezequías es sanado; quien no sana podría leerlo como promesa incumplida."
+      },
+      {
+        "tema": "4.5",
+        "rol": "acompaña",
+        "fuerza": 3,
+        "clave": [
+          "38:10",
+          "38:12",
+          "38:17"
+        ],
+        "motivo": "Pone en palabras la angustia de ver la vida cortada antes de tiempo.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18413,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18421,
+    "etiquetas": [
+      {
+        "tema": "1.1",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "40:1",
+          "40:2",
+          "40:11"
+        ],
+        "motivo": "Dios manda hablar al corazón del abatido y lo cuida como un pastor tierno.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "40:2"
+        ],
+        "motivo": "Se anuncia que el tiempo del castigo terminó y la deuda del pecado está saldada.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18432,
+    "etiquetas": [
+      {
+        "tema": "1.7",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "40:29",
+          "40:31"
+        ],
+        "motivo": "Dios, que nunca se cansa, renueva las fuerzas del agotado que espera en Él.",
+        "nota": ""
+      },
+      {
+        "tema": "3.6",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "40:27",
+          "40:28"
+        ],
+        "motivo": "Responde a quien siente que Dios ya no ve su camino ni atiende su causa.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "40:29",
+          "40:31"
+        ],
+        "motivo": "Dios da fuerzas nuevas al que ya no tiene ánimo para seguir.",
+        "nota": ""
+      },
+      {
+        "tema": "1.11",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "40:27",
+          "40:28"
+        ],
+        "motivo": "Responde a quien siente que Dios no mira su causa ni cumple.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18452,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "41:10",
+          "41:13"
+        ],
+        "motivo": "Dios toma de la mano y repite que no hay que temer porque Él ayuda.",
+        "nota": ""
+      },
+      {
+        "tema": "1.2",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "41:10"
+        ],
+        "motivo": "Invita a no mirar alrededor con angustia porque Dios sostiene.",
+        "nota": ""
+      },
+      {
+        "tema": "1.4",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "41:9",
+          "41:17"
+        ],
+        "motivo": "Dios asegura que eligió a los suyos y no los abandona.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18472,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18481,
+    "etiquetas": [
+      {
+        "tema": "1.7",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "42:3"
+        ],
+        "motivo": "El siervo de Dios no quiebra al que está golpeado ni apaga al que apenas resiste.",
+        "nota": ""
+      },
+      {
+        "tema": "1.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "42:3"
+        ],
+        "motivo": "El siervo no quiebra al aplastado ni apaga la mecha que apenas arde.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18490,
+    "etiquetas": [
+      {
+        "tema": "6.2",
+        "rol": "acompaña",
+        "fuerza": 2,
+        "clave": [
+          "42:10",
+          "42:11"
+        ],
+        "motivo": "Llamado a cantar y gritar de alegría alabando a Dios.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18493,
+    "etiquetas": [
+      {
+        "tema": "3.10",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "42:16"
+        ],
+        "motivo": "Dios guía por caminos desconocidos y convierte la oscuridad en luz sin abandonar.",
+        "nota": "El resto del pasaje es reproche y castigo a un pueblo que no escuchó."
+      }
+    ]
+  },
+  {
+    "inicio": 18506,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "43:1",
+          "43:2",
+          "43:5"
+        ],
+        "motivo": "Dios llama por nombre y promete estar presente en las aguas y el fuego.",
+        "nota": ""
+      },
+      {
+        "tema": "1.8",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "43:4",
+          "43:1"
+        ],
+        "motivo": "Dios declara que la persona es valiosa, honrada y amada por Él.",
+        "nota": ""
+      },
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "43:25"
+        ],
+        "motivo": "Dios mismo borra los pecados y decide no recordarlos más.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18534,
+    "etiquetas": [
+      {
+        "tema": "1.3",
+        "rol": "consuela",
+        "fuerza": 2,
+        "clave": [
+          "44:2",
+          "44:8"
+        ],
+        "motivo": "El Dios que formó a su pueblo desde el vientre le dice que no tema.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18542,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18554,
+    "etiquetas": [
+      {
+        "tema": "3.3",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "44:21",
+          "44:22"
+        ],
+        "motivo": "Dios no olvida a los suyos y disipa sus pecados como niebla.",
+        "nota": ""
+      },
+      {
+        "tema": "2.10",
+        "rol": "exhorta",
+        "fuerza": 2,
+        "clave": [
+          "44:22"
+        ],
+        "motivo": "Invita a volver a Él porque el perdón ya está ofrecido.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18562,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18569,
+    "etiquetas": []
+  },
+  {
+    "inicio": 18581,
+    "etiquetas": [
+      {
+        "tema": "4.12",
+        "rol": "consuela",
+        "fuerza": 3,
+        "clave": [
+          "46:3",
+          "46:4"
+        ],
+        "motivo": "Dios promete cargar y cuidar a los suyos hasta la vejez y las canas.",
+        "nota": ""
+      },
+      {
+        "tema": "3.1",
+        "rol": "anuncia",
+        "fuerza": 2,
+        "clave": [
+          "45:22"
+        ],
+        "motivo": "Invitación abierta a todos a volverse a Dios para ser salvos.",
+        "nota": ""
+      }
+    ]
+  },
+  {
+    "inicio": 18600,
+    "etiquetas": []
+  }
 ]

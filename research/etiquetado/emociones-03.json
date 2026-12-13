@@ -1,0 +1,474 @@
+[
+ {
+  "inicio": 15823,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15831,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15849,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15868,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15870,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "118:8",
+     "118:9"
+    ],
+    "motivo": "Mejor confiar en Dios que en personas o poderosos que pueden fallar.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 15899,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15907,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15915,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15923,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "119:25",
+     "119:28"
+    ],
+    "motivo": "Alma por el suelo y sin fuerzas pide a Dios que lo vuelva a levantar.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 15931,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15939,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15947,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15955,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15963,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15971,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15979,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "119:81",
+     "119:82"
+    ],
+    "motivo": "Cansado de esperar consuelo que no llega, sigue aferrado a la esperanza.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 15987,
+  "etiquetas": []
+ },
+ {
+  "inicio": 15995,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16003,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16011,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16019,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16027,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16035,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16043,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16051,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16059,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16067,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16075,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16082,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16090,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16099,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16103,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16111,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16116,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "126:5",
+     "126:6"
+    ],
+    "motivo": "Seguir sembrando aunque sea llorando tiene fruto: la cosecha llega con alegría.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16122,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16127,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16133,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16141,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16149,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16152,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16170,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16173,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16176,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16197,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16223,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "137:1",
+     "137:3"
+    ],
+    "motivo": "Exiliados humillados por sus captores; el salmo da voz a la ira contenida de los heridos.",
+    "nota": "Los versículos 8-9 son imprecaciones violentas; no usarlos como consuelo ni modelo."
+   }
+  ]
+ },
+ {
+  "inicio": 16232,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16240,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "139:21",
+     "139:23",
+     "139:24"
+    ],
+    "motivo": "Lleva ante Dios su odio hacia los malvados y le pide que examine su corazón.",
+    "nota": "El versículo 19 pide la muerte de los pecadores; no usarlo como clave."
+   }
+  ]
+ },
+ {
+  "inicio": 16264,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16277,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16287,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16294,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "143:4",
+     "143:7"
+    ],
+    "motivo": "Espíritu abatido y sin fuerzas que clama a Dios por una respuesta pronta.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16306,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16321,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "145:14"
+    ],
+    "motivo": "Dios sostiene a los que se caen y levanta a los que ya no pueden más.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16342,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "146:3",
+     "146:5"
+    ],
+    "motivo": "Las personas no pueden salvar; la esperanza firme está en Dios, que es fiel.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 16352,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16372,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16386,
+  "etiquetas": []
+ },
+ {
+  "inicio": 16395,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12870,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12875,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12882,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12892,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12902,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12905,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12931,
+  "etiquetas": []
+ },
+ {
+  "inicio": 12979,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 3,
+    "clave": [
+     "6:15",
+     "6:20",
+     "6:21"
+    ],
+    "motivo": "Job compara a sus amigos con arroyos secos: esperaba apoyo y lo dejaron solo.",
+    "nota": ""
+   },
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "6:11",
+     "6:12",
+     "6:13"
+    ],
+    "motivo": "Job se pregunta si le quedan fuerzas para seguir esperando.",
+    "nota": "En 6:8-9 Job desea morir; leer con cuidado."
+   }
+  ]
+ },
+ {
+  "inicio": 13009,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13030,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13052,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "9:27",
+     "9:28",
+     "9:29"
+    ],
+    "motivo": "Intenta animarse pero no puede; se pregunta para qué esforzarse.",
+    "nota": "Incluye 9:21-23, donde Job no desea vivir y acusa a Dios; es queja, no enseñanza."
+   }
+  ]
+ },
+ {
+  "inicio": 13087,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "10:3",
+     "10:8",
+     "10:12"
+    ],
+    "motivo": "Job se siente defraudado por Dios: lo cuidó y ahora parece haberse vuelto contra él.",
+    "nota": "10:18-19 expresa deseo de no haber nacido."
+   }
+  ]
+ },
+ {
+  "inicio": 13109,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13129,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13154,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "13:4",
+     "13:5",
+     "13:12"
+    ],
+    "motivo": "Los amigos que debían consolar solo dan respuestas vacías e injustas.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 13182,
+  "etiquetas": []
+ },
+ {
+  "inicio": 13204,
+  "etiquetas": []
+ }
+]

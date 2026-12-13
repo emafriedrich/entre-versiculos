@@ -1,0 +1,233 @@
+[
+ {
+  "inicio": 1520,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "50:15",
+     "50:19",
+     "50:20"
+    ],
+    "motivo": "José, con motivos para guardar rencor, deja el juicio a Dios y responde con bondad a quienes lo dañaron.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1530,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7213,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7221,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7231,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7241,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7251,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7277,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7298,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7320,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7332,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7353,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7370,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7373,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7392,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7419,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7446,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7461,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7486,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7509,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7532,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7561,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7596,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "16:1"
+    ],
+    "motivo": "Dios saca a Samuel del lamento por alguien que lo defraudó y lo pone otra vez en camino.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 7609,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7616,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7619,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7630,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7677,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "18:8",
+     "18:9",
+     "18:11"
+    ],
+    "motivo": "Muestra cómo el enojo de Saúl, sin tratar, se vuelve envidia y violencia: una advertencia clara.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 7707,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7731,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7773,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7788,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7811,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7840,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "24:6",
+     "24:12"
+    ],
+    "motivo": "David tiene a su perseguidor a mano y renuncia a vengarse, dejando que Dios haga justicia.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 7862,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7863,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "25:21",
+     "25:26",
+     "25:33"
+    ],
+    "motivo": "David, furioso y decidido a vengarse, es frenado a tiempo y agradece no haber actuado con ira.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 7906,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "26:9",
+     "26:11",
+     "26:23"
+    ],
+    "motivo": "Otra vez David puede vengarse de quien lo persigue y elige no levantar la mano.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 7931,
+  "etiquetas": []
+ },
+ {
+  "inicio": 7943,
+  "etiquetas": []
+ }
+]

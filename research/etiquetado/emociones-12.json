@@ -1,0 +1,280 @@
+[
+ {
+  "inicio": 768,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "27:41"
+    ],
+    "motivo": "Esaú guarda odio y espera el momento de vengarse de su hermano.",
+    "nota": ""
+   },
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "27:44",
+     "27:45"
+    ],
+    "motivo": "La ira del hermano necesita tiempo para calmarse antes de reencontrarse.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 774,
+  "etiquetas": []
+ },
+ {
+  "inicio": 796,
+  "etiquetas": []
+ },
+ {
+  "inicio": 808,
+  "etiquetas": []
+ },
+ {
+  "inicio": 810,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "29:32",
+     "29:34",
+     "29:35"
+    ],
+    "motivo": "Lea espera una y otra vez el amor de su esposo; Dios ve su aflicción.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 831,
+  "etiquetas": []
+ },
+ {
+  "inicio": 874,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "31:7",
+     "31:42"
+    ],
+    "motivo": "Labán incumple lo pactado muchas veces, pero Dios vio el esfuerzo de Jacob.",
+    "nota": ""
+   },
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "31:36",
+     "31:41"
+    ],
+    "motivo": "Jacob descarga su enojo acumulado poniendo en palabras años de trato injusto.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 929,
+  "etiquetas": []
+ },
+ {
+  "inicio": 952,
+  "etiquetas": []
+ },
+ {
+  "inicio": 961,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "33:4"
+    ],
+    "motivo": "El rencor entre hermanos se disuelve en un abrazo después de veinte años.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 981,
+  "etiquetas": []
+ },
+ {
+  "inicio": 993,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "34:25",
+     "34:30",
+     "34:31"
+    ],
+    "motivo": "La furia de los hermanos se vuelve venganza desmedida y trae peligro a toda la familia.",
+    "nota": "Relato de violación y masacre; no presenta la venganza como modelo."
+   }
+  ]
+ },
+ {
+  "inicio": 1012,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1029,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1041,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1084,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1095,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1120,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1150,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1173,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1177,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "40:14",
+     "40:23"
+    ],
+    "motivo": "José pide que lo recuerden y el que ayudó lo olvida por completo.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1196,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1209,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "41:51",
+     "41:52"
+    ],
+    "motivo": "Dios le permite a José soltar el sufrimiento y la herida familiar y dar fruto.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1253,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "42:36"
+    ],
+    "motivo": "Jacob siente que todo le sale en contra y se niega a seguir arriesgando.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1291,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1325,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1359,
+  "etiquetas": [
+   {
+    "tema": "1.12",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "45:5",
+     "45:7",
+     "45:8"
+    ],
+    "motivo": "José no guarda rencor a quienes lo vendieron: ve la mano de Dios en su historia.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1387,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1421,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1434,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1452,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1474,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "49:6",
+     "49:7"
+    ],
+    "motivo": "Jacob reprueba la ira feroz y cruel de sus hijos y sus consecuencias.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 1502,
+  "etiquetas": []
+ },
+ {
+  "inicio": 1507,
+  "etiquetas": []
+ }
+]

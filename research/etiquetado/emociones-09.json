@@ -1,0 +1,473 @@
+[
+ {
+  "inicio": 26365,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26368,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26371,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26382,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26402,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26412,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26420,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26429,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26441,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26448,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26475,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26482,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26488,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26492,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26500,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26503,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26525,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26540,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "11:21",
+     "11:22"
+    ],
+    "motivo": "Marta le dice a Jesús que si hubiera venido su hermano no habría muerto; expectativa rota, dicha con fe.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26551,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "acompaña",
+    "fuerza": 2,
+    "clave": [
+     "11:32",
+     "11:35"
+    ],
+    "motivo": "María repite el reproche por la demora de Jesús, y él llora con ella en vez de corregirla.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26561,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26569,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26581,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26590,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26592,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26600,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26607,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26617,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26624,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26631,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26651,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26661,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26666,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26669,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26683,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26700,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26717,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26725,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26742,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26751,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "16:33"
+    ],
+    "motivo": "Jesús anticipa la aflicción y llama a tener ánimo porque él ya venció.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26760,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26786,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "18:10",
+     "18:11"
+    ],
+    "motivo": "Pedro reacciona con violencia y Jesús lo frena: guardar la espada en vez de devolver el golpe.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 26797,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26804,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26810,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26813,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26826,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26841,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26853,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26856,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26863,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26868,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26878,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26886,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26891,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26897,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26899,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26913,
+  "etiquetas": []
+ },
+ {
+  "inicio": 26918,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27931,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27938,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27946,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27948,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27963,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27974,
+  "etiquetas": []
+ },
+ {
+  "inicio": 27979,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28000,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28012,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28020,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28023,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28031,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28035,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28048,
+  "etiquetas": [
+   {
+    "tema": "1.11",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "5:3",
+     "5:5"
+    ],
+    "motivo": "La esperanza puesta en Dios no defrauda, sostenida por su amor derramado en medio de la tribulación.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28059,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28069,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28083,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28092,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28098,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28117,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28134,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28144,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28147,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28156,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28161,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28169,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28185,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28202,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28210,
+  "etiquetas": [
+   {
+    "tema": "1.10",
+    "rol": "consuela",
+    "fuerza": 2,
+    "clave": [
+     "11:3",
+     "11:4"
+    ],
+    "motivo": "Elías se siente solo y vencido; Dios le muestra que no está solo, hay otros fieles.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28220,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28242,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28246,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28248,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28254,
+  "etiquetas": [
+   {
+    "tema": "1.6",
+    "rol": "exhorta",
+    "fuerza": 3,
+    "clave": [
+     "12:17",
+     "12:19",
+     "12:21"
+    ],
+    "motivo": "Ante el agravio, no vengarse: dejar el juicio a Dios y vencer el mal con el bien.",
+    "nota": ""
+   },
+   {
+    "tema": "1.12",
+    "rol": "exhorta",
+    "fuerza": 2,
+    "clave": [
+     "12:14",
+     "12:20"
+    ],
+    "motivo": "Bendecir a quien hace daño y hacerle bien impide que la herida se convierta en rencor.",
+    "nota": ""
+   }
+  ]
+ },
+ {
+  "inicio": 28267,
+  "etiquetas": []
+ },
+ {
+  "inicio": 28281,
+  "etiquetas": []
+ }
+]
